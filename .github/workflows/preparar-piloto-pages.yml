@@ -1,0 +1,119 @@
+name: Preparar copia publica del Observatorio
+
+on:
+  push:
+    branches:
+      - preparar-piloto-pages
+    paths:
+      - .github/workflows/preparar-piloto-pages.yml
+
+permissions:
+  contents: write
+
+jobs:
+  importar:
+    if: github.repository == 'gercampal-wq/observatoriodeasturias' && github.ref == 'refs/heads/preparar-piloto-pages'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Verificar los archivos publicos y crear la rama aislada
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code origin refs/heads/piloto-pages >/dev/null; then
+            echo "La rama piloto-pages ya existe. No se sobrescribe."
+            exit 1
+          fi
+          tmp="$(mktemp -d)"
+          export tmp
+          python3 - "$tmp/web" <<'PYTHON'
+          from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.request import build_opener, HTTPRedirectHandler, Request
+          from urllib.parse import quote, urlsplit
+          from hashlib import sha256
+          import base64, gzip, shutil, tempfile, time, sys, zipfile
+
+          class FixedOrigin(HTTPRedirectHandler):
+              def redirect_request(self, *args):
+                  new = urlsplit(args[-1])
+                  if new.scheme != 'https' or new.hostname not in {'www.observatoriodeasturias.es','observatoriodeasturias.es'}:
+                      raise ValueError('Redirección fuera del Observatorio')
+                  return super().redirect_request(*args)
+
+          def read_into(name, out, maxbytes):
+              url='https://www.observatoriodeasturias.es/'+quote(name)
+              for i in range(2):
+                  try:
+                      op=build_opener(FixedOrigin())
+                      with op.open(Request(url,headers={'User-Agent':'Observatorio de Asturias - copia de prueba GitHub Pages'}), timeout=55) as response:
+                          total=0
+                          while data:=response.read(1024*1024):
+                              total+=len(data)
+                              if total>maxbytes: raise ValueError('Tamaño inesperado')
+                              out.write(data)
+                          if total==0: raise ValueError('Archivo vacío')
+                      return
+                  except (OSError,ValueError):
+                      if i: raise
+                      out.seek(0)
+                      out.truncate()
+                      time.sleep(2)
+
+          root=Path(sys.argv[1])
+          root.mkdir(parents=True,exist_ok=False)
+          paths=gzip.decompress(base64.b64decode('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')).decode().splitlines()
+          assert len(paths)==len(set(paths))==285
+          html69=set('accesibilidad comercio_servicios cookies economia elecciones infraestructuras sector_primario territorio turismo'.split())
+          marker=b'<meta name="robots" content="noindex, nofollow">'
+          def copy(path):
+              dest=root/path
+              assert path[0:1] not in ('/','.') and '..' not in Path(path).parts and str(dest.resolve()).startswith(str(root.resolve())+'/')
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              with dest.open('wb') as f:
+                  read_into(path,f,25_000_000)
+              if dest.suffix=='.html':
+                  h=dest.read_bytes()
+                  if path=='meteorologia.html':
+                      off=54; add=b'\n'+marker
+                  else:
+                      off=69 if dest.stem in html69 else 43; add=marker+b'\r\n'
+                  dest.write_bytes(h[:off]+add+h[off:])
+              return f'{path}\t{sha256(dest.read_bytes()).hexdigest()}\n'
+
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              material=''.join(pool.map(copy,paths))
+          if sha256(material.encode()).hexdigest()!='cb97897f6af9a1742f40193c87cb87c22bfd7eeaa4be05d189329743fba89d99':
+              print('La fuente difiere de la copia revisada. No se crea la rama de publicación.',flush=True)
+              (root.parent/'descarga-verificada.tsv').write_text(material)
+              raise SystemExit(1)
+
+          for name,size,digest in [
+              ('mercado_laboral_observaciones',166399808,'fe39330e786f4bc9e9204bc910dfff01bab9f6f6428152d1eed95c3d18ee34b5'),
+              ('sector_primario_observaciones',89859790,'32366fc3967532ddd048b735d99bd7ac05be203b3f1e8b69e098486713b7626c'),
+          ]:
+              with tempfile.TemporaryDirectory() as td:
+                  csv=Path(td)/(name+'.csv')
+                  with csv.open('wb') as f:read_into('datos/'+csv.name,f,size)
+                  with csv.open('rb') as f: check=__import__('hashlib').file_digest(f,'sha256').hexdigest()
+                  assert csv.stat().st_size==size and check==digest,'El CSV no coincide con el verificado'
+                  with zipfile.ZipFile(root/'datos'/(name+'.zip'),'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+                      z.write(csv,csv.name)
+          (root/'.nojekyll').touch()
+          (root/'README.md').write_text('# Observatorio de Asturias · Copia de prueba\nEsta copia permite comprobar el sitio estático bajo un subdirectorio, sin sustituir el sitio oficial. Está marcada para que no se indexe. La versión de referencia sigue en https://www.observatoriodeasturias.es/.\n\nDescargas completas:\n- [Observaciones de Mercado laboral (CSV comprimido)](datos/mercado_laboral_observaciones.zip)\n- [Observaciones del Sector primario (CSV comprimido)](datos/sector_primario_observaciones.zip)\n\nCada ZIP contiene el CSV original sin alterar. Los datos y las fuentes de terceros conservan sus condiciones de reutilización. Este piloto no añade una licencia general ni contiene claves, copias de seguridad, vídeos ni archivos de trabajo.\n',encoding='utf-8')
+          assert sum(f.is_file() for f in root.rglob('*'))==289
+          print('Verificados 285 archivos y el contenido de 2 CSV comprimidos; 289 archivos preparados.',flush=True)
+          PYTHON
+          base=37ac72ad5defbb6b856d8568aeff500c8418c4f6
+          git -C "$tmp/web" init -q -b piloto-pages
+          git -C "$tmp/web" fetch "$GITHUB_WORKSPACE" "$base"
+          git -C "$tmp/web" reset --soft FETCH_HEAD
+          git -C "$tmp/web" read-tree --empty
+          git -C "$tmp/web" add --all
+          test "$(git -C "$tmp/web" ls-files | wc -l)" -eq 289
+          git -C "$tmp/web" -c user.name='Observatorio de Asturias' -c user.email='observatorio@users.noreply.github.com' commit -qm 'Copia de prueba del Observatorio de Asturias'
+          git fetch "$tmp/web" piloto-pages
+          git push origin FETCH_HEAD:refs/heads/piloto-pages
