@@ -1,0 +1,1873 @@
+﻿indicador;carburante;mes_precio;precio_eur_l;consumo_l_100km;ambito;codigo_ine;nombre;poblacion_2025;con_ruta;sin_ruta;coste_medio_eur_trayecto;hab_hasta_1_eur;hab_hasta_2_eur;hab_hasta_3_eur;hab_hasta_5_eur;hab_hasta_10_eur
+alimentacion;gasolina;2026-10;1,8126;7,89;Asturias;;Asturias;1015128;1009602;5526;0,19;973244;1002148;1007459;1009586;1009602
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33001;Allande;1507;1495;12;0,91;861;1264;1448;1495;1495
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33002;Aller;10007;9914;93;0,41;8342;9874;9906;9914;9914
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33003;Amieva;591;577;14;1,13;246;515;576;577;577
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33004;Avilés;75915;75915;0;0,08;75915;75915;75915;75915;75915
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33006;Bimenes;1632;1623;9;0,41;1623;1623;1623;1623;1623
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33007;Boal;1372;1298;74;0,49;942;1281;1298;1298;1298
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33008;Cabrales;1902;1879;23;0,49;1607;1777;1879;1879;1879
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33005;Belmonte de Miranda;1366;1359;7;2,61;0;356;1079;1343;1359
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33019;Colunga;3168;3168;0;0,26;2982;3168;3168;3168;3168
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33009;Cabranes;1095;1095;0;0,60;907;1095;1095;1095;1095
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33010;Candamo;1902;1886;16;0,67;1469;1886;1886;1886;1886
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33011;Cangas del Narcea;11290;11070;220;0,91;7019;8868;10233;11070;11070
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33012;Cangas de Onís;6366;6354;12;0,32;5632;6281;6354;6354;6354
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33013;Caravia;487;487;0;0,33;487;487;487;487;487
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33014;Carreño;10296;10250;46;0,25;9891;10250;10250;10250;10250
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33015;Caso;1444;1390;54;0,94;825;1334;1386;1390;1390
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33016;Castrillón;21986;21898;88;0,20;21715;21898;21898;21898;21898
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33017;Castropol;3201;3192;9;0,44;3062;3192;3192;3192;3192
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33018;Coaña;3314;3296;18;0,58;2982;3296;3296;3296;3296
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33020;Corvera de Asturias;15793;15779;14;0,12;15779;15779;15779;15779;15779
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33021;Cudillero;4896;4426;470;0,38;4010;4426;4426;4426;4426
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33030;Illas;1049;1049;0;1,00;512;1049;1049;1049;1049
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33022;Degaña;767;767;0;0,43;660;743;767;767;767
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33023;Franco, El;3740;3705;35;0,31;3400;3700;3705;3705;3705
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33024;Gijón;271259;271259;0;0,09;269714;271259;271259;271259;271259
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33025;Gozón;10396;10396;0;0,31;9761;10396;10396;10396;10396
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33026;Grado;9656;9542;114;0,31;8683;9252;9487;9542;9542
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33027;Grandas de Salime;767;766;1;0,54;575;742;763;766;766
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33028;Ibias;1084;1073;11;1,90;413;621;709;1073;1073
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33034;Valdés;10763;10696;67;0,37;9573;10372;10676;10696;10696
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33029;Illano;278;278;0;2,55;0;80;207;278;278
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33031;Langreo;38615;38615;0;0,16;38615;38615;38615;38615;38615
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33032;Laviana;12393;12298;95;0,21;12009;12298;12298;12298;12298
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33033;Lena;10411;10402;9;0,19;9977;10212;10397;10402;10402
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33035;Llanera;14010;14010;0;0,32;13520;14010;14010;14010;14010
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33036;Llanes;13529;13529;0;0,19;12938;13529;13529;13529;13529
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33037;Mieres;36368;36368;0;0,24;36368;36368;36368;36368;36368
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33038;Morcín;2459;2453;6;0,54;2240;2453;2453;2453;2453
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33039;Muros de Nalón;1953;1953;0;0,11;1953;1953;1953;1953;1953
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33064;Santo Adriano;283;282;1;0,66;205;282;282;282;282
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33040;Nava;5257;5033;224;0,29;4857;5033;5033;5033;5033
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33041;Navia;8039;7569;470;0,17;7527;7569;7569;7569;7569
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33042;Noreña;5127;5127;0;0,05;5053;5127;5127;5127;5127
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33043;Onís;746;614;132;0,22;597;614;614;614;614
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33044;Oviedo;223576;223576;0;0,09;222686;223576;223576;223576;223576
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33045;Parres;5141;4846;295;0,31;4594;4846;4846;4846;4846
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33046;Peñamellera Alta;496;496;0;1,57;0;496;496;496;496
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33047;Peñamellera Baja;1195;1195;0;0,38;1155;1161;1195;1195;1195
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33065;Sariego;1251;1251;0;0,29;1251;1251;1251;1251;1251
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33066;Siero;52997;52144;853;0,18;51456;52144;52144;52144;52144
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33048;Pesoz;134;133;1;1,18;77;123;133;133;133
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33049;Piloña;6729;6621;108;0,47;5641;6621;6621;6621;6621
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33050;Ponga;573;555;18;2,28;0;153;543;555;555
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33051;Pravia;7786;7768;18;0,22;7350;7768;7768;7768;7768
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33052;Proaza;690;685;5;0,50;601;685;685;685;685
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33053;Quirós;1141;1141;0;0,70;918;1123;1141;1141;1141
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33054;Regueras, Las;1881;1881;0;0,58;1567;1881;1881;1881;1881
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33055;Ribadedeva;1700;1700;0;0,20;1700;1700;1700;1700;1700
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33056;Ribadesella;5629;5629;0;0,34;5547;5629;5629;5629;5629
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33057;Ribera de Arriba;1852;1852;0;0,75;1700;1852;1852;1852;1852
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33058;Riosa;1684;1683;1;1,31;0;1672;1683;1683;1683
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33059;Salas;4766;4714;52;0,40;4192;4599;4698;4714;4714
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33060;San Martín del Rey Aurelio;15526;15363;163;0,11;15343;15363;15363;15363;15363
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33061;San Martín de Oscos;336;331;5;1,77;0;240;319;331;331
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33062;Santa Eulalia de Oscos;423;423;0;0,44;377;423;423;423;423
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33063;San Tirso de Abres;397;394;3;0,22;391;394;394;394;394
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33067;Sobrescobio;842;842;0;0,25;842;842;842;842;842
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33068;Somiedo;1045;1042;3;1,48;320;726;896;1042;1042
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33069;Soto del Barco;3816;3806;10;0,13;3806;3806;3806;3806;3806
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33070;Tapia de Casariego;3535;3524;11;0,29;3242;3524;3524;3524;3524
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33071;Taramundi;545;545;0;0,50;420;545;545;545;545
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33072;Teverga;1504;1496;8;0,49;1244;1496;1496;1496;1496
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33073;Tineo;8705;8630;75;0,75;5833;7680;8368;8630;8630
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33074;Vegadeo;3938;3926;12;0,24;3503;3910;3926;3926;3926
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33075;Villanueva de Oscos;244;241;3;1,58;14;201;241;241;241
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33076;Villaviciosa;15386;13848;1538;0,39;11319;13848;13848;13848;13848
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33077;Villayón;1052;1052;0;0,80;709;1028;1052;1052;1052
+alimentacion;gasolina;2026-10;1,8126;7,89;concejo;33078;Yernes y Tameza;134;134;0;2,44;0;0;134;134;134
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300101;Berducedo;120;116;4;0,28;100;116;116;116;116
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300102;Besullo;73;73;0;2,38;0;0;73;73;73
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300103;Bustantigo;18;18;0;2,62;0;0;18;18;18
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300104;Celón;81;81;0;0,93;53;81;81;81;81
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300105;Lago;10;10;0;0,94;5;10;10;10;10
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300106;Linares;43;43;0;1,13;4;43;43;43;43
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300107;Lomes;75;75;0;1,21;18;75;75;75;75
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300108;Parajas;41;41;0;1,64;0;41;41;41;41
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300109;Pola de Allande;591;591;0;0,11;591;591;591;591;591
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300110;San Emiliano;45;45;0;1,87;0;38;38;45;45
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300111;Santa Coloma;44;44;0;2,60;0;10;31;44;44
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300112;Valledor, San Martín del;65;57;8;1,56;0;37;57;57;57
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300113;Valledor, San Salvador del;56;56;0;3,01;0;0;29;56;56
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300114;Villagrufe;107;107;0;0,94;73;107;107;107;107
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300115;Villar de Sapos;16;16;0;2,10;0;3;16;16;16
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300116;Villavaser;52;52;0;0,99;17;52;52;52;52
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300117;Villaverde;70;70;0;1,59;0;60;70;70;70
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300201;Beyo;226;226;0;0,58;226;226;226;226;226
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300202;Bo;354;353;1;0,41;353;353;353;353;353
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300203;Cabanaquinta / Cabañaquinta;1346;1346;0;0,00;1346;1346;1346;1346;1346
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300204;Caborana;1088;1048;40;0,19;1048;1048;1048;1048;1048
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300205;Casomera;133;133;0;1,93;0;101;133;133;133
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300206;Conforcos;25;25;0;1,64;0;25;25;25;25
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300207;Cuergo;65;65;0;1,16;0;65;65;65;65
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300208;L.lamas;69;69;0;1,43;0;69;69;69;69
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300209;Morea / Moreda;3983;3970;13;0,08;3970;3970;3970;3970;3970
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300210;Murias;156;156;0;1,38;0;156;156;156;156
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300211;Nembra;283;270;13;0,70;261;270;270;270;270
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300212;Pel.luno;148;148;0;0,63;148;148;148;148;148
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300213;Pino, El;735;728;7;1,79;0;720;720;728;728
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300214;Piñeres;569;557;12;0,79;533;557;557;557;557
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300215;Santibanes de la Fuente;363;363;0;1,13;0;363;363;363;363
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300216;Serrapio;131;131;0;0,22;131;131;131;131;131
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300217;Soto;206;201;5;0,37;201;201;201;201;201
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300218;Vega;127;125;2;0,37;125;125;125;125;125
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300301;Amieva;62;62;0;2,40;0;0;61;62;62
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300303;Mian;245;245;0;1,08;79;245;245;245;245
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300302;Samartín;136;128;8;1,42;35;128;128;128;128
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300304;San Román;10;8;2;1,84;0;8;8;8;8
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300305;Sebarga;138;134;4;0,31;132;134;134;134;134
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300401;Avilés;71039;71039;0;0,07;71039;71039;71039;71039;71039
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300402;Madalena de Corros, La;491;491;0;0,20;491;491;491;491;491
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300405;Miranda;1534;1374;160;0,30;1374;1374;1374;1374;1374
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300403;San Cristóbal Entreviñas;2015;2015;0;0,17;2015;2015;2015;2015;2015
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300404;San Xuan de Nieva;16;16;0;0,34;16;16;16;16;16
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300406;Valliniello / Navarro;820;820;0;0,42;820;820;820;820;820
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300502;Almurfe;25;18;7;2,23;0;0;18;18;18
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300501;Augüera;69;69;0;4,03;0;0;23;53;69
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300504;Belmonte / Balmonte;517;517;0;3,03;0;0;423;517;517
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300503;Bixega;49;49;0;2,76;0;0;35;49;49
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300505;Castañéu;35;35;0;2,07;0;0;35;35;35
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300506;Cuevas;26;26;0;2,13;0;0;26;26;26
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300507;Estacas, Las;48;48;0;2,40;0;0;48;48;48
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300509;L.lamosu;22;22;0;3,55;0;0;0;22;22
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300508;Lleiguarda;112;112;0;2,52;0;0;89;112;112
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300510;Montoubu;23;23;0;4,11;0;0;0;23;23
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300511;Quintana;94;94;0;1,80;0;68;94;94;94
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300514;Samartín d'Ondes;34;34;0;4,20;0;0;0;34;34
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300513;Samartín de Llodón;152;152;0;1,65;0;152;152;152;152
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300512;San Bartolomé;136;136;0;1,28;0;136;136;136;136
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300515;Vigaña;24;24;0;3,86;0;0;0;24;24
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300601;Santu Medero;668;662;6;0,51;662;662;662;662;662
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300602;Santuyano / San Julián;739;739;0;0,27;739;739;739;739;739
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300603;Suares;225;222;3;0,59;222;222;222;222;222
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300701;Boal / Bual;781;768;13;0,14;768;768;768;768;768
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300702;Castrillón;153;152;1;1,47;0;138;152;152;152
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300703;Doiras;87;81;6;0,97;22;81;81;81;81
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300704;Lebredo;7;7;0;1,17;0;7;7;7;7
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300705;Ronda, La;47;47;0;1,58;0;44;47;47;47
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300706;Rozadas;121;89;32;1,32;0;89;89;89;89
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300707;Serandinas;176;154;22;0,16;152;154;154;154;154
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300801;Arenas, Las;763;763;0;0,09;763;763;763;763;763
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300802;Berodia;153;153;0;0,71;153;153;153;153;153
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300803;Bulnes;34;11;23;1,17;0;11;11;11;11
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300804;Carreña;373;373;0;0,34;373;373;373;373;373
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300805;Poo;150;150;0;0,02;150;150;150;150;150
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300806;Prado;163;163;0;1,02;89;163;163;163;163
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300807;Puertas;117;117;0;0,91;79;117;117;117;117
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300808;Sotres;102;102;0;2,51;0;0;102;102;102
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300809;Tielve;47;47;0;1,69;0;47;47;47;47
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300902;Fresnéu;285;285;0;0,86;163;285;285;285;285
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300903;Graméu;42;42;0;0,73;42;42;42;42;42
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300904;Pandenes;66;66;0;1,18;0;66;66;66;66
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300901;Santolaya;365;365;0;0,19;365;365;365;365;365
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300905;Torazu;216;216;0;0,79;216;216;216;216;216
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3300906;Viñón;121;121;0;0,52;121;121;121;121;121
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301001;Aces;72;72;0;0,38;72;72;72;72;72
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301002;Cueru;178;176;2;0,46;176;176;176;176;176
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301003;Fenoeda;187;187;0;0,56;182;187;187;187;187
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301004;Grullos;192;192;0;0,65;192;192;192;192;192
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301005;Llameiru;169;169;0;1,16;14;169;169;169;169
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301006;Murias;238;238;0;0,79;224;238;238;238;238
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301007;Praúa;82;82;0;0,86;44;82;82;82;82
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301008;San Román;278;278;0;0,06;278;278;278;278;278
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301009;San Tisu;123;123;0;0,47;123;123;123;123;123
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301010;Valle, El;124;124;0;0,43;124;124;124;124;124
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301011;Ventosa;259;245;14;1,41;40;245;245;245;245
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301201;Abamia;494;492;2;0,91;366;492;492;492;492
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301202;Cangues d'Onís / Cangas de Onís;4484;4484;0;0,08;4484;4484;4484;4484;4484
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301204;Cuadonga / Covadonga;50;50;0;1,61;0;50;50;50;50
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301206;Llabra;91;91;0;1,34;0;91;91;91;91
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301207;Margolles;213;213;0;1,18;38;213;213;213;213
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301203;Mestas de Con;297;297;0;0,77;260;297;297;297;297
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301208;Riera, La;83;83;0;1,16;0;83;83;83;83
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301205;Samartín de Grazanes;149;149;0;0,96;77;149;149;149;149
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301209;Triongu;248;248;0;0,40;233;248;248;248;248
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301210;Villanueva;174;174;0;0,37;174;174;174;174;174
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301211;Zardón;83;73;10;2,22;0;0;73;73;73
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301118;Abanceña;83;74;9;1,84;0;61;74;74;74
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301101;Adralés;104;96;8;0,68;96;96;96;96;96
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301103;Ambres;44;44;0;4,06;0;0;0;44;44
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301102;Auguera;84;84;0;1,96;0;48;84;84;84
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301106;Bergame;67;67;0;1,41;0;67;67;67;67
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301107;Berguñu;41;41;0;1,56;0;41;41;41;41
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301109;Bimeda;110;100;10;1,58;0;100;100;100;100
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301108;Bisuyu;152;151;1;2,17;0;31;151;151;151
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301128;Brañas / Leitariegos;46;46;0;3,47;0;0;0;46;46
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301110;Cangas del Narcea;5713;5711;2;0,04;5711;5711;5711;5711;5711
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301111;Carbachu;167;167;0;1,53;0;156;167;167;167
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301112;Carceda;142;142;0;1,28;40;142;142;142;142
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301113;Castanéu;65;64;1;1,61;0;64;64;64;64
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301114;Cibea;174;167;7;2,66;0;0;143;167;167
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301115;Cibuyu;177;177;0;1,43;0;160;177;177;177
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301117;Courias;295;295;0;0,38;295;295;295;295;295
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301121;Fontes de Corveiru;21;21;0;2,72;0;0;21;21;21
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301127;L.larón;6;6;0;2,37;0;0;6;6;6
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301130;L.linares;55;55;0;1,91;0;41;55;55;55
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301129;L.lumés;424;391;33;0,54;385;391;391;391;391
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301126;Larna;64;60;4;2,26;0;19;60;60;60
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301131;Maganes;26;26;0;2,79;0;0;26;26;26
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301132;Mieldes;77;77;0;2,30;0;0;77;77;77
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301133;Monesteriu d'Ermu;17;17;0;4,40;0;0;0;17;17
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301134;Montañas, Las;49;45;4;3,14;0;0;13;45;45
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301135;Naviegu;143;114;29;2,03;0;68;114;114;114
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301136;Noceda;75;75;0;3,64;0;0;0;75;75
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301137;Oubachu;27;24;3;3,01;0;0;2;24;24
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301139;Ounón;16;16;0;2,25;0;0;16;16;16
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301140;Piñera;51;51;0;1,29;0;51;51;51;51
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301142;Pousada de Rengos;184;184;0;2,66;0;0;161;184;184
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301143;Riela, La;242;237;5;0,97;140;237;237;237;237
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301146;Robléu de Teinás;140;136;4;3,61;0;0;14;136;136
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301144;Samartín de Sierra;128;115;13;1,42;0;100;115;115;115
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301120;San Cristóbal;105;99;6;0,86;63;83;99;99;99
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301116;San Pedru Culiema;90;90;0;2,57;0;2;78;90;90
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301105;San Pedru d'Arbas;35;35;0;2,65;0;0;35;35;35
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301104;San Xulianu;145;145;0;3,26;0;0;28;145;145
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301138;Santa Marina;129;126;3;0,42;126;126;126;126;126
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301141;Santianes;129;93;36;2,17;0;29;93;93;93
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301145;Santiáu de Sierra;141;141;0;2,18;0;88;116;141;141
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301119;Santolaya;113;100;13;0,38;100;100;100;100;100
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301148;Trones;155;150;5;1,50;0;131;150;150;150
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301147;Tubongu;192;192;0;1,58;2;192;192;192;192
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301149;Veiga de Rengos;216;216;0;2,85;0;0;185;216;216
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301150;Veigal.lagar;66;66;0;2,72;0;0;47;66;66
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301151;Vil.lacibrán;57;57;0;2,36;0;0;57;57;57
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301152;Vil.lalái;56;56;0;1,16;23;56;56;56;56
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301153;Vil.larmental;50;43;7;1,87;0;30;43;43;43
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301154;Vil.latexil;95;95;0;1,07;38;95;95;95;95
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301125;Xarceléi;77;62;15;1,52;0;57;62;62;62
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301122;Xedré;153;153;0;3,34;0;0;0;153;153
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301124;Xichón / Gillón;36;34;2;3,93;0;0;0;34;34
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301123;Xinestosu;41;41;0;3,29;0;0;0;41;41
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301301;Caravia la Alta;264;264;0;0,23;264;264;264;264;264
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301302;Caravia la Baja;223;223;0;0,45;223;223;223;223;223
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301401;Albandi;748;742;6;0,48;742;742;742;742;742
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301402;Ambás;194;194;0;1,05;54;194;194;194;194
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301403;Candás;6947;6944;3;0,08;6944;6944;6944;6944;6944
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301404;Carrió;112;112;0;0,63;112;112;112;112;112
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301406;Llorgozana;279;279;0;0,87;248;279;279;279;279
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301407;Perlora;684;676;8;0,21;676;676;676;676;676
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301409;Pieloro, El / Piedeloro;179;165;14;0,58;165;165;165;165;165
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301408;Prevera;172;172;0;0,61;172;172;172;172;172
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301410;Priendes;108;95;13;0,51;95;95;95;95;95
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301405;Quimarán / Guimarán;340;338;2;0,77;338;338;338;338;338
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301411;Tamón;264;264;0;0,68;264;264;264;264;264
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301412;Valle, El;269;269;0;1,11;81;269;269;269;269
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301501;Bueres;121;121;0;1,17;0;121;121;121;121
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301502;Caliao;138;138;0;1,62;0;138;138;138;138
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301503;Campu, El;298;298;0;0,07;298;298;298;298;298
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301504;Coballes;74;74;0;0,80;63;74;74;74;74
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301505;Felguerina, La;100;100;0;1,72;0;100;100;100;100
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301506;Orllé;92;92;0;0,62;92;92;92;92;92
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301507;Sobrecastiellu;333;333;0;0,97;227;333;333;333;333
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301509;Tarna;56;56;0;2,36;0;0;52;56;56
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301508;Tañes;178;178;0;0,96;145;178;178;178;178
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301510;Tozu, El;54;0;54;;0;0;0;0;0
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301601;Bayas;130;130;0;1,50;0;130;130;130;130
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301602;Laspra;11122;11122;0;0,10;11122;11122;11122;11122;11122
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301605;Naveces;563;563;0;0,76;563;563;563;563;563
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301606;Pillarno;769;769;0;0,75;731;769;769;769;769
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301607;Quiloño;915;915;0;0,35;915;915;915;915;915
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301608;Salinas;4273;4273;0;0,13;4273;4273;4273;4273;4273
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301603;Santa María del Mar;492;492;0;0,30;492;492;492;492;492
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301604;Santiago del Monte;314;314;0;0,82;299;314;314;314;314
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301701;Balmonte;163;163;0;0,55;147;163;163;163;163
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301702;Barres;534;534;0;0,24;534;534;534;534;534
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301703;Castropol;511;511;0;0,75;511;511;511;511;511
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301704;Figueiras, As;630;630;0;0,03;630;630;630;630;630
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301706;Piñeira;338;338;0;0,58;291;338;338;338;338
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301707;Presno;230;221;9;0,78;203;221;221;221;221
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301705;San Juan / San Xuan;339;339;0;0,90;290;339;339;339;339
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301708;Siares;162;162;0;0,52;162;162;162;162;162
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301709;Tol;294;294;0;0,15;294;294;294;294;294
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301801;Cartavio;547;547;0;0,66;547;547;547;547;547
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301802;Coaña;311;311;0;0,74;268;311;311;311;311
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301803;Folgueras;995;995;0;0,28;986;995;995;995;995
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301807;Lebredo;18;0;18;;0;0;0;0;0
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301804;Mohías;942;942;0;0,52;942;942;942;942;942
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301805;Trelles;216;216;0;1,19;35;216;216;216;216
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301806;Villacondide;285;285;0;1,01;204;285;285;285;285
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301901;Carrandi;95;95;0;0,77;95;95;95;95;95
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301902;Colunga;939;939;0;0,00;939;939;939;939;939
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301903;Gobiendes;264;264;0;0,38;264;264;264;264;264
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301904;Isla, La;172;172;0;0,04;172;172;172;172;172
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301905;Llastres;843;843;0;0,08;843;843;843;843;843
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301909;Llera, La;12;12;0;0,98;12;12;12;12;12
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301906;Lliberdón;170;170;0;1,49;0;170;170;170;170
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301908;Llue;164;164;0;0,70;164;164;164;164;164
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301910;Pernús;79;79;0;0,75;63;79;79;79;79
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301911;Pivierda;65;65;0;0,99;65;65;65;65;65
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301912;Riera, La;98;98;0;0,16;98;98;98;98;98
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301913;Sales;119;119;0;0,27;119;119;119;119;119
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3301914;San Xuan de la Duz;148;148;0;0,25;148;148;148;148;148
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302001;Campos, Los;3286;3286;0;0,11;3286;3286;3286;3286;3286
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302002;Cancienes;1636;1630;6;0,13;1630;1630;1630;1630;1630
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302003;Molleda;780;780;0;0,29;780;780;780;780;780
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302004;Solís;353;353;0;0,42;353;353;353;353;353
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302005;Trasona / Tresona;2272;2272;0;0,19;2272;2272;2272;2272;2272
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302007;Vegas, Las / Vegues, Les;7137;7137;0;0,04;7137;7137;7137;7137;7137
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302006;Villa;329;321;8;0,50;321;321;321;321;321
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302101;Ballota;213;213;0;1,36;0;213;213;213;213
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302102;Cudillero;1133;1133;0;0,00;1133;1133;1133;1133;1133
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302103;Faedo;122;122;0;1,17;43;122;122;122;122
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302105;Novellana;268;268;0;1,01;189;268;268;268;268
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302106;Oviñana;464;0;464;;0;0;0;0;0
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302107;Piñera;653;653;0;0,33;653;653;653;653;653
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302108;San Juan de Piñera;670;670;0;0,17;670;670;670;670;670
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302104;San Martín de Luiña;933;927;6;0,56;882;927;927;927;927
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302109;Soto de Luiña;440;440;0;0,30;440;440;440;440;440
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302202;Degaña;233;233;0;1,18;150;233;233;233;233
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302203;Trabáu;24;24;0;2,08;0;0;24;24;24
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302201;Zarréu;510;510;0;0,01;510;510;510;510;510
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302301;Arancedo;186;186;0;1,04;140;186;186;186;186
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302302;Braña, A;133;120;13;1,62;0;115;120;120;120
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302303;Caridá, A;1856;1856;0;0,06;1856;1856;1856;1856;1856
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302304;Llebredo;38;38;0;1,46;0;38;38;38;38
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302305;Miudes;502;502;0;0,44;502;502;502;502;502
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302306;San Xuan de Prendonés / San Juan de Prendonés;233;233;0;0,62;225;233;233;233;233
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302307;Valdepares;699;677;22;0,13;677;677;677;677;677
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302308;Villalmarzo;93;93;0;1,51;0;93;93;93;93
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302405;Abadía Cenero, L';1559;1559;0;0,96;732;1559;1559;1559;1559
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302403;Cabueñes;1596;1596;0;0,50;1596;1596;1596;1596;1596
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302404;Caldones;485;474;11;0,57;474;474;474;474;474
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302402;Castiello Bernueces;1241;1241;0;0,29;1241;1241;1241;1241;1241
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302406;Deva;741;698;43;0,70;698;698;698;698;698
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302407;Fano;220;220;0;0,86;194;220;220;220;220
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302408;Fresno;518;518;0;0,87;518;518;518;518;518
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302409;Gijón / Xixón;255940;255940;0;0,03;255940;255940;255940;255940;255940
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302410;Granda;701;701;0;0,25;701;701;701;701;701
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302414;Leorio / Llorio;453;453;0;0,35;453;453;453;453;453
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302413;Llavandera;366;366;0;0,49;366;366;366;366;366
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302415;Pedrera, La;908;908;0;0,49;908;908;908;908;908
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302417;Porceyo;783;783;0;0,30;783;783;783;783;783
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302416;Puao;211;211;0;0,58;211;211;211;211;211
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302419;Ruedes;125;125;0;0,99;59;125;125;125;125
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302411;Samartín de Güerces;360;360;0;0,37;360;360;360;360;360
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302423;San Andrés de los Tacones;135;135;0;0,88;135;135;135;135;135
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302420;Santurio;299;299;0;0,60;299;299;299;299;299
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302421;Serín;295;295;0;1,31;14;295;295;295;295
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302401;Valdornón;193;193;0;1,09;51;193;193;193;193
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302424;Vega;3426;3426;0;0,12;3426;3426;3426;3426;3426
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302425;Veriña;704;704;0;0,26;704;704;704;704;704
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302502;Bañugues;599;599;0;0,57;599;599;599;599;599
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302503;Bocines;516;516;0;0,35;516;516;516;516;516
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302504;Cardo;424;424;0;0,80;424;424;424;424;424
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302505;Eres;184;184;0;0,39;184;184;184;184;184
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302506;Llaviana;376;376;0;0,80;376;376;376;376;376
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302514;Lluanco / Luanco;5873;5873;0;0,02;5873;5873;5873;5873;5873
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302508;Mazaneda;157;157;0;1,20;0;157;157;157;157
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302510;Samartín de Podes;337;337;0;1,29;0;337;337;337;337
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302501;Santiao d'Ambiedes;629;629;0;0,88;629;629;629;629;629
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302509;Santolaya;687;687;0;0,25;687;687;687;687;687
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302511;Verdicio;238;238;0;0,87;238;238;238;238;238
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302512;Viodo;223;223;0;1,01;88;223;223;223;223
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302513;Vioño;153;153;0;0,76;147;153;153;153;153
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302601;Ambás;21;21;0;1,60;0;21;21;21;21
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302604;Berció;102;102;0;0,50;102;102;102;102;102
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302602;Báscones;214;214;0;0,80;153;214;214;214;214
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302605;Cabruñana;47;47;0;0,88;42;47;47;47;47
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302606;Castañéu;221;197;24;0,24;197;197;197;197;197
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302607;Cuaya;114;114;0;1,61;0;98;114;114;114
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302608;Freisnu, El;101;101;0;1,11;14;101;101;101;101
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302609;Grau / Grado;6756;6756;0;0,07;6756;6756;6756;6756;6756
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302612;Mata, La;481;444;37;0,26;444;444;444;444;444
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302615;Pereda;151;140;11;1,12;79;132;140;140;140
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302614;Peñaflor;234;234;0;0,24;234;234;234;234;234
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302616;Rañeces;85;85;0;0,96;50;85;85;85;85
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302617;Restiellu;29;23;6;2,87;0;0;23;23;23
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302618;Rodiles;38;37;1;1,20;0;37;37;37;37
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302619;Rubianu;9;9;0;2,01;0;2;9;9;9
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302620;Sama;143;142;1;0,90;126;142;142;142;142
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302611;Samartín;250;222;28;0,80;222;222;222;222;222
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302613;San Adrianu;0;0;0;;0;0;0;0;0
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302627;San Xuan;165;165;0;0,45;165;165;165;165;165
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302610;Santa María Grau;103;99;4;0,49;99;99;99;99;99
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302626;Santa María Villandás;67;65;2;2,44;0;2;65;65;65
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302621;Santianes de Molenes;102;102;0;2,48;0;0;102;102;102
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302622;Sorribas;23;23;0;1,64;0;23;23;23;23
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302623;Tolinas;12;12;0;3,82;0;0;0;12;12
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302603;Vayu;129;129;0;1,16;0;129;129;129;129
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302624;Vigaña;16;16;0;2,63;0;0;16;16;16
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302625;Villamarín;26;26;0;3,19;0;0;0;26;26
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302628;Villas, Las;17;17;0;3,64;0;0;0;17;17
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302701;Grandas de Salime;599;599;0;0,26;559;599;599;599;599
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302702;Mesa, A;27;27;0;0,92;16;27;27;27;27
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302703;Negueira;16;16;0;2,37;0;0;16;16;16
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302704;Penafonte;73;73;0;1,46;0;73;73;73;73
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302705;Trabada;42;42;0;1,69;0;37;42;42;42
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302706;Villarpedre;3;3;0;3,17;0;0;0;3;3
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302707;Vitos;7;6;1;1,38;0;6;6;6;6
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302801;Cecos;168;168;0;0,81;108;168;168;168;168
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302802;Coutos, Os;33;33;0;3,76;0;0;0;33;33
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302803;Ibias, San Antolín de;271;271;0;0,17;267;271;271;271;271
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302804;Marentes;36;36;0;0,97;28;36;36;36;36
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302805;Pelliceira;5;4;1;2,24;0;0;4;4;4
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302806;San Clemente;51;51;0;1,92;0;40;51;51;51
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302807;Sena;65;55;10;2,01;0;24;55;55;55
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302808;Seroiro;99;99;0;1,59;10;82;92;99;99
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302809;Sisterna;16;16;0;2,34;0;0;16;16;16
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302810;Taladrid;34;34;0;3,88;0;0;0;34;34
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302811;Tormaleo;306;306;0;3,76;0;0;16;306;306
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302901;Bullaso;57;57;0;2,23;0;14;57;57;57
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302905;Gío;19;19;0;1,99;0;19;19;19;19
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302902;Herías;29;29;0;3,20;0;0;4;29;29
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302903;Illano;159;159;0;2,55;0;47;127;159;159
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3302904;Ronda;14;14;0;3,21;0;0;0;14;14
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303001;Illas;615;615;0;0,97;307;615;615;615;615
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303002;Peral, La;229;229;0;1,43;0;229;229;229;229
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303003;Villa;205;205;0;0,61;205;205;205;205;205
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303101;Barros;15;9;6;0,46;9;9;9;9;9
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303102;Ciañu;1129;1101;28;0,29;1095;1101;1101;1101;1101
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303103;Felguera, La;610;595;15;0,33;595;595;595;595;595
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303104;Lada;552;532;20;0,49;532;532;532;532;532
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303105;Riañu;367;354;13;0,42;347;354;354;354;354
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303106;Sama;346;346;0;0,22;346;346;346;346;346
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303107;Tuilla / Tiuya;1006;955;51;0,16;955;955;955;955;955
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303108;Venta, La;271;240;31;0,83;221;240;240;240;240
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303201;Carrio;111;109;2;0,09;109;109;109;109;109
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303202;Condao, El;505;505;0;0,84;419;505;505;505;505
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303203;Entrialgo;210;208;2;0,26;208;208;208;208;208
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303204;Llorío;607;607;0;0,51;606;607;607;607;607
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303205;Pola Llaviana, La / Pola de Laviana;8384;8309;75;0,10;8309;8309;8309;8309;8309
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303206;Tiraña;1572;1561;11;0,10;1561;1561;1561;1561;1561
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303207;Tolivia;170;169;1;1,06;104;169;169;169;169
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303208;Villoria;834;830;4;0,67;693;830;830;830;830
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303301;Cabezón;19;19;0;1,35;0;19;19;19;19
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303302;Campumanes;625;621;4;0,05;621;621;621;621;621
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303303;Carabanzo;160;160;0;0,57;160;160;160;160;160
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303304;Casorvía;69;69;0;0,46;69;69;69;69;69
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303305;Castiel.lo;345;344;1;0,22;344;344;344;344;344
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303311;Chanos de Somerón;27;27;0;1,60;0;27;27;27;27
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303306;Columbiel.lo;110;110;0;0,31;110;110;110;110;110
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303307;Congostinas;15;15;0;1,46;0;15;15;15;15
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303309;Erías;61;61;0;0,56;61;61;61;61;61
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303308;Felgueras;112;112;0;0,72;112;112;112;112;112
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303312;Muñón Cimiru;74;74;0;0,57;74;74;74;74;74
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303324;Muñón Fondiru;129;129;0;0,20;129;129;129;129;129
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303314;Parana;31;31;0;1,15;0;31;31;31;31
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303313;Payares;101;101;0;2,22;0;1;96;101;101
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303315;Piñera;63;63;0;1,04;31;63;63;63;63
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303316;Pola, La;7448;7448;0;0,05;7448;7448;7448;7448;7448
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303317;Puentes, Las;75;75;0;0,94;75;75;75;75;75
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303318;Samiguel del Río;24;24;0;2,24;0;0;24;24;24
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303319;Sotiel.lo;54;54;0;0,36;54;54;54;54;54
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303320;Teyeo;91;91;0;1,76;0;54;91;91;91
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303321;Tuíza;29;29;0;2,73;0;0;29;29;29
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303322;Vil.layana;473;469;4;0,09;469;469;469;469;469
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303310;Xomezana;127;127;0;0,99;71;127;127;127;127
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303323;Zurea;149;149;0;0,70;149;149;149;149;149
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303501;Ables;391;391;0;0,38;391;391;391;391;391
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303502;Arlós;336;336;0;0,89;209;336;336;336;336
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303503;Bonielles;154;154;0;0,92;146;154;154;154;154
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303504;Cayés;406;406;0;0,47;406;406;406;406;406
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303505;Ferroñes;163;163;0;0,84;163;163;163;163;163
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303506;Llugo;4699;4699;0;0,14;4699;4699;4699;4699;4699
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303508;Posada;3432;3432;0;0,02;3432;3432;3432;3432;3432
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303507;Pruvia;2823;2823;0;0,57;2778;2823;2823;2823;2823
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303509;San Cucao;752;752;0;0,53;752;752;752;752;752
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303510;Santa Cruz;247;247;0;1,34;0;247;247;247;247
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303511;Villardebeyo;607;607;0;0,79;544;607;607;607;607
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303627;Andrín;152;152;0;0,02;152;152;152;152;152
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303601;Ardisana;274;274;0;1,22;0;274;274;274;274
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303602;Barro;447;447;0;0,32;447;447;447;447;447
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303603;Borbolla, La;153;153;0;0,36;153;153;153;153;153
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303604;Caldueño;177;177;0;1,51;0;177;177;177;177
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303605;Callejos, Los;48;48;0;0,89;48;48;48;48;48
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303606;Carranzo;110;110;0;0,08;110;110;110;110;110
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303607;Carriles, Los;75;75;0;0,80;75;75;75;75;75
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303608;Celorio;393;393;0;0,02;393;393;393;393;393
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303609;Cue;242;242;0;0,02;242;242;242;242;242
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303610;Hontoria;346;346;0;0,41;346;346;346;346;346
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303611;Llanes;5131;5131;0;0,03;5131;5131;5131;5131;5131
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303612;Malatería;30;30;0;1,06;0;30;30;30;30
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303613;Meré;99;99;0;1,20;0;99;99;99;99
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303614;Naves;150;150;0;0,62;150;150;150;150;150
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303615;Nueva;719;719;0;0,15;708;719;719;719;719
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303616;Parres;375;375;0;0,36;375;375;375;375;375
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303617;Pendueles;201;201;0;0,10;201;201;201;201;201
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303618;Poo;374;374;0;0,11;374;374;374;374;374
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303619;Porrúa;423;423;0;0,04;423;423;423;423;423
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303620;Posada;2028;2028;0;0,07;2028;2028;2028;2028;2028
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303621;Pría;499;499;0;0,44;499;499;499;499;499
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303628;Purón;32;32;0;0,99;32;32;32;32;32
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303622;Rales;84;84;0;0,46;84;84;84;84;84
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303623;San Roque del Acebal;360;360;0;0,03;360;360;360;360;360
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303624;Tresgrandas;61;61;0;0,41;61;61;61;61;61
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303625;Vibaño;332;332;0;0,62;332;332;332;332;332
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303626;Vidiago;214;214;0;0,43;214;214;214;214;214
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303701;Baíña;250;249;1;0,54;249;249;249;249;249
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303716;Cuna;415;413;2;0,41;413;413;413;413;413
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303702;Figareo;1854;1848;6;0,25;1848;1848;1848;1848;1848
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303703;Gal.legos;236;236;0;0,78;227;236;236;236;236
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303704;Lloreo;477;476;1;0,48;476;476;476;476;476
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303705;Mieres;21661;21661;0;0,04;21661;21661;21661;21661;21661
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303706;Mieres (Extrarradio);1256;1241;15;0,18;1241;1241;1241;1241;1241
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303707;Peña, La;682;666;16;0,23;666;666;666;666;666
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303708;Rebollá, La;249;249;0;0,12;249;249;249;249;249
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303709;Santa Cruz;744;739;5;0,31;739;739;739;739;739
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303710;Santa Rosa;1410;1409;1;0,58;1399;1409;1409;1409;1409
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303711;Santuyano;1038;1038;0;0,15;1038;1038;1038;1038;1038
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303712;Siana;737;737;0;0,25;737;737;737;737;737
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303713;Turón;3435;3403;32;0,20;3395;3403;3403;3403;3403
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303715;Urbiés;211;193;18;1,23;6;193;193;193;193
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303714;Uxo;1713;1713;0;0,03;1713;1713;1713;1713;1713
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303801;Argame;166;161;5;0,41;161;161;161;161;161
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303802;Foz, La;805;804;1;0,82;777;804;804;804;804
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303803;Peñerúes;165;165;0;1,20;0;165;165;165;165
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303804;Piñera, La;201;201;0;0,73;201;201;201;201;201
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303805;San Esteban;185;185;0;0,28;185;185;185;185;185
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303806;San Sebastián;128;128;0;0,75;107;128;128;128;128
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303807;Santolaya;809;809;0;0,14;809;809;809;809;809
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303901;Muros de Nalón;1514;1514;0;0,13;1514;1514;1514;1514;1514
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303902;San Esteban;439;439;0;0,06;439;439;439;439;439
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304001;Ceceda / Cecea;474;464;10;0,87;354;464;464;464;464
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304002;Cuenya;265;265;0;0,72;199;265;265;265;265
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304003;Nava;3770;3556;214;0,14;3556;3556;3556;3556;3556
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304004;Priandi;162;162;0;0,49;162;162;162;162;162
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304005;Remediu, El;340;340;0;0,49;340;340;340;340;340
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304006;Tresali;246;246;0;0,48;246;246;246;246;246
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304101;Andés;637;637;0;0,30;637;637;637;637;637
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304102;Anleo;493;493;0;0,79;489;493;493;493;493
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304103;Navia;3727;3727;0;0,05;3727;3727;3727;3727;3727
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304104;Piñera;330;330;0;0,32;330;330;330;330;330
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304105;Polavieja;170;170;0;0,58;132;170;170;170;170
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304106;Puerto de Vega;1677;1654;23;0,07;1654;1654;1654;1654;1654
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304107;Villanueva;479;464;15;0,36;464;464;464;464;464
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304108;Villapedre;526;94;432;0,31;94;94;94;94;94
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304201;Celles / Ceis;74;74;0;1,25;0;74;74;74;74
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304202;Noreña;5047;5047;0;0,03;5047;5047;5047;5047;5047
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304203;Santa Marina;6;6;0;0,39;6;6;6;6;6
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304301;Güensucesu;122;122;0;0,65;105;122;122;122;122
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304303;San Antoniu;144;12;132;0,51;12;12;12;12;12
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304302;Santa Eulalia;480;480;0;0,11;480;480;480;480;480
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304402;Bendones;236;236;0;0,65;236;236;236;236;236
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304404;Brañes;97;97;0;0,93;51;97;97;97;97
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304405;Caces;267;267;0;0,88;207;267;267;267;267
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304425;Caldes, Les;388;388;0;0,57;388;388;388;388;388
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304408;Godos;575;575;0;0,37;575;575;575;575;575
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304409;Llatores;682;668;14;0,54;668;668;668;668;668
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304411;Llimanes;860;860;0;0,35;860;860;860;860;860
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304412;Lloriana;230;230;0;0,41;230;230;230;230;230
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304413;Manxoya, La;1542;1542;0;0,45;1542;1542;1542;1542;1542
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304415;Naranco;93;93;0;0,36;93;93;93;93;93
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304416;Naves;111;111;0;1,00;33;111;111;111;111
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304418;Olloniego / Lluniego;935;924;11;0,10;924;924;924;924;924
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304419;Oviedo / Uviéu;208312;208312;0;0,01;208312;208312;208312;208312;208312
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304420;Pando;135;135;0;0,34;135;135;135;135;135
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304421;Perera;185;184;1;0,69;184;184;184;184;184
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304423;Pintoria;44;44;0;0,30;44;44;44;44;44
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304426;Puerto;193;193;0;0,91;193;193;193;193;193
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304410;Samiguel;333;333;0;0,47;333;333;333;333;333
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304427;San Claudio / San Cloyo;2716;2716;0;0,11;2716;2716;2716;2716;2716
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304407;San Esteban / San Isteba;793;793;0;0,41;793;793;793;793;793
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304417;San Pedru Nora;91;91;0;0,69;91;91;91;91;91
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304422;Santa Mariña de Piedramuelle;475;475;0;0,39;475;475;475;475;475
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304428;Santianes;58;58;0;0,31;58;58;58;58;58
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304414;Santolaya;221;207;14;0,48;207;207;207;207;207
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304429;Sograndio;391;391;0;0,46;391;391;391;391;391
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304430;Trubia;1914;1914;0;0,06;1914;1914;1914;1914;1914
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304401;Tudela Agüeria;586;586;0;0,75;586;586;586;586;586
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304431;Udrión;109;109;0;0,34;109;109;109;109;109
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304403;Veguín;697;697;0;0,98;632;697;697;697;697
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304432;Villaperi;307;299;8;0,74;240;299;299;299;299
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304501;Arriondas / Arriondes, Les;3118;2838;280;0,08;2838;2838;2838;2838;2838
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304517;Bode;53;53;0;0,40;53;53;53;53;53
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304502;Castiellu;76;76;0;1,08;27;76;76;76;76
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304503;Cayarga;62;52;10;0,89;30;52;52;52;52
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304504;Cofiñu;73;73;0;0,93;53;73;73;73;73
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304506;Fíos;44;44;0;0,68;44;44;44;44;44
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304507;Güera Deu, La;212;212;0;0,39;212;212;212;212;212
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304508;Llerandi;72;72;0;1,55;0;72;72;72;72
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304509;Margolles;22;22;0;1,22;0;22;22;22;22
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304510;Montes, Los;13;8;5;1,91;0;8;8;8;8
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304511;Nevares;101;101;0;0,51;101;101;101;101;101
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304513;Parres;380;380;0;0,40;380;380;380;380;380
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304512;Pendás;57;57;0;0,27;57;57;57;57;57
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304505;Santitomás;279;279;0;0,57;279;279;279;279;279
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304514;Sorribes;31;31;0;1,04;0;31;31;31;31
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304515;Viabañu;367;367;0;0,83;339;367;367;367;367
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304516;Villanueva;181;181;0;0,40;181;181;181;181;181
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304801;Pezós / Pesoz;134;133;1;1,18;77;123;133;133;133
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304601;Alles;155;155;0;1,86;0;155;155;155;155
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304602;Cáraves;14;14;0;1,61;0;14;14;14;14
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304603;Llonín;64;64;0;1,10;0;64;64;64;64
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304604;Mier;47;47;0;1,55;0;47;47;47;47
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304605;Oceño;58;58;0;1,35;0;58;58;58;58
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304606;Rozagás;22;22;0;1,20;0;22;22;22;22
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304607;Ruenes;103;103;0;1,65;0;103;103;103;103
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304608;Trescares;33;33;0;1,42;0;33;33;33;33
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304701;Abándames;127;127;0;0,48;127;127;127;127;127
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304702;Alevia;66;66;0;0,51;66;66;66;66;66
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304703;Buelles;102;102;0;0,69;102;102;102;102;102
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304704;Cuñaba;40;40;0;1,99;0;6;40;40;40
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304705;Merodio;74;74;0;0,74;74;74;74;74;74
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304709;Narganes;48;48;0;0,64;48;48;48;48;48
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304706;Panes;556;556;0;0,10;556;556;556;556;556
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304708;Siejo;89;89;0;0,11;89;89;89;89;89
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304707;Tobes;93;93;0;0,67;93;93;93;93;93
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304901;Anayo;93;81;12;1,46;0;81;81;81;81
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304902;Arteosa, L';68;68;0;1,20;0;68;68;68;68
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304903;Belonciu;302;284;18;0,86;225;284;284;284;284
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304904;Borines / Boriñes;166;166;0;1,05;45;166;166;166;166
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304905;Cerecea;184;184;0;0,97;53;184;184;184;184
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304906;Coya;368;361;7;0,81;324;361;361;361;361
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304907;Espinaréu;128;125;3;1,04;75;125;125;125;125
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304915;Infiesto / Infiestu, L';2346;2343;3;0,06;2342;2343;2343;2343;2343
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304908;Lludeña;43;37;6;0,61;37;37;37;37;37
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304909;Marea, La;46;27;19;1,76;0;27;27;27;27
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304911;Miyares;175;175;0;0,41;175;175;175;175;175
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304912;Montes, Los;97;95;2;1,67;0;95;95;95;95
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304913;Pintueles;128;128;0;1,05;54;128;128;128;128
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304914;Ques;149;139;10;0,53;139;139;139;139;139
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304917;San Román;233;233;0;0,54;233;233;233;233;233
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304916;San Xuan de Berbío;275;275;0;0,39;275;275;275;275;275
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304910;Santana de Maza;69;66;3;1,24;0;66;66;66;66
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304919;Sebares;755;755;0;0,71;651;755;755;755;755
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304918;Sellón;22;22;0;1,48;0;22;22;22;22
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304920;Sorribes;92;92;0;0,93;48;92;92;92;92
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304921;Tozu, El;25;0;25;;0;0;0;0;0
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304922;Valle;301;301;0;0,37;301;301;301;301;301
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304924;Vallobal;24;24;0;0,64;24;24;24;24;24
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3304923;Villamayor;640;640;0;0,17;640;640;640;640;640
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305001;Abiegos;27;27;0;2,41;0;0;27;27;27
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305002;Beleño, San Juan De;125;125;0;2,68;0;0;125;125;125
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305003;Carangas;8;8;0;2,33;0;0;8;8;8
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305004;Casielles;12;12;0;3,20;0;0;0;12;12
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305005;Cazo;153;153;0;1,22;0;153;153;153;153
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305006;San Ignacio;34;34;0;2,18;0;0;34;34;34
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305007;Sobrefoz;65;65;0;3,00;0;0;65;65;65
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305008;Taranes;74;70;4;2,47;0;0;70;70;70
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305009;Viego;75;61;14;2,91;0;0;61;61;61
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305101;Arango;228;210;18;0,93;142;210;210;210;210
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305102;Cordovero;71;71;0;0,76;71;71;71;71;71
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305103;Corias;157;157;0;0,71;157;157;157;157;157
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305104;Escoredo;55;55;0;0,76;55;55;55;55;55
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305105;Folgueras;165;165;0;1,11;56;165;165;165;165
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305106;Inclán;72;72;0;1,23;0;72;72;72;72
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305108;Pravia;5879;5879;0;0,05;5879;5879;5879;5879;5879
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305109;Pronga;44;44;0;0,65;44;44;44;44;44
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305110;Quinzanas;80;80;0;0,66;80;80;80;80;80
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305111;Sandamías;44;44;0;0,94;14;44;44;44;44
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305112;Santianes;512;512;0;0,54;512;512;512;512;512
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305113;Selgas;44;44;0;0,78;44;44;44;44;44
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305107;Somado;243;243;0;0,27;243;243;243;243;243
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305114;Villafría;75;75;0;0,87;53;75;75;75;75
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305115;Villavaler;117;117;0;1,55;0;117;117;117;117
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305201;Banduxu;38;33;5;1,45;0;33;33;33;33
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305202;Caranga;75;75;0;0,85;75;75;75;75;75
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305203;Llinares;39;39;0;1,23;0;39;39;39;39
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305204;Proacina;24;24;0;0,60;24;24;24;24;24
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305205;Proaza;264;264;0;0,04;264;264;264;264;264
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305208;Samartín;135;135;0;0,50;135;135;135;135;135
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305206;Sograndiu;70;70;0;0,68;70;70;70;70;70
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305207;Trespena;45;45;0;0,92;33;45;45;45;45
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305301;Agüeras, Las;135;135;0;0,99;91;135;135;135;135
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305302;Arroxo;65;65;0;0,29;65;65;65;65;65
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305304;Bermiego;58;58;0;1,21;4;58;58;58;58
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305303;Bárzana;290;290;0;0,11;290;290;290;290;290
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305305;Casares;77;77;0;0,50;77;77;77;77;77
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305308;Chanuces;46;46;0;0,88;44;46;46;46;46
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305306;Cinfuegos;58;58;0;1,39;36;40;58;58;58
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305307;L.lindes;58;58;0;1,54;0;58;58;58;58
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305309;Muriel.los;26;26;0;0,77;26;26;26;26;26
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305310;Nimbra;104;104;0;0,68;104;104;104;104;104
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305311;Pedroveya;36;36;0;1,77;0;36;36;36;36
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305312;Ricao;74;74;0;0,92;67;74;74;74;74
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305313;Salceo;114;114;0;0,67;114;114;114;114;114
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305401;Biedes;241;241;0;0,71;236;241;241;241;241
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305406;Escampleru, L';657;657;0;0,24;657;657;657;657;657
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305402;Santuyanu;313;313;0;0,59;313;313;313;313;313
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305403;Sotu;113;113;0;0,81;85;113;113;113;113
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305404;Tresmonte;281;281;0;1,45;0;281;281;281;281
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305405;Valdunu;276;276;0;0,31;276;276;276;276;276
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305501;Colombres;1294;1294;0;0,10;1294;1294;1294;1294;1294
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305502;Noriega;249;249;0;0,52;249;249;249;249;249
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305503;San Juan;157;157;0;0,51;157;157;157;157;157
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305601;Berbes;75;75;0;0,97;75;75;75;75;75
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305602;Collera;723;723;0;0,62;723;723;723;723;723
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305605;Llinares;115;115;0;1,13;35;115;115;115;115
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305606;Moru;293;293;0;0,69;291;293;293;293;293
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305607;Ribadesella / Ribeseya;2640;2640;0;0,15;2640;2640;2640;2640;2640
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305609;Samiguel d'Ucio;372;372;0;0,37;372;372;372;372;372
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305604;San Esteban;1174;1174;0;0,34;1174;1174;1174;1174;1174
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305608;Santianes del Agua;116;116;0;0,58;116;116;116;116;116
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305603;Xuncu;121;121;0;0,42;121;121;121;121;121
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305701;Ferreros;767;767;0;0,76;759;767;767;767;767
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305702;Palombar;144;144;0;1,22;0;144;144;144;144
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305703;Perera;356;356;0;0,72;356;356;356;356;356
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305704;Soto Ribera;380;380;0;0,57;380;380;380;380;380
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305705;Teyego;205;205;0;0,76;205;205;205;205;205
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305801;Riosa;1684;1683;1;1,31;0;1672;1683;1683;1683
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305901;Alava;36;36;0;2,01;0;16;36;36;36
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305902;Ardesaldo;113;113;0;0,91;79;113;113;113;113
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305904;Bodenaya;119;119;0;0,30;119;119;119;119;119
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305905;Camuño;72;69;3;0,78;62;69;69;69;69
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305906;Cermoño;100;100;0;1,10;35;100;100;100;100
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305907;Cornellana;711;704;7;0,07;704;704;704;704;704
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305912;Espina, La;435;435;0;0,08;435;435;435;435;435
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305913;Godán;105;105;0;0,44;105;105;105;105;105
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305914;Idarga;90;90;0;0,65;90;90;90;90;90
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305916;Lavio;156;136;20;2,03;7;57;136;136;136
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305917;Linares;63;63;0;0,90;30;63;63;63;63
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305915;Láneo;87;87;0;0,95;87;87;87;87;87
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305918;Mallecina;123;123;0;0,59;123;123;123;123;123
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305919;Malleza;186;186;0;0,42;165;186;186;186;186
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305920;Millara;16;16;0;3,33;0;0;0;16;16
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305921;Priero;52;52;0;0,98;29;52;52;52;52
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305923;Salas;1439;1439;0;0,04;1439;1439;1439;1439;1439
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305908;San Antolín de las Dorigas;30;30;0;0,55;30;30;30;30;30
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305909;San Esteban de las Dorigas;86;86;0;0,47;86;86;86;86;86
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305910;San Justo de las Dorigas;45;45;0;0,64;45;45;45;45;45
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305922;San Vicente;104;104;0;0,45;104;104;104;104;104
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305911;Santa Eulalia de Las Dorigas;112;112;0;0,66;112;112;112;112;112
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305903;Santiago de la Barca;24;17;7;0,75;17;17;17;17;17
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305924;Santullano;32;31;1;1,31;0;31;31;31;31
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305925;Soto de los Infantes;67;67;0;1,26;0;67;67;67;67
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305926;Viescas;53;53;0;0,93;20;53;53;53;53
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305927;Villamar;65;65;0;0,33;65;65;65;65;65
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3305928;Villazón;245;231;14;0,70;204;231;231;231;231
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306101;Illano;8;8;0;2,91;0;0;8;8;8
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306102;Labiarón;47;46;1;2,16;0;0;46;46;46
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306103;Oscos;265;265;0;1,61;0;240;265;265;265
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306104;Pesoz;16;12;4;3,24;0;0;0;12;12
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306001;Blimea;2908;2888;20;0,05;2888;2888;2888;2888;2888
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306002;Cocañín;729;690;39;0,61;677;690;690;690;690
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306004;Samartín;3549;3501;48;0,07;3501;3501;3501;3501;3501
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306003;San Andrés de Llinares;8009;7968;41;0,09;7968;7968;7968;7968;7968
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306005;Santa Bárbara / Santa Bárbola;331;316;15;0,53;309;316;316;316;316
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306301;San Tiso;397;394;3;0,22;391;394;394;394;394
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306201;Santa Eulalia de Oscos;423;423;0;0,44;377;423;423;423;423
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306401;Castañeo'l Monte;28;27;1;0,68;27;27;27;27;27
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306402;Llavares;44;44;0;1,16;0;44;44;44;44
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306403;Tuñón;74;74;0;0,85;41;74;74;74;74
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306404;Villanueva;137;137;0;0,40;137;137;137;137;137
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306501;Narzana;334;334;0;0,33;334;334;334;334;334
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306502;San Román;179;179;0;0,62;179;179;179;179;179
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306503;Santiago;738;738;0;0,19;738;738;738;738;738
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306601;Anes / Samartindianes;1349;1349;0;0,77;965;1349;1349;1349;1349
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306602;Aramil;386;386;0;0,47;386;386;386;386;386
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306605;Argüelles / Argüeyes;433;433;0;0,37;433;433;433;433;433
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306607;Bobes / Valbona;529;521;8;0,66;456;521;521;521;521
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306608;Carrera, La;5062;5062;0;0,08;5062;5062;5062;5062;5062
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306609;Celles / Ceis;280;280;0;0,41;280;280;280;280;280
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306611;Collao;493;493;0;0,34;493;493;493;493;493
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306610;Collá, La;210;210;0;1,20;46;210;210;210;210
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306603;Cuto, El;147;147;0;0,19;147;147;147;147;147
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306613;Feleches;601;601;0;0,27;601;601;601;601;601
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306614;Granda;1640;936;704;0,26;936;936;936;936;936
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306615;Hevia;988;988;0;0,49;988;988;988;988;988
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306616;Lieres;1224;1224;0;0,12;1224;1224;1224;1224;1224
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306617;Llimanes;293;293;0;0,50;293;293;293;293;293
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306618;Lugones / Llugones;13350;13350;0;0,06;13350;13350;13350;13350;13350
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306619;Marcenao;146;146;0;0,39;146;146;146;146;146
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306620;Muñó;359;262;97;0,94;202;262;262;262;262
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306621;Paranza, La;15;15;0;1,17;0;15;15;15;15
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306622;Pola Siero, La;12936;12936;0;0,01;12936;12936;12936;12936;12936
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306626;Samartino;1023;1023;0;0,45;1023;1023;1023;1023;1023
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306606;Samiguel;233;233;0;0,60;233;233;233;233;233
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306612;Santa Marina;181;178;3;0,57;178;178;178;178;178
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306629;Santa Marta Carbayín;768;768;0;0,37;768;768;768;768;768
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306604;Santiago Arenas / Carbayín;1123;1123;0;0,16;1123;1123;1123;1123;1123
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306628;Santolaya de Vixil;179;179;0;0,62;179;179;179;179;179
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306623;Tiñana;1046;1046;0;0,60;1046;1046;1046;1046;1046
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306630;Trespando;167;167;0;0,53;167;167;167;167;167
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306625;Valdesoto;1766;1766;0;0,57;1766;1766;1766;1766;1766
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306627;Viella;6070;6029;41;0,22;6029;6029;6029;6029;6029
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306701;Llaíñes / Ladines;65;65;0;0,69;65;65;65;65;65
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306702;Oviñana;562;562;0;0,10;562;562;562;562;562
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306703;Soto;215;215;0;0,52;215;215;215;215;215
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306801;Aguino;24;24;0;0,73;24;24;24;24;24
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306802;Clavillas;47;47;0;1,77;0;39;47;47;47
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306815;Corés;33;33;0;3,24;0;0;0;33;33
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306803;Coto, El;47;47;0;0,57;47;47;47;47;47
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306805;Gua;84;84;0;0,83;53;84;84;84;84
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306806;Morteras, Las;45;45;0;2,03;0;9;45;45;45
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306807;Pigüeces;50;50;0;2,15;0;12;50;50;50
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306808;Pigüeña;78;78;0;2,92;0;0;42;78;78
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306809;Pola de Somiedo;205;205;0;0,11;196;205;205;205;205
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306810;Puerto, El;58;58;0;1,79;0;58;58;58;58
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306811;Riera, La;71;71;0;1,25;0;71;71;71;71
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306812;Valle de Lago;83;83;0;1,15;0;83;83;83;83
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306813;Veigas;50;47;3;1,16;0;47;47;47;47
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306814;Villar de Vildas;77;77;0;3,58;0;0;0;77;77
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306804;Éndriga;93;93;0;1,88;0;47;93;93;93
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306901;Corrada, La;416;416;0;0,45;416;416;416;416;416
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306902;Ranón;1577;1577;0;0,07;1577;1577;1577;1577;1577
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306903;Riberas;345;335;10;0,44;335;335;335;335;335
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3306904;Sotu;1478;1478;0;0,05;1478;1478;1478;1478;1478
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307001;Campos y Salave;305;299;6;0,35;299;299;299;299;299
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307002;Roda, La;491;491;0;1,09;209;491;491;491;491
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307003;Serantes;596;591;5;0,30;591;591;591;591;591
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307004;Tapia de Casariego;2143;2143;0;0,09;2143;2143;2143;2143;2143
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307101;Bres;77;77;0;0,94;47;77;77;77;77
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307102;Ouria;68;68;0;1,18;16;68;68;68;68
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307103;Taramundi;354;354;0;0,18;354;354;354;354;354
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307104;Veigas, As;46;46;0;1,24;3;46;46;46;46
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307201;Alesga;80;80;0;0,81;80;80;80;80;80
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307202;Barrio;26;26;0;1,10;0;26;26;26;26
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307203;Carrea;52;52;0;0,52;52;52;52;52;52
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307204;Focella, La;5;5;0;1,75;0;5;5;5;5
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307206;Plaza, La;634;634;0;0,07;634;634;634;634;634
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307205;Páramo;90;90;0;1,45;0;90;90;90;90
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307207;Riello;102;102;0;0,29;102;102;102;102;102
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307208;Santianes;214;206;8;0,63;206;206;206;206;206
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307209;Taja;54;54;0;1,48;0;54;54;54;54
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307210;Torce;13;13;0;1,31;0;13;13;13;13
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307211;Urria;19;19;0;1,13;0;19;19;19;19
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307212;Villamayor;46;46;0;1,03;1;46;46;46;46
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307213;Villanueva;169;169;0;0,65;169;169;169;169;169
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307301;Arganza;121;115;6;1,62;0;115;115;115;115
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307305;Bourres;79;79;0;0,50;79;79;79;79;79
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307306;Brañal.longa;68;67;1;1,02;36;67;67;67;67
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307307;Bustiel.lu;55;51;4;0,26;51;51;51;51;51
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307304;Bárzana;195;195;0;1,17;66;195;195;195;195
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307308;Caeras;105;104;1;2,69;0;0;94;104;104
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307302;Campucaldera;121;121;0;0,98;60;121;121;121;121
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307310;Cezures;31;31;0;1,25;0;31;31;31;31
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307311;Col.lada;89;87;2;1,27;11;87;87;87;87
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307312;Fastias;76;76;0;1,82;0;76;76;76;76
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307313;Francos;63;63;0;1,13;0;63;63;63;63
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307315;Merías;46;46;0;0,63;46;46;46;46;46
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307317;Muñalén;64;64;0;3,08;0;0;38;64;64
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307318;Naraval;113;113;0;3,24;0;0;22;113;113
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307319;Navelgas;334;334;0;2,69;0;0;283;334;334
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307320;Nieres;112;112;0;1,86;0;82;112;112;112
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307321;Oubona;175;173;2;1,13;43;173;173;173;173
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307322;Pedregal, El;151;142;9;0,52;142;142;142;142;142
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307325;Porciles;58;58;0;1,04;20;58;58;58;58
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307326;Pozón, El;60;60;0;1,08;23;60;60;60;60
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307323;Preda, La;217;210;7;0,39;185;210;210;210;210
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307328;Rel.lanos;83;80;3;3,38;0;0;17;80;80
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307329;Rodical, El;73;73;0;0,58;73;73;73;73;73
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307333;Samartín de Semproniana;185;185;0;0,47;185;185;185;185;185
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307327;San Esteban de Rel.lamiegu;124;124;0;1,20;0;124;124;124;124
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307330;San Fagondu;107;107;0;1,57;0;107;107;107;107
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307331;San Fliz;165;165;0;1,39;0;165;165;165;165
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307332;San Frichosu;91;91;0;1,97;19;19;91;91;91
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307334;Sangoñéu;120;120;0;0,59;101;120;120;120;120
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307336;Santianes;106;105;1;0,33;100;105;105;105;105
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307309;Santiáu;114;110;4;0,90;95;110;110;110;110
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307335;Santolaya;345;338;7;0,14;338;338;338;338;338
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307316;Santolaya de Miñu;115;109;6;2,35;12;12;101;109;109
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307324;Santuyanu;266;266;0;0,59;257;266;266;266;266
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307337;Sobráu;123;123;0;1,35;0;123;123;123;123
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307338;Sorriba;92;92;0;1,06;29;92;92;92;92
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307303;Soutu;84;84;0;0,40;84;84;84;84;84
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307339;Tabláu;111;107;4;1,62;0;107;107;107;107
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307340;Tinéu;3497;3494;3;0,05;3485;3494;3494;3494;3494
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307341;Troncéu;88;88;0;0,45;88;88;88;88;88
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307342;Tuña;179;179;0;0,16;179;179;179;179;179
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307343;Vil.latresmil;219;219;0;1,48;26;219;219;219;219
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307314;Xinestaza;29;14;15;1,52;0;14;14;14;14
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307344;Zardaín;56;56;0;2,93;0;0;43;56;56
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303401;Alienes;46;46;0;2,11;0;11;46;46;46
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303402;Arcallana;149;134;15;1,64;20;100;134;134;134
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303403;Ayones;184;184;0;1,52;0;161;184;184;184
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303404;Barcia;753;738;15;0,38;647;738;738;738;738
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303405;Cadavedo;433;433;0;0,07;433;433;433;433;433
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303406;Canero;833;833;0;0,38;824;833;833;833;833
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303407;Carcedo;195;195;0;0,49;195;195;195;195;195
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303408;Castañeo;101;101;0;1,80;0;72;101;101;101
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303409;Luarca;4428;4428;0;0,03;4428;4428;4428;4428;4428
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303410;Montaña, La;390;360;30;1,67;110;188;348;360;360
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303411;Muñás;265;258;7;1,03;169;258;258;258;258
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303412;Otur;495;495;0;0,19;495;495;495;495;495
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303413;Paredes;297;297;0;1,45;78;266;289;297;297
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303414;Santiago;1055;1055;0;0,33;1055;1055;1055;1055;1055
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3303415;Trevías;1139;1139;0;0,57;1119;1139;1139;1139;1139
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307401;Abres;185;185;0;1,06;0;185;185;185;185
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307402;Guiar;27;27;0;1,61;0;27;27;27;27
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307403;Meredo;215;203;12;1,21;117;196;203;203;203
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307404;Paramios;79;79;0;1,73;0;70;79;79;79
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307405;Piantón;428;428;0;0,48;382;428;428;428;428
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307406;Veiga, A / Vegadeo;3004;3004;0;0,04;3004;3004;3004;3004;3004
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307501;Martul;14;14;0;0,90;10;14;14;14;14
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307502;San Cristobo;9;6;3;1,99;0;5;6;6;6
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307504;Vilanova;142;142;0;1,76;0;103;142;142;142
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307503;Xestoso;79;79;0;1,33;4;79;79;79;79
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307601;Amandi;434;417;17;0,29;417;417;417;417;417
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307603;Argüeru;621;621;0;0,96;87;621;621;621;621
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307627;Arnín;5;5;0;1,08;0;5;5;5;5
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307604;Arroes;446;445;1;0,32;445;445;445;445;445
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307605;Bedriñana;178;167;11;0,55;167;167;167;167;167
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307606;Breceña;82;76;6;1,17;3;76;76;76;76
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307607;Bustiu, El;55;48;7;1,09;0;48;48;48;48
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307608;Camoca;111;101;10;0,71;93;101;101;101;101
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307609;Candanal;190;190;0;1,36;49;190;190;190;190
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307610;Carda;61;55;6;0,31;55;55;55;55;55
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307611;Careñes;212;212;0;0,53;212;212;212;212;212
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307612;Castiellu;373;373;0;0,20;358;373;373;373;373
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307613;Cazanes;136;135;1;0,48;135;135;135;135;135
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307614;Celada;113;102;11;1,05;10;102;102;102;102
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307615;Coru;94;90;4;0,89;72;90;90;90;90
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307616;Fuentes;129;116;13;0,28;116;116;116;116;116
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307617;Grases;96;73;23;0,57;73;73;73;73;73
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307619;Llera, La;12;12;0;1,04;0;12;12;12;12
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307618;Llugás;79;60;19;0,65;60;60;60;60;60
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307620;Madalena, La;38;36;2;0,84;27;36;36;36;36
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307622;Miravalles;121;103;18;0,78;95;103;103;103;103
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307623;Niévares;52;52;0;1,15;17;52;52;52;52
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307624;Oles;416;388;28;1,11;70;388;388;388;388
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307626;Pion;406;406;0;0,87;389;406;406;406;406
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307628;Priesca;95;53;42;1,08;16;53;53;53;53
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307629;Pueyes;172;170;2;1,12;60;170;170;170;170
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307630;Quintes;770;313;457;0,24;313;313;313;313;313
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307631;Quintueles;889;119;770;0,52;119;119;119;119;119
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307632;Rales;25;19;6;1,48;0;19;19;19;19
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307633;Rozaes;116;108;8;1,66;2;108;108;108;108
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307639;Samartín de Vallés;71;71;0;1,61;0;71;71;71;71
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307621;Samartín del Mar;236;236;0;1,02;152;236;236;236;236
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307634;San Justo / San Xusto;410;374;36;0,52;374;374;374;374;374
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307602;San Pedru Ambás;108;104;4;0,93;75;104;104;104;104
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307625;Santa Eugenia / Santoxenia;33;33;0;1,32;6;33;33;33;33
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307635;Seloriu;491;488;3;1,08;63;488;488;488;488
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307636;Tazones;194;194;0;1,48;0;194;194;194;194
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307637;Tornón;191;173;18;0,58;173;173;173;173;173
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307638;Valdebárcena;119;104;15;1,27;10;104;104;104;104
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307640;Villaverde;233;233;0;0,62;233;233;233;233;233
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307641;Villaviciosa;6773;6773;0;0,00;6773;6773;6773;6773;6773
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307701;Arbón;177;177;0;1,14;57;177;177;177;177
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307706;Busmente - Herías - Muria, La;114;114;0;0,63;114;114;114;114;114
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307702;Oneta;104;104;0;1,00;72;104;104;104;104
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307703;Parlero;102;102;0;1,77;0;78;102;102;102
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307704;Ponticiella;228;228;0;0,47;211;228;228;228;228
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307705;Villayón;327;327;0;0,54;255;327;327;327;327
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307801;Tameza;68;68;0;2,28;0;0;68;68;68
+alimentacion;gasolina;2026-10;1,8126;7,89;parroquia;3307802;Yernes;66;66;0;2,62;0;0;66;66;66
+alimentacion;gasoleo;2026-10;1,9462;6,88;Asturias;;Asturias;1015128;1009602;5526;0,18;977082;1002929;1007968;1009599;1009602
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33001;Allande;1507;1495;12;0,85;915;1302;1479;1495;1495
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33002;Aller;10007;9914;93;0,39;8569;9880;9906;9914;9914
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33003;Amieva;591;577;14;1,06;314;515;577;577;577
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33004;Avilés;75915;75915;0;0,08;75915;75915;75915;75915;75915
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33006;Bimenes;1632;1623;9;0,39;1623;1623;1623;1623;1623
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33007;Boal;1372;1298;74;0,46;1027;1284;1298;1298;1298
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33008;Cabrales;1902;1879;23;0,46;1700;1777;1879;1879;1879
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33005;Belmonte de Miranda;1366;1359;7;2,45;0;417;1107;1356;1359
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33019;Colunga;3168;3168;0;0,25;2982;3168;3168;3168;3168
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33009;Cabranes;1095;1095;0;0,56;1029;1095;1095;1095;1095
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33010;Candamo;1902;1886;16;0,63;1518;1886;1886;1886;1886
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33011;Cangas del Narcea;11290;11070;220;0,85;7079;9026;10438;11070;11070
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33012;Cangas de Onís;6366;6354;12;0,30;5790;6291;6354;6354;6354
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33013;Caravia;487;487;0;0,31;487;487;487;487;487
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33014;Carreño;10296;10250;46;0,23;9948;10250;10250;10250;10250
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33015;Caso;1444;1390;54;0,88;871;1334;1386;1390;1390
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33016;Castrillón;21986;21898;88;0,19;21731;21898;21898;21898;21898
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33017;Castropol;3201;3192;9;0,42;3158;3192;3192;3192;3192
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33018;Coaña;3314;3296;18;0,54;3021;3296;3296;3296;3296
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33020;Corvera de Asturias;15793;15779;14;0,11;15779;15779;15779;15779;15779
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33021;Cudillero;4896;4426;470;0,36;4026;4426;4426;4426;4426
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33030;Illas;1049;1049;0;0,94;555;1049;1049;1049;1049
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33022;Degaña;767;767;0;0,41;660;767;767;767;767
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33023;Franco, El;3740;3705;35;0,29;3400;3705;3705;3705;3705
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33024;Gijón;271259;271259;0;0,08;269714;271259;271259;271259;271259
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33025;Gozón;10396;10396;0;0,29;9897;10396;10396;10396;10396
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33026;Grado;9656;9542;114;0,29;8762;9298;9513;9542;9542
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33027;Grandas de Salime;767;766;1;0,50;575;742;766;766;766
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33028;Ibias;1084;1073;11;1,78;414;621;709;1073;1073
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33034;Valdés;10763;10696;67;0,35;9615;10479;10688;10696;10696
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33029;Illano;278;278;0;2,39;0;95;250;278;278
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33031;Langreo;38615;38615;0;0,15;38615;38615;38615;38615;38615
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33032;Laviana;12393;12298;95;0,19;12045;12298;12298;12298;12298
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33033;Lena;10411;10402;9;0,17;9977;10234;10397;10402;10402
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33035;Llanera;14010;14010;0;0,30;13626;14010;14010;14010;14010
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33036;Llanes;13529;13529;0;0,17;12968;13529;13529;13529;13529
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33037;Mieres;36368;36368;0;0,23;36368;36368;36368;36368;36368
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33038;Morcín;2459;2453;6;0,51;2271;2453;2453;2453;2453
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33039;Muros de Nalón;1953;1953;0;0,11;1953;1953;1953;1953;1953
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33064;Santo Adriano;283;282;1;0,62;205;282;282;282;282
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33040;Nava;5257;5033;224;0,27;5033;5033;5033;5033;5033
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33041;Navia;8039;7569;470;0,16;7527;7569;7569;7569;7569
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33042;Noreña;5127;5127;0;0,04;5053;5127;5127;5127;5127
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33043;Onís;746;614;132;0,21;597;614;614;614;614
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33044;Oviedo;223576;223576;0;0,08;222686;223576;223576;223576;223576
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33045;Parres;5141;4846;295;0,29;4625;4846;4846;4846;4846
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33046;Peñamellera Alta;496;496;0;1,47;0;496;496;496;496
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33047;Peñamellera Baja;1195;1195;0;0,36;1155;1195;1195;1195;1195
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33065;Sariego;1251;1251;0;0,27;1251;1251;1251;1251;1251
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33066;Siero;52997;52144;853;0,17;51456;52144;52144;52144;52144
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33048;Pesoz;134;133;1;1,11;80;123;133;133;133
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33049;Piloña;6729;6621;108;0,44;5883;6621;6621;6621;6621
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33050;Ponga;573;555;18;2,13;61;153;555;555;555
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33051;Pravia;7786;7768;18;0,21;7459;7768;7768;7768;7768
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33052;Proaza;690;685;5;0,47;613;685;685;685;685
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33053;Quirós;1141;1141;0;0,66;918;1123;1141;1141;1141
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33054;Regueras, Las;1881;1881;0;0,55;1615;1881;1881;1881;1881
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33055;Ribadedeva;1700;1700;0;0,19;1700;1700;1700;1700;1700
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33056;Ribadesella;5629;5629;0;0,32;5547;5629;5629;5629;5629
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33057;Ribera de Arriba;1852;1852;0;0,70;1755;1852;1852;1852;1852
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33058;Riosa;1684;1683;1;1,23;0;1672;1683;1683;1683
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33059;Salas;4766;4714;52;0,37;4337;4622;4698;4714;4714
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33060;San Martín del Rey Aurelio;15526;15363;163;0,10;15346;15363;15363;15363;15363
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33061;San Martín de Oscos;336;331;5;1,66;0;294;319;331;331
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33062;Santa Eulalia de Oscos;423;423;0;0,41;379;423;423;423;423
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33063;San Tirso de Abres;397;394;3;0,21;391;394;394;394;394
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33067;Sobrescobio;842;842;0;0,23;842;842;842;842;842
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33068;Somiedo;1045;1042;3;1,39;344;835;932;1042;1042
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33069;Soto del Barco;3816;3806;10;0,13;3806;3806;3806;3806;3806
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33070;Tapia de Casariego;3535;3524;11;0,27;3250;3524;3524;3524;3524
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33071;Taramundi;545;545;0;0,47;443;545;545;545;545
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33072;Teverga;1504;1496;8;0,46;1289;1496;1496;1496;1496
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33073;Tineo;8705;8630;75;0,71;5991;7746;8480;8630;8630
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33074;Vegadeo;3938;3926;12;0,23;3667;3910;3926;3926;3926
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33075;Villanueva de Oscos;244;241;3;1,48;18;201;241;241;241
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33076;Villaviciosa;15386;13848;1538;0,37;12144;13848;13848;13848;13848
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33077;Villayón;1052;1052;0;0,75;719;1028;1052;1052;1052
+alimentacion;gasoleo;2026-10;1,9462;6,88;concejo;33078;Yernes y Tameza;134;134;0;2,29;0;0;134;134;134
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300101;Berducedo;120;116;4;0,26;100;116;116;116;116
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300102;Besullo;73;73;0;2,23;0;2;73;73;73
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300103;Bustantigo;18;18;0;2,45;0;0;18;18;18
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300104;Celón;81;81;0;0,87;64;81;81;81;81
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300105;Lago;10;10;0;0,88;5;10;10;10;10
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300106;Linares;43;43;0;1,06;32;43;43;43;43
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300107;Lomes;75;75;0;1,14;18;75;75;75;75
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300108;Parajas;41;41;0;1,54;0;41;41;41;41
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300109;Pola de Allande;591;591;0;0,10;591;591;591;591;591
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300110;San Emiliano;45;45;0;1,75;0;38;38;45;45
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300111;Santa Coloma;44;44;0;2,43;0;11;42;44;44
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300112;Valledor, San Martín del;65;57;8;1,46;5;53;57;57;57
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300113;Valledor, San Salvador del;56;56;0;2,82;0;0;49;56;56
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300114;Villagrufe;107;107;0;0,88;73;107;107;107;107
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300115;Villar de Sapos;16;16;0;1,97;0;12;16;16;16
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300116;Villavaser;52;52;0;0,93;27;52;52;52;52
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300117;Villaverde;70;70;0;1,48;0;70;70;70;70
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300201;Beyo;226;226;0;0,55;226;226;226;226;226
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300202;Bo;354;353;1;0,38;353;353;353;353;353
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300203;Cabanaquinta / Cabañaquinta;1346;1346;0;0,00;1346;1346;1346;1346;1346
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300204;Caborana;1088;1048;40;0,18;1048;1048;1048;1048;1048
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300205;Casomera;133;133;0;1,81;0;107;133;133;133
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300206;Conforcos;25;25;0;1,53;0;25;25;25;25
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300207;Cuergo;65;65;0;1,09;0;65;65;65;65
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300208;L.lamas;69;69;0;1,34;0;69;69;69;69
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300209;Morea / Moreda;3983;3970;13;0,08;3970;3970;3970;3970;3970
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300210;Murias;156;156;0;1,30;0;156;156;156;156
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300211;Nembra;283;270;13;0,65;261;270;270;270;270
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300212;Pel.luno;148;148;0;0,59;148;148;148;148;148
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300213;Pino, El;735;728;7;1,68;0;720;720;728;728
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300214;Piñeres;569;557;12;0,74;543;557;557;557;557
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300215;Santibanes de la Fuente;363;363;0;1,06;217;363;363;363;363
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300216;Serrapio;131;131;0;0,21;131;131;131;131;131
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300217;Soto;206;201;5;0,34;201;201;201;201;201
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300218;Vega;127;125;2;0,35;125;125;125;125;125
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300301;Amieva;62;62;0;2,24;0;0;62;62;62
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300303;Mian;245;245;0;1,02;147;245;245;245;245
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300302;Samartín;136;128;8;1,33;35;128;128;128;128
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300304;San Román;10;8;2;1,73;0;8;8;8;8
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300305;Sebarga;138;134;4;0,29;132;134;134;134;134
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300401;Avilés;71039;71039;0;0,07;71039;71039;71039;71039;71039
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300402;Madalena de Corros, La;491;491;0;0,19;491;491;491;491;491
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300405;Miranda;1534;1374;160;0,28;1374;1374;1374;1374;1374
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300403;San Cristóbal Entreviñas;2015;2015;0;0,16;2015;2015;2015;2015;2015
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300404;San Xuan de Nieva;16;16;0;0,32;16;16;16;16;16
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300406;Valliniello / Navarro;820;820;0;0,39;820;820;820;820;820
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300502;Almurfe;25;18;7;2,08;0;0;18;18;18
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300501;Augüera;69;69;0;3,77;0;0;23;66;69
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300504;Belmonte / Balmonte;517;517;0;2,84;0;0;451;517;517
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300503;Bixega;49;49;0;2,58;0;0;35;49;49
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300505;Castañéu;35;35;0;1,94;0;35;35;35;35
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300506;Cuevas;26;26;0;1,99;0;26;26;26;26
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300507;Estacas, Las;48;48;0;2,25;0;0;48;48;48
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300509;L.lamosu;22;22;0;3,33;0;0;0;22;22
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300508;Lleiguarda;112;112;0;2,36;0;0;89;112;112
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300510;Montoubu;23;23;0;3,84;0;0;0;23;23
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300511;Quintana;94;94;0;1,69;0;68;94;94;94
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300514;Samartín d'Ondes;34;34;0;3,93;0;0;0;34;34
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300513;Samartín de Llodón;152;152;0;1,54;0;152;152;152;152
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300512;San Bartolomé;136;136;0;1,20;0;136;136;136;136
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300515;Vigaña;24;24;0;3,62;0;0;0;24;24
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300601;Santu Medero;668;662;6;0,48;662;662;662;662;662
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300602;Santuyano / San Julián;739;739;0;0,26;739;739;739;739;739
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300603;Suares;225;222;3;0,55;222;222;222;222;222
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300701;Boal / Bual;781;768;13;0,13;768;768;768;768;768
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300702;Castrillón;153;152;1;1,38;22;138;152;152;152
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300703;Doiras;87;81;6;0,90;81;81;81;81;81
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300704;Lebredo;7;7;0;1,10;0;7;7;7;7
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300705;Ronda, La;47;47;0;1,48;0;47;47;47;47
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300706;Rozadas;121;89;32;1,23;4;89;89;89;89
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300707;Serandinas;176;154;22;0,15;152;154;154;154;154
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300801;Arenas, Las;763;763;0;0,08;763;763;763;763;763
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300802;Berodia;153;153;0;0,66;153;153;153;153;153
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300803;Bulnes;34;11;23;1,10;0;11;11;11;11
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300804;Carreña;373;373;0;0,32;373;373;373;373;373
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300805;Poo;150;150;0;0,01;150;150;150;150;150
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300806;Prado;163;163;0;0,95;144;163;163;163;163
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300807;Puertas;117;117;0;0,86;117;117;117;117;117
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300808;Sotres;102;102;0;2,35;0;0;102;102;102
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300809;Tielve;47;47;0;1,58;0;47;47;47;47
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300902;Fresnéu;285;285;0;0,80;285;285;285;285;285
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300903;Graméu;42;42;0;0,68;42;42;42;42;42
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300904;Pandenes;66;66;0;1,10;0;66;66;66;66
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300901;Santolaya;365;365;0;0,17;365;365;365;365;365
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300905;Torazu;216;216;0;0,74;216;216;216;216;216
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3300906;Viñón;121;121;0;0,48;121;121;121;121;121
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301001;Aces;72;72;0;0,36;72;72;72;72;72
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301002;Cueru;178;176;2;0,43;176;176;176;176;176
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301003;Fenoeda;187;187;0;0,52;182;187;187;187;187
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301004;Grullos;192;192;0;0,61;192;192;192;192;192
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301005;Llameiru;169;169;0;1,09;14;169;169;169;169
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301006;Murias;238;238;0;0,74;224;238;238;238;238
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301007;Praúa;82;82;0;0,80;82;82;82;82;82
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301008;San Román;278;278;0;0,06;278;278;278;278;278
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301009;San Tisu;123;123;0;0,44;123;123;123;123;123
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301010;Valle, El;124;124;0;0,40;124;124;124;124;124
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301011;Ventosa;259;245;14;1,32;51;245;245;245;245
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301201;Abamia;494;492;2;0,85;384;492;492;492;492
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301202;Cangues d'Onís / Cangas de Onís;4484;4484;0;0,07;4484;4484;4484;4484;4484
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301204;Cuadonga / Covadonga;50;50;0;1,50;0;50;50;50;50
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301206;Llabra;91;91;0;1,26;0;91;91;91;91
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301207;Margolles;213;213;0;1,11;71;213;213;213;213
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301203;Mestas de Con;297;297;0;0,72;260;297;297;297;297
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301208;Riera, La;83;83;0;1,08;58;83;83;83;83
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301205;Samartín de Grazanes;149;149;0;0,90;111;149;149;149;149
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301209;Triongu;248;248;0;0,38;248;248;248;248;248
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301210;Villanueva;174;174;0;0,35;174;174;174;174;174
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301211;Zardón;83;73;10;2,08;0;10;73;73;73
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301118;Abanceña;83;74;9;1,72;0;74;74;74;74
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301101;Adralés;104;96;8;0,64;96;96;96;96;96
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301103;Ambres;44;44;0;3,80;0;0;0;44;44
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301102;Auguera;84;84;0;1,83;0;62;84;84;84
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301106;Bergame;67;67;0;1,32;0;67;67;67;67
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301107;Berguñu;41;41;0;1,46;0;41;41;41;41
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301109;Bimeda;110;100;10;1,48;0;100;100;100;100
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301108;Bisuyu;152;151;1;2,03;0;64;151;151;151
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301128;Brañas / Leitariegos;46;46;0;3,25;0;0;0;46;46
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301110;Cangas del Narcea;5713;5711;2;0,04;5711;5711;5711;5711;5711
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301111;Carbachu;167;167;0;1,44;0;156;167;167;167
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301112;Carceda;142;142;0;1,20;40;142;142;142;142
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301113;Castanéu;65;64;1;1,51;0;64;64;64;64
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301114;Cibea;174;167;7;2,49;0;0;143;167;167
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301115;Cibuyu;177;177;0;1,34;0;173;177;177;177
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301117;Courias;295;295;0;0,36;295;295;295;295;295
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301121;Fontes de Corveiru;21;21;0;2,55;0;0;21;21;21
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301127;L.larón;6;6;0;2,22;0;0;6;6;6
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301130;L.linares;55;55;0;1,79;0;55;55;55;55
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301129;L.lumés;424;391;33;0,51;385;391;391;391;391
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301126;Larna;64;60;4;2,12;0;19;60;60;60
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301131;Maganes;26;26;0;2,62;0;0;26;26;26
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301132;Mieldes;77;77;0;2,15;0;0;77;77;77
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301133;Monesteriu d'Ermu;17;17;0;4,12;0;0;0;17;17
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301134;Montañas, Las;49;45;4;2,94;0;0;33;45;45
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301135;Naviegu;143;114;29;1,90;0;78;114;114;114
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301136;Noceda;75;75;0;3,41;0;0;0;75;75
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301137;Oubachu;27;24;3;2,82;0;0;24;24;24
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301139;Ounón;16;16;0;2,11;0;0;16;16;16
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301140;Piñera;51;51;0;1,21;0;51;51;51;51
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301142;Pousada de Rengos;184;184;0;2,49;0;0;184;184;184
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301143;Riela, La;242;237;5;0,91;154;237;237;237;237
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301146;Robléu de Teinás;140;136;4;3,38;0;0;38;136;136
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301144;Samartín de Sierra;128;115;13;1,33;26;108;115;115;115
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301120;San Cristóbal;105;99;6;0,80;63;99;99;99;99
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301116;San Pedru Culiema;90;90;0;2,41;0;2;90;90;90
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301105;San Pedru d'Arbas;35;35;0;2,48;0;0;35;35;35
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301104;San Xulianu;145;145;0;3,05;0;0;64;145;145
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301138;Santa Marina;129;126;3;0,40;126;126;126;126;126
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301141;Santianes;129;93;36;2,03;0;29;93;93;93
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301145;Santiáu de Sierra;141;141;0;2,04;0;88;134;141;141
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301119;Santolaya;113;100;13;0,36;100;100;100;100;100
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301148;Trones;155;150;5;1,41;0;150;150;150;150
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301147;Tubongu;192;192;0;1,48;2;192;192;192;192
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301149;Veiga de Rengos;216;216;0;2,67;0;0;216;216;216
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301150;Veigal.lagar;66;66;0;2,55;0;0;66;66;66
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301151;Vil.lacibrán;57;57;0;2,21;0;0;57;57;57
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301152;Vil.lalái;56;56;0;1,09;23;56;56;56;56
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301153;Vil.larmental;50;43;7;1,75;0;43;43;43;43
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301154;Vil.latexil;95;95;0;1,00;38;95;95;95;95
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301125;Xarceléi;77;62;15;1,42;20;62;62;62;62
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301122;Xedré;153;153;0;3,12;0;0;0;153;153
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301124;Xichón / Gillón;36;34;2;3,68;0;0;0;34;34
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301123;Xinestosu;41;41;0;3,08;0;0;0;41;41
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301301;Caravia la Alta;264;264;0;0,22;264;264;264;264;264
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301302;Caravia la Baja;223;223;0;0,42;223;223;223;223;223
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301401;Albandi;748;742;6;0,45;742;742;742;742;742
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301402;Ambás;194;194;0;0,98;71;194;194;194;194
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301403;Candás;6947;6944;3;0,08;6944;6944;6944;6944;6944
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301404;Carrió;112;112;0;0,59;112;112;112;112;112
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301406;Llorgozana;279;279;0;0,81;277;279;279;279;279
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301407;Perlora;684;676;8;0,20;676;676;676;676;676
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301409;Pieloro, El / Piedeloro;179;165;14;0,54;165;165;165;165;165
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301408;Prevera;172;172;0;0,57;172;172;172;172;172
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301410;Priendes;108;95;13;0,48;95;95;95;95;95
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301405;Quimarán / Guimarán;340;338;2;0,72;338;338;338;338;338
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301411;Tamón;264;264;0;0,64;264;264;264;264;264
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301412;Valle, El;269;269;0;1,04;92;269;269;269;269
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301501;Bueres;121;121;0;1,09;46;121;121;121;121
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301502;Caliao;138;138;0;1,52;0;138;138;138;138
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301503;Campu, El;298;298;0;0,07;298;298;298;298;298
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301504;Coballes;74;74;0;0,75;63;74;74;74;74
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301505;Felguerina, La;100;100;0;1,61;0;100;100;100;100
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301506;Orllé;92;92;0;0,58;92;92;92;92;92
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301507;Sobrecastiellu;333;333;0;0,91;227;333;333;333;333
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301509;Tarna;56;56;0;2,21;0;0;52;56;56
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301508;Tañes;178;178;0;0,90;145;178;178;178;178
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301510;Tozu, El;54;0;54;;0;0;0;0;0
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301601;Bayas;130;130;0;1,41;0;130;130;130;130
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301602;Laspra;11122;11122;0;0,09;11122;11122;11122;11122;11122
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301605;Naveces;563;563;0;0,71;563;563;563;563;563
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301606;Pillarno;769;769;0;0,70;747;769;769;769;769
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301607;Quiloño;915;915;0;0,33;915;915;915;915;915
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301608;Salinas;4273;4273;0;0,12;4273;4273;4273;4273;4273
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301603;Santa María del Mar;492;492;0;0,28;492;492;492;492;492
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301604;Santiago del Monte;314;314;0;0,77;299;314;314;314;314
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301701;Balmonte;163;163;0;0,52;149;163;163;163;163
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301702;Barres;534;534;0;0,22;534;534;534;534;534
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301703;Castropol;511;511;0;0,70;511;511;511;511;511
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301704;Figueiras, As;630;630;0;0,02;630;630;630;630;630
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301706;Piñeira;338;338;0;0,55;329;338;338;338;338
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301707;Presno;230;221;9;0,73;210;221;221;221;221
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301705;San Juan / San Xuan;339;339;0;0,84;339;339;339;339;339
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301708;Siares;162;162;0;0,49;162;162;162;162;162
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301709;Tol;294;294;0;0,14;294;294;294;294;294
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301801;Cartavio;547;547;0;0,61;547;547;547;547;547
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301802;Coaña;311;311;0;0,69;268;311;311;311;311
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301803;Folgueras;995;995;0;0,26;986;995;995;995;995
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301807;Lebredo;18;0;18;;0;0;0;0;0
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301804;Mohías;942;942;0;0,49;942;942;942;942;942
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301805;Trelles;216;216;0;1,11;35;216;216;216;216
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301806;Villacondide;285;285;0;0,94;243;285;285;285;285
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301901;Carrandi;95;95;0;0,72;95;95;95;95;95
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301902;Colunga;939;939;0;0,00;939;939;939;939;939
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301903;Gobiendes;264;264;0;0,35;264;264;264;264;264
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301904;Isla, La;172;172;0;0,04;172;172;172;172;172
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301905;Llastres;843;843;0;0,07;843;843;843;843;843
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301909;Llera, La;12;12;0;0,92;12;12;12;12;12
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301906;Lliberdón;170;170;0;1,40;0;170;170;170;170
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301908;Llue;164;164;0;0,65;164;164;164;164;164
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301910;Pernús;79;79;0;0,70;63;79;79;79;79
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301911;Pivierda;65;65;0;0,93;65;65;65;65;65
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301912;Riera, La;98;98;0;0,15;98;98;98;98;98
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301913;Sales;119;119;0;0,25;119;119;119;119;119
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3301914;San Xuan de la Duz;148;148;0;0,23;148;148;148;148;148
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302001;Campos, Los;3286;3286;0;0,11;3286;3286;3286;3286;3286
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302002;Cancienes;1636;1630;6;0,12;1630;1630;1630;1630;1630
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302003;Molleda;780;780;0;0,27;780;780;780;780;780
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302004;Solís;353;353;0;0,39;353;353;353;353;353
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302005;Trasona / Tresona;2272;2272;0;0,18;2272;2272;2272;2272;2272
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302007;Vegas, Las / Vegues, Les;7137;7137;0;0,04;7137;7137;7137;7137;7137
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302006;Villa;329;321;8;0,47;321;321;321;321;321
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302101;Ballota;213;213;0;1,27;0;213;213;213;213
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302102;Cudillero;1133;1133;0;0,00;1133;1133;1133;1133;1133
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302103;Faedo;122;122;0;1,09;43;122;122;122;122
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302105;Novellana;268;268;0;0,95;189;268;268;268;268
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302106;Oviñana;464;0;464;;0;0;0;0;0
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302107;Piñera;653;653;0;0,31;653;653;653;653;653
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302108;San Juan de Piñera;670;670;0;0,15;670;670;670;670;670
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302104;San Martín de Luiña;933;927;6;0,53;898;927;927;927;927
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302109;Soto de Luiña;440;440;0;0,28;440;440;440;440;440
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302202;Degaña;233;233;0;1,11;150;233;233;233;233
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302203;Trabáu;24;24;0;1,95;0;24;24;24;24
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302201;Zarréu;510;510;0;0,01;510;510;510;510;510
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302301;Arancedo;186;186;0;0,98;140;186;186;186;186
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302302;Braña, A;133;120;13;1,52;0;120;120;120;120
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302303;Caridá, A;1856;1856;0;0,06;1856;1856;1856;1856;1856
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302304;Llebredo;38;38;0;1,37;0;38;38;38;38
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302305;Miudes;502;502;0;0,41;502;502;502;502;502
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302306;San Xuan de Prendonés / San Juan de Prendonés;233;233;0;0,58;225;233;233;233;233
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302307;Valdepares;699;677;22;0,12;677;677;677;677;677
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302308;Villalmarzo;93;93;0;1,41;0;93;93;93;93
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302405;Abadía Cenero, L';1559;1559;0;0,89;732;1559;1559;1559;1559
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302403;Cabueñes;1596;1596;0;0,47;1596;1596;1596;1596;1596
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302404;Caldones;485;474;11;0,53;474;474;474;474;474
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302402;Castiello Bernueces;1241;1241;0;0,27;1241;1241;1241;1241;1241
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302406;Deva;741;698;43;0,66;698;698;698;698;698
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302407;Fano;220;220;0;0,81;194;220;220;220;220
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302408;Fresno;518;518;0;0,82;518;518;518;518;518
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302409;Gijón / Xixón;255940;255940;0;0,03;255940;255940;255940;255940;255940
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302410;Granda;701;701;0;0,23;701;701;701;701;701
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302414;Leorio / Llorio;453;453;0;0,33;453;453;453;453;453
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302413;Llavandera;366;366;0;0,46;366;366;366;366;366
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302415;Pedrera, La;908;908;0;0,46;908;908;908;908;908
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302417;Porceyo;783;783;0;0,28;783;783;783;783;783
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302416;Puao;211;211;0;0,54;211;211;211;211;211
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302419;Ruedes;125;125;0;0,93;59;125;125;125;125
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302411;Samartín de Güerces;360;360;0;0,35;360;360;360;360;360
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302423;San Andrés de los Tacones;135;135;0;0,83;135;135;135;135;135
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302420;Santurio;299;299;0;0,57;299;299;299;299;299
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302421;Serín;295;295;0;1,23;14;295;295;295;295
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302401;Valdornón;193;193;0;1,02;83;193;193;193;193
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302424;Vega;3426;3426;0;0,12;3426;3426;3426;3426;3426
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302425;Veriña;704;704;0;0,24;704;704;704;704;704
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302502;Bañugues;599;599;0;0,53;599;599;599;599;599
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302503;Bocines;516;516;0;0,33;516;516;516;516;516
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302504;Cardo;424;424;0;0,75;424;424;424;424;424
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302505;Eres;184;184;0;0,37;184;184;184;184;184
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302506;Llaviana;376;376;0;0,75;376;376;376;376;376
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302514;Lluanco / Luanco;5873;5873;0;0,02;5873;5873;5873;5873;5873
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302508;Mazaneda;157;157;0;1,12;0;157;157;157;157
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302510;Samartín de Podes;337;337;0;1,21;0;337;337;337;337
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302501;Santiao d'Ambiedes;629;629;0;0,83;629;629;629;629;629
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302509;Santolaya;687;687;0;0,23;687;687;687;687;687
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302511;Verdicio;238;238;0;0,82;238;238;238;238;238
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302512;Viodo;223;223;0;0,95;218;223;223;223;223
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302513;Vioño;153;153;0;0,72;153;153;153;153;153
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302601;Ambás;21;21;0;1,50;0;21;21;21;21
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302604;Berció;102;102;0;0,47;102;102;102;102;102
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302602;Báscones;214;214;0;0,75;153;214;214;214;214
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302605;Cabruñana;47;47;0;0,82;42;47;47;47;47
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302606;Castañéu;221;197;24;0,22;197;197;197;197;197
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302607;Cuaya;114;114;0;1,50;0;114;114;114;114
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302608;Freisnu, El;101;101;0;1,04;14;101;101;101;101
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302609;Grau / Grado;6756;6756;0;0,07;6756;6756;6756;6756;6756
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302612;Mata, La;481;444;37;0,24;444;444;444;444;444
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302615;Pereda;151;140;11;1,05;79;140;140;140;140
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302614;Peñaflor;234;234;0;0,23;234;234;234;234;234
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302616;Rañeces;85;85;0;0,90;58;85;85;85;85
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302617;Restiellu;29;23;6;2,69;0;0;23;23;23
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302618;Rodiles;38;37;1;1,12;16;37;37;37;37
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302619;Rubianu;9;9;0;1,88;0;9;9;9;9
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302620;Sama;143;142;1;0,84;134;142;142;142;142
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302611;Samartín;250;222;28;0,75;222;222;222;222;222
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302613;San Adrianu;0;0;0;;0;0;0;0;0
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302627;San Xuan;165;165;0;0,42;165;165;165;165;165
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302610;Santa María Grau;103;99;4;0,46;99;99;99;99;99
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302626;Santa María Villandás;67;65;2;2,29;0;3;65;65;65
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302621;Santianes de Molenes;102;102;0;2,33;0;14;102;102;102
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302622;Sorribas;23;23;0;1,54;0;23;23;23;23
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302623;Tolinas;12;12;0;3,58;0;0;0;12;12
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302603;Vayu;129;129;0;1,09;47;129;129;129;129
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302624;Vigaña;16;16;0;2,47;0;0;16;16;16
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302625;Villamarín;26;26;0;2,99;0;0;26;26;26
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302628;Villas, Las;17;17;0;3,41;0;0;0;17;17
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302701;Grandas de Salime;599;599;0;0,24;559;599;599;599;599
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302702;Mesa, A;27;27;0;0,86;16;27;27;27;27
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302703;Negueira;16;16;0;2,22;0;0;16;16;16
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302704;Penafonte;73;73;0;1,37;0;73;73;73;73
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302705;Trabada;42;42;0;1,58;0;37;42;42;42
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302706;Villarpedre;3;3;0;2,96;0;0;3;3;3
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302707;Vitos;7;6;1;1,29;0;6;6;6;6
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302801;Cecos;168;168;0;0,76;109;168;168;168;168
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302802;Coutos, Os;33;33;0;3,52;0;0;0;33;33
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302803;Ibias, San Antolín de;271;271;0;0,16;267;271;271;271;271
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302804;Marentes;36;36;0;0,91;28;36;36;36;36
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302805;Pelliceira;5;4;1;2,09;0;0;4;4;4
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302806;San Clemente;51;51;0;1,80;0;40;51;51;51
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302807;Sena;65;55;10;1,89;0;24;55;55;55
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302808;Seroiro;99;99;0;1,49;10;82;92;99;99
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302809;Sisterna;16;16;0;2,19;0;0;16;16;16
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302810;Taladrid;34;34;0;3,64;0;0;0;34;34
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302811;Tormaleo;306;306;0;3,52;0;0;16;306;306
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302901;Bullaso;57;57;0;2,09;0;29;57;57;57
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302905;Gío;19;19;0;1,86;0;19;19;19;19
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302902;Herías;29;29;0;2,99;0;0;24;29;29
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302903;Illano;159;159;0;2,39;0;47;150;159;159
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3302904;Ronda;14;14;0;3,00;0;0;0;14;14
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303001;Illas;615;615;0;0,91;350;615;615;615;615
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303002;Peral, La;229;229;0;1,34;0;229;229;229;229
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303003;Villa;205;205;0;0,57;205;205;205;205;205
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303101;Barros;15;9;6;0,44;9;9;9;9;9
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303102;Ciañu;1129;1101;28;0,28;1098;1101;1101;1101;1101
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303103;Felguera, La;610;595;15;0,31;595;595;595;595;595
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303104;Lada;552;532;20;0,45;532;532;532;532;532
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303105;Riañu;367;354;13;0,39;347;354;354;354;354
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303106;Sama;346;346;0;0,21;346;346;346;346;346
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303107;Tuilla / Tiuya;1006;955;51;0,15;955;955;955;955;955
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303108;Venta, La;271;240;31;0,78;231;240;240;240;240
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303201;Carrio;111;109;2;0,09;109;109;109;109;109
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303202;Condao, El;505;505;0;0,79;419;505;505;505;505
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303203;Entrialgo;210;208;2;0,25;208;208;208;208;208
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303204;Llorío;607;607;0;0,48;607;607;607;607;607
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303205;Pola Llaviana, La / Pola de Laviana;8384;8309;75;0,09;8309;8309;8309;8309;8309
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303206;Tiraña;1572;1561;11;0,10;1561;1561;1561;1561;1561
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303207;Tolivia;170;169;1;0,99;104;169;169;169;169
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303208;Villoria;834;830;4;0,63;728;830;830;830;830
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303301;Cabezón;19;19;0;1,26;0;19;19;19;19
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303302;Campumanes;625;621;4;0,05;621;621;621;621;621
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303303;Carabanzo;160;160;0;0,53;160;160;160;160;160
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303304;Casorvía;69;69;0;0,43;69;69;69;69;69
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303305;Castiel.lo;345;344;1;0,20;344;344;344;344;344
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303311;Chanos de Somerón;27;27;0;1,49;0;27;27;27;27
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303306;Columbiel.lo;110;110;0;0,29;110;110;110;110;110
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303307;Congostinas;15;15;0;1,37;0;15;15;15;15
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303309;Erías;61;61;0;0,52;61;61;61;61;61
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303308;Felgueras;112;112;0;0,68;112;112;112;112;112
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303312;Muñón Cimiru;74;74;0;0,54;74;74;74;74;74
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303324;Muñón Fondiru;129;129;0;0,19;129;129;129;129;129
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303314;Parana;31;31;0;1,08;0;31;31;31;31
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303313;Payares;101;101;0;2,08;0;3;96;101;101
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303315;Piñera;63;63;0;0,97;31;63;63;63;63
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303316;Pola, La;7448;7448;0;0,05;7448;7448;7448;7448;7448
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303317;Puentes, Las;75;75;0;0,88;75;75;75;75;75
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303318;Samiguel del Río;24;24;0;2,09;0;0;24;24;24
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303319;Sotiel.lo;54;54;0;0,34;54;54;54;54;54
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303320;Teyeo;91;91;0;1,65;0;74;91;91;91
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303321;Tuíza;29;29;0;2,56;0;0;29;29;29
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303322;Vil.layana;473;469;4;0,08;469;469;469;469;469
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303310;Xomezana;127;127;0;0,93;71;127;127;127;127
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303323;Zurea;149;149;0;0,66;149;149;149;149;149
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303501;Ables;391;391;0;0,36;391;391;391;391;391
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303502;Arlós;336;336;0;0,83;209;336;336;336;336
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303503;Bonielles;154;154;0;0,86;154;154;154;154;154
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303504;Cayés;406;406;0;0,44;406;406;406;406;406
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303505;Ferroñes;163;163;0;0,78;163;163;163;163;163
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303506;Llugo;4699;4699;0;0,13;4699;4699;4699;4699;4699
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303508;Posada;3432;3432;0;0,02;3432;3432;3432;3432;3432
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303507;Pruvia;2823;2823;0;0,53;2778;2823;2823;2823;2823
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303509;San Cucao;752;752;0;0,49;752;752;752;752;752
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303510;Santa Cruz;247;247;0;1,25;40;247;247;247;247
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303511;Villardebeyo;607;607;0;0,74;602;607;607;607;607
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303627;Andrín;152;152;0;0,02;152;152;152;152;152
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303601;Ardisana;274;274;0;1,15;0;274;274;274;274
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303602;Barro;447;447;0;0,30;447;447;447;447;447
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303603;Borbolla, La;153;153;0;0,33;153;153;153;153;153
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303604;Caldueño;177;177;0;1,42;0;177;177;177;177
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303605;Callejos, Los;48;48;0;0,83;48;48;48;48;48
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303606;Carranzo;110;110;0;0,07;110;110;110;110;110
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303607;Carriles, Los;75;75;0;0,75;75;75;75;75;75
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303608;Celorio;393;393;0;0,02;393;393;393;393;393
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303609;Cue;242;242;0;0,02;242;242;242;242;242
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303610;Hontoria;346;346;0;0,38;346;346;346;346;346
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303611;Llanes;5131;5131;0;0,02;5131;5131;5131;5131;5131
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303612;Malatería;30;30;0;1,00;30;30;30;30;30
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303613;Meré;99;99;0;1,12;0;99;99;99;99
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303614;Naves;150;150;0;0,58;150;150;150;150;150
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303615;Nueva;719;719;0;0,14;708;719;719;719;719
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303616;Parres;375;375;0;0,33;375;375;375;375;375
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303617;Pendueles;201;201;0;0,09;201;201;201;201;201
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303618;Poo;374;374;0;0,10;374;374;374;374;374
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303619;Porrúa;423;423;0;0,03;423;423;423;423;423
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303620;Posada;2028;2028;0;0,06;2028;2028;2028;2028;2028
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303621;Pría;499;499;0;0,41;499;499;499;499;499
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303628;Purón;32;32;0;0,92;32;32;32;32;32
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303622;Rales;84;84;0;0,43;84;84;84;84;84
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303623;San Roque del Acebal;360;360;0;0,03;360;360;360;360;360
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303624;Tresgrandas;61;61;0;0,39;61;61;61;61;61
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303625;Vibaño;332;332;0;0,58;332;332;332;332;332
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303626;Vidiago;214;214;0;0,40;214;214;214;214;214
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303701;Baíña;250;249;1;0,50;249;249;249;249;249
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303716;Cuna;415;413;2;0,38;413;413;413;413;413
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303702;Figareo;1854;1848;6;0,23;1848;1848;1848;1848;1848
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303703;Gal.legos;236;236;0;0,73;227;236;236;236;236
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303704;Lloreo;477;476;1;0,45;476;476;476;476;476
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303705;Mieres;21661;21661;0;0,04;21661;21661;21661;21661;21661
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303706;Mieres (Extrarradio);1256;1241;15;0,17;1241;1241;1241;1241;1241
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303707;Peña, La;682;666;16;0,22;666;666;666;666;666
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303708;Rebollá, La;249;249;0;0,12;249;249;249;249;249
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303709;Santa Cruz;744;739;5;0,29;739;739;739;739;739
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303710;Santa Rosa;1410;1409;1;0,55;1400;1409;1409;1409;1409
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303711;Santuyano;1038;1038;0;0,14;1038;1038;1038;1038;1038
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303712;Siana;737;737;0;0,23;737;737;737;737;737
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303713;Turón;3435;3403;32;0,19;3395;3403;3403;3403;3403
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303715;Urbiés;211;193;18;1,15;25;193;193;193;193
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303714;Uxo;1713;1713;0;0,03;1713;1713;1713;1713;1713
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303801;Argame;166;161;5;0,39;161;161;161;161;161
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303802;Foz, La;805;804;1;0,77;779;804;804;804;804
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303803;Peñerúes;165;165;0;1,12;8;165;165;165;165
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303804;Piñera, La;201;201;0;0,69;201;201;201;201;201
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303805;San Esteban;185;185;0;0,26;185;185;185;185;185
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303806;San Sebastián;128;128;0;0,70;128;128;128;128;128
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303807;Santolaya;809;809;0;0,13;809;809;809;809;809
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303901;Muros de Nalón;1514;1514;0;0,12;1514;1514;1514;1514;1514
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303902;San Esteban;439;439;0;0,06;439;439;439;439;439
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304001;Ceceda / Cecea;474;464;10;0,82;464;464;464;464;464
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304002;Cuenya;265;265;0;0,68;265;265;265;265;265
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304003;Nava;3770;3556;214;0,13;3556;3556;3556;3556;3556
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304004;Priandi;162;162;0;0,46;162;162;162;162;162
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304005;Remediu, El;340;340;0;0,46;340;340;340;340;340
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304006;Tresali;246;246;0;0,45;246;246;246;246;246
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304101;Andés;637;637;0;0,28;637;637;637;637;637
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304102;Anleo;493;493;0;0,74;489;493;493;493;493
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304103;Navia;3727;3727;0;0,04;3727;3727;3727;3727;3727
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304104;Piñera;330;330;0;0,30;330;330;330;330;330
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304105;Polavieja;170;170;0;0,55;132;170;170;170;170
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304106;Puerto de Vega;1677;1654;23;0,07;1654;1654;1654;1654;1654
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304107;Villanueva;479;464;15;0,34;464;464;464;464;464
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304108;Villapedre;526;94;432;0,29;94;94;94;94;94
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304201;Celles / Ceis;74;74;0;1,17;0;74;74;74;74
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304202;Noreña;5047;5047;0;0,03;5047;5047;5047;5047;5047
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304203;Santa Marina;6;6;0;0,37;6;6;6;6;6
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304301;Güensucesu;122;122;0;0,61;105;122;122;122;122
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304303;San Antoniu;144;12;132;0,48;12;12;12;12;12
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304302;Santa Eulalia;480;480;0;0,10;480;480;480;480;480
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304402;Bendones;236;236;0;0,60;236;236;236;236;236
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304404;Brañes;97;97;0;0,87;97;97;97;97;97
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304405;Caces;267;267;0;0,82;207;267;267;267;267
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304425;Caldes, Les;388;388;0;0,53;388;388;388;388;388
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304408;Godos;575;575;0;0,35;575;575;575;575;575
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304409;Llatores;682;668;14;0,51;668;668;668;668;668
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304411;Llimanes;860;860;0;0,32;860;860;860;860;860
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304412;Lloriana;230;230;0;0,38;230;230;230;230;230
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304413;Manxoya, La;1542;1542;0;0,42;1542;1542;1542;1542;1542
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304415;Naranco;93;93;0;0,33;93;93;93;93;93
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304416;Naves;111;111;0;0,94;66;111;111;111;111
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304418;Olloniego / Lluniego;935;924;11;0,09;924;924;924;924;924
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304419;Oviedo / Uviéu;208312;208312;0;0,01;208312;208312;208312;208312;208312
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304420;Pando;135;135;0;0,32;135;135;135;135;135
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304421;Perera;185;184;1;0,65;184;184;184;184;184
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304423;Pintoria;44;44;0;0,28;44;44;44;44;44
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304426;Puerto;193;193;0;0,86;193;193;193;193;193
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304410;Samiguel;333;333;0;0,44;333;333;333;333;333
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304427;San Claudio / San Cloyo;2716;2716;0;0,11;2716;2716;2716;2716;2716
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304407;San Esteban / San Isteba;793;793;0;0,39;793;793;793;793;793
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304417;San Pedru Nora;91;91;0;0,65;91;91;91;91;91
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304422;Santa Mariña de Piedramuelle;475;475;0;0,37;475;475;475;475;475
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304428;Santianes;58;58;0;0,29;58;58;58;58;58
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304414;Santolaya;221;207;14;0,45;207;207;207;207;207
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304429;Sograndio;391;391;0;0,43;391;391;391;391;391
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304430;Trubia;1914;1914;0;0,06;1914;1914;1914;1914;1914
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304401;Tudela Agüeria;586;586;0;0,70;586;586;586;586;586
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304431;Udrión;109;109;0;0,32;109;109;109;109;109
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304403;Veguín;697;697;0;0,92;642;697;697;697;697
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304432;Villaperi;307;299;8;0,69;272;299;299;299;299
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304501;Arriondas / Arriondes, Les;3118;2838;280;0,07;2838;2838;2838;2838;2838
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304517;Bode;53;53;0;0,37;53;53;53;53;53
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304502;Castiellu;76;76;0;1,01;27;76;76;76;76
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304503;Cayarga;62;52;10;0,83;30;52;52;52;52
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304504;Cofiñu;73;73;0;0,87;53;73;73;73;73
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304506;Fíos;44;44;0;0,63;44;44;44;44;44
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304507;Güera Deu, La;212;212;0;0,36;212;212;212;212;212
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304508;Llerandi;72;72;0;1,45;0;72;72;72;72
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304509;Margolles;22;22;0;1,14;0;22;22;22;22
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304510;Montes, Los;13;8;5;1,79;0;8;8;8;8
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304511;Nevares;101;101;0;0,48;101;101;101;101;101
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304513;Parres;380;380;0;0,37;380;380;380;380;380
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304512;Pendás;57;57;0;0,26;57;57;57;57;57
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304505;Santitomás;279;279;0;0,54;279;279;279;279;279
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304514;Sorribes;31;31;0;0,98;31;31;31;31;31
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304515;Viabañu;367;367;0;0,78;339;367;367;367;367
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304516;Villanueva;181;181;0;0,37;181;181;181;181;181
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304801;Pezós / Pesoz;134;133;1;1,11;80;123;133;133;133
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304601;Alles;155;155;0;1,75;0;155;155;155;155
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304602;Cáraves;14;14;0;1,51;0;14;14;14;14
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304603;Llonín;64;64;0;1,03;0;64;64;64;64
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304604;Mier;47;47;0;1,45;0;47;47;47;47
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304605;Oceño;58;58;0;1,27;0;58;58;58;58
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304606;Rozagás;22;22;0;1,12;0;22;22;22;22
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304607;Ruenes;103;103;0;1,55;0;103;103;103;103
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304608;Trescares;33;33;0;1,33;0;33;33;33;33
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304701;Abándames;127;127;0;0,45;127;127;127;127;127
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304702;Alevia;66;66;0;0,48;66;66;66;66;66
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304703;Buelles;102;102;0;0,64;102;102;102;102;102
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304704;Cuñaba;40;40;0;1,87;0;40;40;40;40
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304705;Merodio;74;74;0;0,69;74;74;74;74;74
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304709;Narganes;48;48;0;0,60;48;48;48;48;48
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304706;Panes;556;556;0;0,09;556;556;556;556;556
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304708;Siejo;89;89;0;0,10;89;89;89;89;89
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304707;Tobes;93;93;0;0,63;93;93;93;93;93
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304901;Anayo;93;81;12;1,37;0;81;81;81;81
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304902;Arteosa, L';68;68;0;1,12;18;68;68;68;68
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304903;Belonciu;302;284;18;0,80;234;284;284;284;284
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304904;Borines / Boriñes;166;166;0;0,99;99;166;166;166;166
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304905;Cerecea;184;184;0;0,91;157;184;184;184;184
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304906;Coya;368;361;7;0,75;324;361;361;361;361
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304907;Espinaréu;128;125;3;0,98;75;125;125;125;125
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304915;Infiesto / Infiestu, L';2346;2343;3;0,06;2342;2343;2343;2343;2343
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304908;Lludeña;43;37;6;0,57;37;37;37;37;37
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304909;Marea, La;46;27;19;1,65;0;27;27;27;27
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304911;Miyares;175;175;0;0,38;175;175;175;175;175
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304912;Montes, Los;97;95;2;1,57;0;95;95;95;95
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304913;Pintueles;128;128;0;0,99;55;128;128;128;128
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304914;Ques;149;139;10;0,49;139;139;139;139;139
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304917;San Román;233;233;0;0,50;233;233;233;233;233
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304916;San Xuan de Berbío;275;275;0;0,36;275;275;275;275;275
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304910;Santana de Maza;69;66;3;1,16;14;66;66;66;66
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304919;Sebares;755;755;0;0,67;693;755;755;755;755
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304918;Sellón;22;22;0;1,38;0;22;22;22;22
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304920;Sorribes;92;92;0;0,87;48;92;92;92;92
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304921;Tozu, El;25;0;25;;0;0;0;0;0
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304922;Valle;301;301;0;0,35;301;301;301;301;301
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304924;Vallobal;24;24;0;0,60;24;24;24;24;24
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3304923;Villamayor;640;640;0;0,16;640;640;640;640;640
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305001;Abiegos;27;27;0;2,26;0;0;27;27;27
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305002;Beleño, San Juan De;125;125;0;2,51;0;0;125;125;125
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305003;Carangas;8;8;0;2,18;0;0;8;8;8
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305004;Casielles;12;12;0;2,99;0;0;12;12;12
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305005;Cazo;153;153;0;1,14;61;153;153;153;153
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305006;San Ignacio;34;34;0;2,04;0;0;34;34;34
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305007;Sobrefoz;65;65;0;2,80;0;0;65;65;65
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305008;Taranes;74;70;4;2,31;0;0;70;70;70
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305009;Viego;75;61;14;2,73;0;0;61;61;61
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305101;Arango;228;210;18;0,87;199;210;210;210;210
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305102;Cordovero;71;71;0;0,71;71;71;71;71;71
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305103;Corias;157;157;0;0,66;157;157;157;157;157
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305104;Escoredo;55;55;0;0,71;55;55;55;55;55
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305105;Folgueras;165;165;0;1,04;56;165;165;165;165
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305106;Inclán;72;72;0;1,15;0;72;72;72;72
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305108;Pravia;5879;5879;0;0,05;5879;5879;5879;5879;5879
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305109;Pronga;44;44;0;0,61;44;44;44;44;44
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305110;Quinzanas;80;80;0;0,62;80;80;80;80;80
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305111;Sandamías;44;44;0;0,88;44;44;44;44;44
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305112;Santianes;512;512;0;0,50;512;512;512;512;512
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305113;Selgas;44;44;0;0,73;44;44;44;44;44
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305107;Somado;243;243;0;0,25;243;243;243;243;243
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305114;Villafría;75;75;0;0,82;75;75;75;75;75
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305115;Villavaler;117;117;0;1,45;0;117;117;117;117
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305201;Banduxu;38;33;5;1,36;0;33;33;33;33
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305202;Caranga;75;75;0;0,80;75;75;75;75;75
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305203;Llinares;39;39;0;1,15;0;39;39;39;39
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305204;Proacina;24;24;0;0,57;24;24;24;24;24
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305205;Proaza;264;264;0;0,03;264;264;264;264;264
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305208;Samartín;135;135;0;0,47;135;135;135;135;135
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305206;Sograndiu;70;70;0;0,64;70;70;70;70;70
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305207;Trespena;45;45;0;0,86;45;45;45;45;45
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305301;Agüeras, Las;135;135;0;0,93;91;135;135;135;135
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305302;Arroxo;65;65;0;0,27;65;65;65;65;65
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305304;Bermiego;58;58;0;1,13;4;58;58;58;58
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305303;Bárzana;290;290;0;0,10;290;290;290;290;290
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305305;Casares;77;77;0;0,47;77;77;77;77;77
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305308;Chanuces;46;46;0;0,82;44;46;46;46;46
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305306;Cinfuegos;58;58;0;1,30;36;40;58;58;58
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305307;L.lindes;58;58;0;1,44;0;58;58;58;58
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305309;Muriel.los;26;26;0;0,72;26;26;26;26;26
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305310;Nimbra;104;104;0;0,64;104;104;104;104;104
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305311;Pedroveya;36;36;0;1,66;0;36;36;36;36
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305312;Ricao;74;74;0;0,86;67;74;74;74;74
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305313;Salceo;114;114;0;0,62;114;114;114;114;114
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305401;Biedes;241;241;0;0,66;241;241;241;241;241
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305406;Escampleru, L';657;657;0;0,22;657;657;657;657;657
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305402;Santuyanu;313;313;0;0,55;313;313;313;313;313
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305403;Sotu;113;113;0;0,76;113;113;113;113;113
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305404;Tresmonte;281;281;0;1,35;15;281;281;281;281
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305405;Valdunu;276;276;0;0,29;276;276;276;276;276
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305501;Colombres;1294;1294;0;0,09;1294;1294;1294;1294;1294
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305502;Noriega;249;249;0;0,49;249;249;249;249;249
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305503;San Juan;157;157;0;0,48;157;157;157;157;157
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305601;Berbes;75;75;0;0,91;75;75;75;75;75
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305602;Collera;723;723;0;0,58;723;723;723;723;723
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305605;Llinares;115;115;0;1,06;35;115;115;115;115
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305606;Moru;293;293;0;0,65;291;293;293;293;293
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305607;Ribadesella / Ribeseya;2640;2640;0;0,14;2640;2640;2640;2640;2640
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305609;Samiguel d'Ucio;372;372;0;0,34;372;372;372;372;372
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305604;San Esteban;1174;1174;0;0,32;1174;1174;1174;1174;1174
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305608;Santianes del Agua;116;116;0;0,55;116;116;116;116;116
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305603;Xuncu;121;121;0;0,39;121;121;121;121;121
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305701;Ferreros;767;767;0;0,71;759;767;767;767;767
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305702;Palombar;144;144;0;1,14;55;144;144;144;144
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305703;Perera;356;356;0;0,67;356;356;356;356;356
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305704;Soto Ribera;380;380;0;0,53;380;380;380;380;380
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305705;Teyego;205;205;0;0,71;205;205;205;205;205
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305801;Riosa;1684;1683;1;1,23;0;1672;1683;1683;1683
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305901;Alava;36;36;0;1,88;0;16;36;36;36
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305902;Ardesaldo;113;113;0;0,85;99;113;113;113;113
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305904;Bodenaya;119;119;0;0,28;119;119;119;119;119
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305905;Camuño;72;69;3;0,73;69;69;69;69;69
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305906;Cermoño;100;100;0;1,03;35;100;100;100;100
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305907;Cornellana;711;704;7;0,07;704;704;704;704;704
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305912;Espina, La;435;435;0;0,07;435;435;435;435;435
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305913;Godán;105;105;0;0,41;105;105;105;105;105
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305914;Idarga;90;90;0;0,61;90;90;90;90;90
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305916;Lavio;156;136;20;1,90;7;80;136;136;136
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305917;Linares;63;63;0;0,84;61;63;63;63;63
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305915;Láneo;87;87;0;0,89;87;87;87;87;87
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305918;Mallecina;123;123;0;0,56;123;123;123;123;123
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305919;Malleza;186;186;0;0,39;179;186;186;186;186
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305920;Millara;16;16;0;3,12;0;0;0;16;16
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305921;Priero;52;52;0;0,91;38;52;52;52;52
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305923;Salas;1439;1439;0;0,04;1439;1439;1439;1439;1439
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305908;San Antolín de las Dorigas;30;30;0;0,52;30;30;30;30;30
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305909;San Esteban de las Dorigas;86;86;0;0,44;86;86;86;86;86
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305910;San Justo de las Dorigas;45;45;0;0,60;45;45;45;45;45
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305922;San Vicente;104;104;0;0,42;104;104;104;104;104
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305911;Santa Eulalia de Las Dorigas;112;112;0;0,61;112;112;112;112;112
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305903;Santiago de la Barca;24;17;7;0,70;17;17;17;17;17
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305924;Santullano;32;31;1;1,22;4;31;31;31;31
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305925;Soto de los Infantes;67;67;0;1,18;0;67;67;67;67
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305926;Viescas;53;53;0;0,87;53;53;53;53;53
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305927;Villamar;65;65;0;0,31;65;65;65;65;65
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3305928;Villazón;245;231;14;0,65;231;231;231;231;231
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306101;Illano;8;8;0;2,72;0;0;8;8;8
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306102;Labiarón;47;46;1;2,02;0;38;46;46;46
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306103;Oscos;265;265;0;1,50;0;256;265;265;265
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306104;Pesoz;16;12;4;3,04;0;0;0;12;12
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306001;Blimea;2908;2888;20;0,05;2888;2888;2888;2888;2888
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306002;Cocañín;729;690;39;0,57;677;690;690;690;690
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306004;Samartín;3549;3501;48;0,06;3501;3501;3501;3501;3501
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306003;San Andrés de Llinares;8009;7968;41;0,08;7968;7968;7968;7968;7968
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306005;Santa Bárbara / Santa Bárbola;331;316;15;0,50;312;316;316;316;316
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306301;San Tiso;397;394;3;0,21;391;394;394;394;394
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306201;Santa Eulalia de Oscos;423;423;0;0,41;379;423;423;423;423
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306401;Castañeo'l Monte;28;27;1;0,63;27;27;27;27;27
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306402;Llavares;44;44;0;1,08;0;44;44;44;44
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306403;Tuñón;74;74;0;0,80;41;74;74;74;74
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306404;Villanueva;137;137;0;0,37;137;137;137;137;137
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306501;Narzana;334;334;0;0,31;334;334;334;334;334
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306502;San Román;179;179;0;0,58;179;179;179;179;179
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306503;Santiago;738;738;0;0,18;738;738;738;738;738
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306601;Anes / Samartindianes;1349;1349;0;0,73;965;1349;1349;1349;1349
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306602;Aramil;386;386;0;0,44;386;386;386;386;386
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306605;Argüelles / Argüeyes;433;433;0;0,35;433;433;433;433;433
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306607;Bobes / Valbona;529;521;8;0,62;456;521;521;521;521
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306608;Carrera, La;5062;5062;0;0,08;5062;5062;5062;5062;5062
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306609;Celles / Ceis;280;280;0;0,39;280;280;280;280;280
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306611;Collao;493;493;0;0,31;493;493;493;493;493
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306610;Collá, La;210;210;0;1,12;46;210;210;210;210
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306603;Cuto, El;147;147;0;0,18;147;147;147;147;147
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306613;Feleches;601;601;0;0,26;601;601;601;601;601
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306614;Granda;1640;936;704;0,24;936;936;936;936;936
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306615;Hevia;988;988;0;0,46;988;988;988;988;988
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306616;Lieres;1224;1224;0;0,11;1224;1224;1224;1224;1224
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306617;Llimanes;293;293;0;0,47;293;293;293;293;293
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306618;Lugones / Llugones;13350;13350;0;0,05;13350;13350;13350;13350;13350
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306619;Marcenao;146;146;0;0,36;146;146;146;146;146
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306620;Muñó;359;262;97;0,88;202;262;262;262;262
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306621;Paranza, La;15;15;0;1,09;0;15;15;15;15
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306622;Pola Siero, La;12936;12936;0;0,01;12936;12936;12936;12936;12936
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306626;Samartino;1023;1023;0;0,42;1023;1023;1023;1023;1023
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306606;Samiguel;233;233;0;0,56;233;233;233;233;233
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306612;Santa Marina;181;178;3;0,53;178;178;178;178;178
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306629;Santa Marta Carbayín;768;768;0;0,34;768;768;768;768;768
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306604;Santiago Arenas / Carbayín;1123;1123;0;0,15;1123;1123;1123;1123;1123
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306628;Santolaya de Vixil;179;179;0;0,58;179;179;179;179;179
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306623;Tiñana;1046;1046;0;0,56;1046;1046;1046;1046;1046
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306630;Trespando;167;167;0;0,50;167;167;167;167;167
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306625;Valdesoto;1766;1766;0;0,53;1766;1766;1766;1766;1766
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306627;Viella;6070;6029;41;0,20;6029;6029;6029;6029;6029
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306701;Llaíñes / Ladines;65;65;0;0,65;65;65;65;65;65
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306702;Oviñana;562;562;0;0,09;562;562;562;562;562
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306703;Soto;215;215;0;0,48;215;215;215;215;215
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306801;Aguino;24;24;0;0,69;24;24;24;24;24
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306802;Clavillas;47;47;0;1,66;0;39;47;47;47
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306815;Corés;33;33;0;3,03;0;0;0;33;33
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306803;Coto, El;47;47;0;0,54;47;47;47;47;47
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306805;Gua;84;84;0;0,77;53;84;84;84;84
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306806;Morteras, Las;45;45;0;1,90;0;45;45;45;45
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306807;Pigüeces;50;50;0;2,01;0;39;50;50;50
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306808;Pigüeña;78;78;0;2,73;0;0;78;78;78
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306809;Pola de Somiedo;205;205;0;0,10;196;205;205;205;205
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306810;Puerto, El;58;58;0;1,68;0;58;58;58;58
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306811;Riera, La;71;71;0;1,17;0;71;71;71;71
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306812;Valle de Lago;83;83;0;1,08;0;83;83;83;83
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306813;Veigas;50;47;3;1,08;24;47;47;47;47
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306814;Villar de Vildas;77;77;0;3,35;0;0;0;77;77
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306804;Éndriga;93;93;0;1,76;0;93;93;93;93
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306901;Corrada, La;416;416;0;0,42;416;416;416;416;416
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306902;Ranón;1577;1577;0;0,06;1577;1577;1577;1577;1577
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306903;Riberas;345;335;10;0,42;335;335;335;335;335
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3306904;Sotu;1478;1478;0;0,05;1478;1478;1478;1478;1478
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307001;Campos y Salave;305;299;6;0,33;299;299;299;299;299
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307002;Roda, La;491;491;0;1,02;217;491;491;491;491
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307003;Serantes;596;591;5;0,28;591;591;591;591;591
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307004;Tapia de Casariego;2143;2143;0;0,08;2143;2143;2143;2143;2143
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307101;Bres;77;77;0;0,88;52;77;77;77;77
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307102;Ouria;68;68;0;1,10;16;68;68;68;68
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307103;Taramundi;354;354;0;0,17;354;354;354;354;354
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307104;Veigas, As;46;46;0;1,16;21;46;46;46;46
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307201;Alesga;80;80;0;0,76;80;80;80;80;80
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307202;Barrio;26;26;0;1,03;0;26;26;26;26
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307203;Carrea;52;52;0;0,48;52;52;52;52;52
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307204;Focella, La;5;5;0;1,64;0;5;5;5;5
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307206;Plaza, La;634;634;0;0,07;634;634;634;634;634
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307205;Páramo;90;90;0;1,35;0;90;90;90;90
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307207;Riello;102;102;0;0,27;102;102;102;102;102
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307208;Santianes;214;206;8;0,59;206;206;206;206;206
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307209;Taja;54;54;0;1,38;0;54;54;54;54
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307210;Torce;13;13;0;1,23;0;13;13;13;13
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307211;Urria;19;19;0;1,06;0;19;19;19;19
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307212;Villamayor;46;46;0;0,97;46;46;46;46;46
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307213;Villanueva;169;169;0;0,61;169;169;169;169;169
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307301;Arganza;121;115;6;1,52;0;115;115;115;115
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307305;Bourres;79;79;0;0,47;79;79;79;79;79
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307306;Brañal.longa;68;67;1;0,95;36;67;67;67;67
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307307;Bustiel.lu;55;51;4;0,24;51;51;51;51;51
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307304;Bárzana;195;195;0;1,09;74;195;195;195;195
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307308;Caeras;105;104;1;2,52;0;5;94;104;104
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307302;Campucaldera;121;121;0;0,92;70;121;121;121;121
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307310;Cezures;31;31;0;1,17;0;31;31;31;31
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307311;Col.lada;89;87;2;1,19;11;87;87;87;87
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307312;Fastias;76;76;0;1,71;0;76;76;76;76
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307313;Francos;63;63;0;1,06;18;63;63;63;63
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307315;Merías;46;46;0;0,59;46;46;46;46;46
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307317;Muñalén;64;64;0;2,88;0;0;48;64;64
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307318;Naraval;113;113;0;3,03;0;0;83;113;113
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307319;Navelgas;334;334;0;2,52;0;0;307;334;334
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307320;Nieres;112;112;0;1,74;0;112;112;112;112
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307321;Oubona;175;173;2;1,06;43;173;173;173;173
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307322;Pedregal, El;151;142;9;0,48;142;142;142;142;142
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307325;Porciles;58;58;0;0,97;31;58;58;58;58
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307326;Pozón, El;60;60;0;1,01;26;60;60;60;60
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307323;Preda, La;217;210;7;0,37;185;210;210;210;210
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307328;Rel.lanos;83;80;3;3,17;0;0;21;80;80
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307329;Rodical, El;73;73;0;0,55;73;73;73;73;73
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307333;Samartín de Semproniana;185;185;0;0,44;185;185;185;185;185
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307327;San Esteban de Rel.lamiegu;124;124;0;1,12;29;124;124;124;124
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307330;San Fagondu;107;107;0;1,47;0;107;107;107;107
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307331;San Fliz;165;165;0;1,30;29;165;165;165;165
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307332;San Frichosu;91;91;0;1,84;19;19;91;91;91
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307334;Sangoñéu;120;120;0;0,55;101;120;120;120;120
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307336;Santianes;106;105;1;0,31;105;105;105;105;105
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307309;Santiáu;114;110;4;0,84;99;110;110;110;110
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307335;Santolaya;345;338;7;0,13;338;338;338;338;338
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307316;Santolaya de Miñu;115;109;6;2,20;12;43;101;109;109
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307324;Santuyanu;266;266;0;0,55;257;266;266;266;266
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307337;Sobráu;123;123;0;1,27;41;123;123;123;123
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307338;Sorriba;92;92;0;1,00;29;92;92;92;92
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307303;Soutu;84;84;0;0,38;84;84;84;84;84
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307339;Tabláu;111;107;4;1,52;0;107;107;107;107
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307340;Tinéu;3497;3494;3;0,05;3485;3494;3494;3494;3494
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307341;Troncéu;88;88;0;0,42;88;88;88;88;88
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307342;Tuña;179;179;0;0,15;179;179;179;179;179
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307343;Vil.latresmil;219;219;0;1,39;26;219;219;219;219
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307314;Xinestaza;29;14;15;1,42;0;14;14;14;14
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307344;Zardaín;56;56;0;2,75;0;0;56;56;56
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303401;Alienes;46;46;0;1,98;0;11;46;46;46
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303402;Arcallana;149;134;15;1,53;20;109;134;134;134
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303403;Ayones;184;184;0;1,42;0;161;184;184;184
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303404;Barcia;753;738;15;0,36;689;738;738;738;738
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303405;Cadavedo;433;433;0;0,07;433;433;433;433;433
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303406;Canero;833;833;0;0,36;824;833;833;833;833
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303407;Carcedo;195;195;0;0,46;195;195;195;195;195
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303408;Castañeo;101;101;0;1,69;0;101;101;101;101
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303409;Luarca;4428;4428;0;0,02;4428;4428;4428;4428;4428
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303410;Montaña, La;390;360;30;1,56;110;249;360;360;360
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303411;Muñás;265;258;7;0,96;169;258;258;258;258
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303412;Otur;495;495;0;0,17;495;495;495;495;495
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303413;Paredes;297;297;0;1,36;78;274;289;297;297
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303414;Santiago;1055;1055;0;0,31;1055;1055;1055;1055;1055
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3303415;Trevías;1139;1139;0;0,54;1119;1139;1139;1139;1139
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307401;Abres;185;185;0;0,99;145;185;185;185;185
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307402;Guiar;27;27;0;1,51;0;27;27;27;27
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307403;Meredo;215;203;12;1,13;117;196;203;203;203
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307404;Paramios;79;79;0;1,62;0;70;79;79;79
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307405;Piantón;428;428;0;0,45;401;428;428;428;428
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307406;Veiga, A / Vegadeo;3004;3004;0;0,04;3004;3004;3004;3004;3004
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307501;Martul;14;14;0;0,85;14;14;14;14;14
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307502;San Cristobo;9;6;3;1,86;0;5;6;6;6
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307504;Vilanova;142;142;0;1,65;0;103;142;142;142
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307503;Xestoso;79;79;0;1,25;4;79;79;79;79
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307601;Amandi;434;417;17;0,27;417;417;417;417;417
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307603;Argüeru;621;621;0;0,89;604;621;621;621;621
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307627;Arnín;5;5;0;1,02;4;5;5;5;5
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307604;Arroes;446;445;1;0,30;445;445;445;445;445
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307605;Bedriñana;178;167;11;0,51;167;167;167;167;167
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307606;Breceña;82;76;6;1,09;17;76;76;76;76
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307607;Bustiu, El;55;48;7;1,02;31;48;48;48;48
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307608;Camoca;111;101;10;0,66;93;101;101;101;101
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307609;Candanal;190;190;0;1,27;49;190;190;190;190
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307610;Carda;61;55;6;0,29;55;55;55;55;55
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307611;Careñes;212;212;0;0,50;212;212;212;212;212
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307612;Castiellu;373;373;0;0,19;358;373;373;373;373
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307613;Cazanes;136;135;1;0,45;135;135;135;135;135
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307614;Celada;113;102;11;0,99;86;102;102;102;102
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307615;Coru;94;90;4;0,83;72;90;90;90;90
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307616;Fuentes;129;116;13;0,27;116;116;116;116;116
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307617;Grases;96;73;23;0,53;73;73;73;73;73
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307619;Llera, La;12;12;0;0,98;8;12;12;12;12
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307618;Llugás;79;60;19;0,61;60;60;60;60;60
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307620;Madalena, La;38;36;2;0,78;36;36;36;36;36
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307622;Miravalles;121;103;18;0,73;99;103;103;103;103
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307623;Niévares;52;52;0;1,08;17;52;52;52;52
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307624;Oles;416;388;28;1,04;117;388;388;388;388
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307626;Pion;406;406;0;0,81;406;406;406;406;406
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307628;Priesca;95;53;42;1,01;16;53;53;53;53
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307629;Pueyes;172;170;2;1,05;63;170;170;170;170
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307630;Quintes;770;313;457;0,23;313;313;313;313;313
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307631;Quintueles;889;119;770;0,49;119;119;119;119;119
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307632;Rales;25;19;6;1,39;0;19;19;19;19
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307633;Rozaes;116;108;8;1,55;3;108;108;108;108
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307639;Samartín de Vallés;71;71;0;1,51;0;71;71;71;71
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307621;Samartín del Mar;236;236;0;0,95;152;236;236;236;236
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307634;San Justo / San Xusto;410;374;36;0,49;374;374;374;374;374
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307602;San Pedru Ambás;108;104;4;0,88;92;104;104;104;104
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307625;Santa Eugenia / Santoxenia;33;33;0;1,23;6;33;33;33;33
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307635;Seloriu;491;488;3;1,01;140;488;488;488;488
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307636;Tazones;194;194;0;1,39;0;194;194;194;194
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307637;Tornón;191;173;18;0,54;173;173;173;173;173
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307638;Valdebárcena;119;104;15;1,19;10;104;104;104;104
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307640;Villaverde;233;233;0;0,58;233;233;233;233;233
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307641;Villaviciosa;6773;6773;0;0,00;6773;6773;6773;6773;6773
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307701;Arbón;177;177;0;1,07;57;177;177;177;177
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307706;Busmente - Herías - Muria, La;114;114;0;0,59;114;114;114;114;114
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307702;Oneta;104;104;0;0,94;72;104;104;104;104
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307703;Parlero;102;102;0;1,66;0;78;102;102;102
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307704;Ponticiella;228;228;0;0,44;221;228;228;228;228
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307705;Villayón;327;327;0;0,50;255;327;327;327;327
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307801;Tameza;68;68;0;2,13;0;0;68;68;68
+alimentacion;gasoleo;2026-10;1,9462;6,88;parroquia;3307802;Yernes;66;66;0;2,45;0;0;66;66;66

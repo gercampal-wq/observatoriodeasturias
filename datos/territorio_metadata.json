@@ -1,0 +1,266 @@
+{
+  "version": "13.0.0-fase-b",
+  "generated": "2026-11-14",
+  "territorio": {
+    "municipios": 78,
+    "asturias_internal_code": "33000",
+    "asturias_note": "33000 identifica internamente el agregado Asturias; no es un código municipal INE."
+  },
+  "estados_dato": {
+    "observado": "Valor oficial o cálculo reproducible, incluido cero real.",
+    "sin_dato": "La fuente no publica un valor.",
+    "no_aplicable": "El indicador no resulta aplicable."
+  },
+  "crs": "EPSG:25830 (ETRS89 / UTM zona 30N)",
+  "temporalidad": {
+    "nomenclator": "1 de enero de cada año, 2001-2025",
+    "cartografia": "referencia cartográfica actual"
+  },
+  "fuentes": {
+    "sadei": "SADEI / PxWeb, Nomenclátor e indicadores de poblamiento.",
+    "sitpa": "SITPA / IDEAS, Administración del Principado de Asturias; capas oficiales ArcGIS REST.",
+    "ign_cnig_mdt25_cob2": "IGN/CNIG, MDT25 segunda cobertura, 2015-2021, COG, CC-BY 4.0.",
+    "aemet_normales_1991_2020": "AEMET, Mapas climáticos de España 1991-2020; publicación metodológica disponible, rejillas GeoTIFF no expuestas aún por un enlace público directo estable en la fecha de actualización."
+  },
+  "metodologia_espacial": {
+    "superficie": "Atributo st_area(shape) oficial de los concejos; Asturias suma compatible de los 78 concejos.",
+    "intersecciones": "Operaciones en EPSG:25830 con Shapely 2.1; se conserva precisión interna y solo se redondea a 9 decimales en la salida.",
+    "proteccion": "Unión interna por grupo y unión general antes de intersectar; cada hectárea se cuenta una sola vez en cada indicador. Se excluyen monumentos puntuales.",
+    "costa": "Contacto geométrico del término municipal con la capa Mar; no se calcula longitud de costa.",
+    "relieve": "Conteo de centros de píxel MDT25 válidos dentro de cada concejo. Se excluye nodata; las cotas negativas residuales del borde costero se ajustan a 0 m, donde el propio producto advierte menor fiabilidad sobre superficies de agua. Altitud y pendiente regionales se calculan con todos los píxeles válidos de Asturias, no como media simple municipal. Pendiente en grados a partir del gradiente del MDT."
+  },
+  "indicadores": {
+    "superficie_km2": {
+      "definicion": "Superficie municipal",
+      "unidad_id": "km2",
+      "origen": "fuente",
+      "regla_agregacion": "suma"
+    },
+    "porcentaje_superficie_asturias": {
+      "definicion": "Porcentaje de la superficie regional",
+      "unidad_id": "porcentaje",
+      "origen": "derivado",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "numero_parroquias": {
+      "definicion": "Número de parroquias (entidades colectivas)",
+      "unidad_id": "numero",
+      "origen": "fuente",
+      "regla_agregacion": "suma"
+    },
+    "numero_entidades_singulares": {
+      "definicion": "Número de entidades singulares",
+      "unidad_id": "numero",
+      "origen": "fuente",
+      "regla_agregacion": "suma"
+    },
+    "numero_entidades_singulares_deshabitadas": {
+      "definicion": "Entidades singulares deshabitadas",
+      "unidad_id": "numero",
+      "origen": "fuente",
+      "regla_agregacion": "suma"
+    },
+    "porcentaje_entidades_singulares_deshabitadas": {
+      "definicion": "Porcentaje de entidades singulares deshabitadas",
+      "unidad_id": "porcentaje",
+      "origen": "derivado",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "entidades_singulares_por_100_km2": {
+      "definicion": "Entidades singulares por 100 km²",
+      "unidad_id": "numero_por_100_km2",
+      "origen": "derivado",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "parroquias_por_100_km2": {
+      "definicion": "Parroquias por 100 km²",
+      "unidad_id": "numero_por_100_km2",
+      "origen": "derivado",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "entidades_por_parroquia": {
+      "definicion": "Entidades por parroquia",
+      "unidad_id": "numero_por_parroquia",
+      "origen": "derivado",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "numero_entidades_por_tamano": {
+      "definicion": "Entidades singulares por tramo oficial de tamaño",
+      "unidad_id": "numero",
+      "origen": "fuente",
+      "regla_agregacion": "suma"
+    },
+    "longitud_red_fluvial_km": {
+      "definicion": "Longitud de red fluvial",
+      "unidad_id": "km",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "suma"
+    },
+    "densidad_red_fluvial": {
+      "definicion": "Densidad de red fluvial",
+      "unidad_id": "km_por_km2",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "superficie_cuenca_km2": {
+      "definicion": "Superficie por cuenca",
+      "unidad_id": "km2",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "suma"
+    },
+    "porcentaje_superficie_cuenca": {
+      "definicion": "Porcentaje municipal por cuenca",
+      "unidad_id": "porcentaje",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "superficie_embalses_ha": {
+      "definicion": "Superficie de embalses",
+      "unidad_id": "ha",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "suma"
+    },
+    "superficie_lagos_lagunas_ha": {
+      "definicion": "Superficie de lagos y lagunas",
+      "unidad_id": "ha",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "suma"
+    },
+    "tipo_territorial": {
+      "definicion": "Tipo territorial costero o interior",
+      "unidad_id": "clasificacion",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "no_agregable"
+    },
+    "superficie_urbanizada_ha": {
+      "definicion": "Superficie urbanizada",
+      "unidad_id": "ha",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "suma"
+    },
+    "porcentaje_superficie_urbanizada": {
+      "definicion": "Porcentaje de superficie urbanizada",
+      "unidad_id": "porcentaje",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "altitud_minima_m": {
+      "definicion": "Altitud mínima",
+      "unidad_id": "m",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "no_agregable"
+    },
+    "altitud_media_m": {
+      "definicion": "Altitud media",
+      "unidad_id": "m",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "no_agregable"
+    },
+    "altitud_maxima_m": {
+      "definicion": "Altitud máxima",
+      "unidad_id": "m",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "no_agregable"
+    },
+    "amplitud_altitudinal_m": {
+      "definicion": "Amplitud altitudinal",
+      "unidad_id": "m",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "no_agregable"
+    },
+    "pendiente_media_grados": {
+      "definicion": "Pendiente media",
+      "unidad_id": "grados",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "no_agregable"
+    },
+    "superficie_intervalo_altitud_km2": {
+      "definicion": "Superficie por intervalo de altitud",
+      "unidad_id": "km2",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "suma"
+    },
+    "porcentaje_intervalo_altitud": {
+      "definicion": "Porcentaje de superficie por intervalo de altitud",
+      "unidad_id": "porcentaje",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "superficie_protegida_red_regional_ha": {
+      "definicion": "Superficie protegida red regional",
+      "unidad_id": "ha",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "suma"
+    },
+    "porcentaje_superficie_protegida_red_regional": {
+      "definicion": "Porcentaje protegido red regional",
+      "unidad_id": "porcentaje",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "superficie_protegida_red_natura_2000_ha": {
+      "definicion": "Superficie protegida red natura 2000",
+      "unidad_id": "ha",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "suma"
+    },
+    "porcentaje_superficie_protegida_red_natura_2000": {
+      "definicion": "Porcentaje protegido red natura 2000",
+      "unidad_id": "porcentaje",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "superficie_protegida_reserva_biosfera_ha": {
+      "definicion": "Superficie protegida reserva biosfera",
+      "unidad_id": "ha",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "suma"
+    },
+    "porcentaje_superficie_protegida_reserva_biosfera": {
+      "definicion": "Porcentaje protegido reserva biosfera",
+      "unidad_id": "porcentaje",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "superficie_protegida_ramsar_ha": {
+      "definicion": "Superficie protegida ramsar",
+      "unidad_id": "ha",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "suma"
+    },
+    "porcentaje_superficie_protegida_ramsar": {
+      "definicion": "Porcentaje protegido ramsar",
+      "unidad_id": "porcentaje",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "ratio_recalculado"
+    },
+    "superficie_protegida_total_ha": {
+      "definicion": "Superficie protegida total",
+      "unidad_id": "ha",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "suma"
+    },
+    "porcentaje_superficie_protegida_total": {
+      "definicion": "Porcentaje protegido total",
+      "unidad_id": "porcentaje",
+      "origen": "derivado_espacial",
+      "regla_agregacion": "ratio_recalculado"
+    }
+  },
+  "advertencias": [
+    "Las referencias cartográficas no reciben un año inventado.",
+    "LIC, ZEC, ZEPA y otras figuras pueden superponerse; no se suman sin unión geométrica.",
+    "La discretización del borde municipal a 25 m produce pequeñas diferencias entre la superficie por intervalos y la superficie vectorial oficial.",
+    "No se incorporan valores climáticos: el paquete GeoTIFF público enlazado por AEMET sigue correspondiendo a 1981-2010 y el servicio devuelve vacío para los ficheros 1991-2020 documentados. No se sustituyen por estaciones ni por otro periodo."
+  ],
+  "incidencias_fase_b": {
+    "clima_aemet_1991_2020": {
+      "estado": "fuente_no_descargable",
+      "fecha_comprobacion": "2026-11-14",
+      "publicacion": "Mapas climáticos de España (1991-2020) y ETo (1996-2020)",
+      "paquete_publico_comprobado": "https://www.aemet.es/es/geojson/download/valoresclimatologicos/descarga_clima.tar.gz",
+      "resultado": "El paquete contiene vn8110 (1981-2010); el índice API climatologicos/dateline también publica vn8110. Los nombres vn9120 del anexo no disponen de descarga pública directa estable comprobable.",
+      "decision": "No crear observaciones climáticas ni mezclar periodos; reintentar cuando AEMET publique las rejillas vn9120."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "ok",
+  "generated": "2026-11-14",
+  "municipalities": 78,
+  "checks": {
+    "offer_latest_full_coverage": true,
+    "offer_twenty_years": true,
+    "mobile_series_available": true,
+    "regional_monthly_demand": true,
+    "employment_seventeen_years": true,
+    "local_tourism_spending_available": true
+  },
+  "coverage": {
+    "offer_latest": 78,
+    "mobile_latest_exact_annual": 73
+  }
+}

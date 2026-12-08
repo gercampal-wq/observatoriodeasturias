@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Educación no universitaria en los 78 concejos de Asturias.">
+  <title>Educación · Observatorio de Asturias</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <link rel="stylesheet" href="assets/css/lectura-social.css?v=30-social-20261205">
+<link rel="stylesheet" href="assets/css/lectura-indicadores.css?v=30-lectura-1">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+  <header class="v6-section-header education-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row"><span class="v6-section-identity">Educación</span><nav aria-label="Navegación principal"><a href="index.html">Portada</a><a href="demografia.html">Demografía</a><a class="current" href="educacion.html">Educación</a><a href="territorio.html">Territorio</a><a href="infraestructuras.html">Infraestructuras</a><a href="mercado_laboral.html">Mercado laboral</a><a href="economia.html">Economía</a><a href="sector_primario.html">Sector primario y agroalimentario</a><a href="turismo.html">Turismo</a><a href="elecciones.html">Elecciones</a></nav></div>
+    </div>
+  </header>
+
+  <main class="dashboard education-dashboard primary-v11">
+    <section class="page-intro">
+      <p class="eyebrow">Área 10</p>
+      <h1>Educación</h1>
+      <p>Alumnado, centros, unidades y servicios de la enseñanza no universitaria, con evolución y comparación municipal.</p>
+    </section>
+
+    <nav class="section-tabs education-tabs" id="education-tabs" aria-label="Subapartados de Educación"></nav>
+
+    <section class="filters contextual-filters education-controls" aria-label="Filtros">
+      <div class="filter-heading"><div><strong>Filtros</strong><span id="education-filter-summary">Selección municipal, nivel y curso</span></div><button id="education-reset" class="text-button" type="button">Restablecer</button></div>
+      <div class="filter-grid education-filter-grid">
+        <details class="filter wide" id="education-filter-territories"><summary><span>Territorio</span><strong id="education-territories-summary">Todos</strong></summary><div class="filter-popover"><input id="education-territory-search" class="filter-search" type="search" placeholder="Buscar municipio"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list municipalities" id="education-territories-list"></div><div class="filter-done"><button type="button" data-action="done">Hecho</button></div></div></details>
+        <label class="primary-select" id="education-level-wrap"><span>Nivel educativo</span><select id="education-level"></select></label>
+        <label class="primary-select" id="education-ownership-wrap"><span>Titularidad</span><select id="education-ownership"></select></label>
+        <label class="primary-select" id="education-service-wrap"><span>Servicio</span><select id="education-service"></select></label>
+        <label class="primary-select" id="education-period-wrap"><span>Curso</span><select id="education-period"></select></label>
+        <label class="primary-select" id="education-directory-type-wrap"><span>Tipo de centro</span><select id="education-directory-type"></select></label>
+        <label class="primary-select" id="education-directory-ownership-wrap"><span>Titularidad actual</span><select id="education-directory-ownership"></select></label>
+      </div>
+      <p class="map-note">Clic en el mapa selecciona un municipio; Ctrl/Cmd/Mayús permite selección múltiple. El nivel se selecciona de uno en uno para evitar sumar categorías jerárquicas.</p>
+    </section>
+
+    <section class="labor-heading panel-heading">
+      <div><p class="eyebrow">Subapartado</p><h2 id="education-view-title">Alumnado</h2><p id="education-view-description"></p></div>
+      <div class="labor-heading-actions"><button type="button" id="education-export" class="method-button">Exportar datos</button></div>
+    </section>
+    <div class="metric-select-wrap"><label for="education-indicator">Indicador</label><select id="education-indicator"></select></div>
+
+    <section id="education-kpis" class="primary-kpis" aria-live="polite"></section>
+    <section id="education-social-insight" class="obs-social" data-preview hidden></section>
+
+    <section class="visual-grid labor-map-grid">
+      <article class="map-card"><div class="card-title"><h3 id="education-map-title">Mapa municipal</h3><span id="education-map-period">—</span></div><div class="map-layout"><div class="map-host" id="education-map"></div><div class="legend" id="education-legend"></div></div></article>
+      <article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="education-table-unit">—</span></div><div class="table-scroll"><table id="education-table"></table></div></article>
+    </section>
+
+    <section class="labor-lower-grid comparison-trend-grid">
+      <article class="chart-card"><div class="card-title"><h3 id="education-comparison-title">Selección frente a Asturias</h3><span id="education-comparison-note">Último curso seleccionado</span></div><div id="education-comparison"></div></article>
+      <article class="chart-card"><div class="card-title"><h3 id="education-trend-title">Evolución</h3><span id="education-trend-note">Cursos publicados</span></div><div id="education-trend"></div></article>
+    </section>
+
+    <section class="definitions labor-methodology"><div class="card-title"><h3>Fuente y metodología</h3></div><div id="education-method-summary"></div></section>
+  </main>
+
+  <dialog id="education-method-dialog" class="method-dialog"><form method="dialog"><button class="dialog-close" aria-label="Cerrar">×</button><div id="education-method-content"></div><button class="dialog-ok">Cerrar</button></form></dialog>
+
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Educación · Datos oficiales</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/js/chart-tooltips.js?v=25.0"></script>
+  <script src="assets/js/map-selection.js?v=25.0"></script>
+  <script src="assets/data/educacion.js"></script>
+  <script src="assets/data/mapa.js"></script>
+  <script src="assets/js/map-breaks-mapas.js?v=30-mapas-20261205"></script>
+  <script src="assets/js/educacion-lectura.js?v=30-social-20261205"></script>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+<script defer src="assets/js/fichas-indicadores.js?v=30-lectura-1"></script>
+</body>
+</html>

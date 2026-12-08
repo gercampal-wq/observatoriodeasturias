@@ -1,0 +1,212 @@
+{
+  "status": "ok",
+  "generated": "2026-11-15",
+  "checks": {
+    "municipalities": true,
+    "regionalCode": true,
+    "indicators": 17,
+    "sections": 4,
+    "iaeComparablePeriod": true,
+    "employmentPeriod": true,
+    "vabPeriod": true,
+    "dircePeriod": true,
+    "excludedBranches": {
+      "hosteleria": true,
+      "publicServices": true
+    }
+  },
+  "indicators": {
+    "iae_licenses": {
+      "periods": 20,
+      "categories": 5,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "iae_per_1000": {
+      "periods": 20,
+      "categories": 5,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "iae_share": {
+      "periods": 20,
+      "categories": 5,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "iae_specialization": {
+      "periods": 20,
+      "categories": 5,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "employment": {
+      "periods": 17,
+      "categories": 9,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "salaried_employment": {
+      "periods": 17,
+      "categories": 9,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "self_employment": {
+      "periods": 17,
+      "categories": 9,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "self_employment_share": {
+      "periods": 17,
+      "categories": 9,
+      "regionalReference": true,
+      "municipalCoverageLatest": 75,
+      "missingLatest": [
+        "33029",
+        "33048",
+        "33078"
+      ]
+    },
+    "employment_share": {
+      "periods": 17,
+      "categories": 9,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "employment_specialization": {
+      "periods": 17,
+      "categories": 9,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "vab": {
+      "periods": 7,
+      "categories": 5,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "vab_share": {
+      "periods": 7,
+      "categories": 5,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "vab_specialization": {
+      "periods": 7,
+      "categories": 5,
+      "regionalReference": true,
+      "municipalCoverageLatest": 78,
+      "missingLatest": []
+    },
+    "vab_per_employment": {
+      "periods": 7,
+      "categories": 5,
+      "regionalReference": true,
+      "municipalCoverageLatest": 75,
+      "missingLatest": [
+        "33029",
+        "33048",
+        "33078"
+      ]
+    },
+    "companies": {
+      "periods": 13,
+      "categories": 7,
+      "regionalReference": true,
+      "municipalCoverageLatest": 60,
+      "missingLatest": [
+        "33003",
+        "33013",
+        "33022",
+        "33027",
+        "33029",
+        "33043",
+        "33046",
+        "33048",
+        "33050",
+        "33052",
+        "33061",
+        "33062",
+        "33063",
+        "33064",
+        "33067",
+        "33071",
+        "33075",
+        "33078"
+      ]
+    },
+    "companies_per_1000": {
+      "periods": 13,
+      "categories": 7,
+      "regionalReference": true,
+      "municipalCoverageLatest": 60,
+      "missingLatest": [
+        "33003",
+        "33013",
+        "33022",
+        "33027",
+        "33029",
+        "33043",
+        "33046",
+        "33048",
+        "33050",
+        "33052",
+        "33061",
+        "33062",
+        "33063",
+        "33064",
+        "33067",
+        "33071",
+        "33075",
+        "33078"
+      ]
+    },
+    "company_share": {
+      "periods": 13,
+      "categories": 7,
+      "regionalReference": true,
+      "municipalCoverageLatest": 60,
+      "missingLatest": [
+        "33003",
+        "33013",
+        "33022",
+        "33027",
+        "33029",
+        "33043",
+        "33046",
+        "33048",
+        "33050",
+        "33052",
+        "33061",
+        "33062",
+        "33063",
+        "33064",
+        "33067",
+        "33071",
+        "33075",
+        "33078"
+      ]
+    }
+  },
+  "problems": [],
+  "warnings": [
+    "self_employment_share: 3 municipios sin valor observado en 2025",
+    "vab_per_employment: 3 municipios sin valor observado en 2022",
+    "companies: 18 municipios sin valor observado en 2024",
+    "companies_per_1000: 18 municipios sin valor observado en 2024",
+    "company_share: 18 municipios sin valor observado en 2024"
+  ]
+}

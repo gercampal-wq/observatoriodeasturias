@@ -1,0 +1,27 @@
+{
+  "status": "ok",
+  "generated": "2026-11-14",
+  "checks": {
+    "municipalities": true,
+    "primaryPeriods": true,
+    "urgentPeriods": true,
+    "hospitalPeriods": true,
+    "mortalityPeriods": true,
+    "primaryLatestComplete": true,
+    "mortalityLatestComplete": true,
+    "unmappedResources": true,
+    "networkResources": 264,
+    "pharmacyResources": 476,
+    "healthZones": 84,
+    "catalogIndicators": 19
+  },
+  "sourceRows": {
+    "primary": 1440,
+    "urgent": 2370,
+    "registry": 6873,
+    "services": 3081,
+    "hospitals": 13272,
+    "mortality": 63990
+  },
+  "unassignedPrimaryLatest": 0
+}

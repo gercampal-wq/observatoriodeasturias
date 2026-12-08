@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Indicadores demográficos de los 78 municipios de Asturias.">
+  <title>Demografía · Observatorio de Asturias</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <style>
+    .balance-pilot{--natural:#a03c32;--migration:#176d64;--balance-axis:#617875;--balance-rule:#e2ebe6;margin:0 0 1.15rem;min-width:0;color:#173b35}
+    .balance-pilot h3{margin:0 0 .35rem;font-size:clamp(1.05rem,2.4vw,1.35rem);line-height:1.2}
+    .balance-pilot p{margin:.25rem 0 .65rem;line-height:1.45}
+    .balance-pilot-card{background:#fff;border:1px solid #d5e5de;border-radius:1rem;padding:clamp(.85rem,2.4vw,1.35rem);min-width:0}
+    .balance-pilot-main{display:grid;grid-template-columns: minmax(0,1.85fr) minmax(13rem,1fr);gap:1rem}
+    .balance-pilot-main>*{min-width:0}
+    .balance-pilot-scope{font-weight:700;color:#315d53}
+    .balance-pilot-kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:.75rem 0}
+    .balance-pilot-kpi{background:#f5f8f6;padding:.5rem .65rem;border-radius:.55rem;min-width:0}
+    .balance-pilot-kpi span,.balance-pilot-kpi small{display:block;font-size:.8rem}
+    .balance-pilot-kpi strong{display:block;font-size:clamp(1.1rem,3.8vw,1.65rem);line-height:1.25;font-variant-numeric:tabular-nums}
+    .balance-pilot-kpi small{color:#48635d}
+    .balance-pilot-kpi[data-kind="natural"]{border-left:3px solid var(--natural)}
+    .balance-pilot-kpi[data-kind="migration"]{border-left:3px solid var(--migration)}
+    .balance-pilot-legend{display:flex;gap:.45rem 1rem;flex-wrap:wrap;font-size:.82rem;margin:.8rem 0 .5rem}
+    .balance-pilot-legend span{display:inline-flex;align-items:center;gap:.35rem}
+    .balance-pilot-key{display:inline-block;width:.8rem;height:.65rem;background:var(--natural);border-radius:.13rem}
+    .balance-pilot-key.migration{background:var(--migration)}
+    .balance-pilot-chart{font-size:.8rem;font-variant-numeric:tabular-nums}
+    .balance-pilot-axis,.balance-pilot-year{display:grid;grid-template-columns:2.55rem minmax(0,1fr) 4.65rem;gap:.45rem;align-items:center}
+    .balance-pilot-axis{color:#43605a;margin:.35rem 0}
+    .balance-pilot-scale{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));white-space:nowrap;line-height:1.05}
+    .balance-pilot-scale span:nth-child(2){text-align:center}
+    .balance-pilot-scale span:last-child{text-align:right}
+    .balance-pilot-year{border-top:1px solid var(--balance-rule);padding:.38rem 0}
+    .balance-pilot-tracks,.balance-pilot-values{display:grid;gap:.18rem}
+    .balance-pilot-track{position:relative;display:block;height:.93rem;border-radius:.15rem;background:linear-gradient(to right,#f5f8f6 49.75%,var(--balance-axis) 49.75% 50.25%,#f5f8f6 50.25%);overflow:hidden}
+    .balance-pilot-bar{position:absolute;height:70%;top:15%;border-radius:.15rem;background:var(--natural)}
+    .balance-pilot-bar.migration{background:var(--migration)}
+    .balance-pilot-bar.zero{outline:2px solid currentColor;outline-offset:-1px;background:#fff}
+    .balance-pilot-values{text-align:right;line-height:.93rem;white-space:nowrap}
+    .balance-pilot-values .natural{color:#833329}.balance-pilot-values .migration{color:#14635a}
+    .balance-pilot-caption{font-size:.86rem;color:#43605a}
+    .balance-pilot-facts{margin:.6rem 0 0}
+    .balance-pilot-facts>div{border-top:1px solid var(--balance-rule);padding:.42rem 0}
+    .balance-pilot-facts dt{font-size:.8rem;font-weight:700;color:#365f54}
+    .balance-pilot-facts dd{margin:.12rem 0 0;font-size:.9rem;line-height:1.4;overflow-wrap:anywhere}
+    .balance-pilot a,.balance-pilot-link{color:#0d6558;text-decoration:underline;text-underline-offset:.14em}
+    .balance-pilot-details{margin:.7rem 0 0;border-top:1px solid var(--balance-rule);padding:.55rem 0 0}
+    .balance-pilot-details summary{cursor:pointer;font-weight:700}
+    .balance-pilot-details table{width:100%;margin:.4rem 0;font-size:.85rem}
+    .balance-pilot-details th,.balance-pilot-details td{text-align:right;padding:.38rem .25rem;border-bottom:1px solid var(--balance-rule)}
+    @media(max-width:850px){.balance-pilot-main{grid-template-columns:minmax(0,1fr);gap:.65rem}}
+    @media(max-width:420px){.balance-pilot-axis,.balance-pilot-year{grid-template-columns:2.25rem minmax(0,1fr) 3.85rem;gap:.25rem}
+      .balance-pilot-scale{font-size:.72rem}.balance-pilot-details th,.balance-pilot-details td{font-size:.75rem}}
+    @media print{.balance-pilot-card{break-inside:avoid}.balance-pilot-track,.balance-pilot-bar{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+  </style>
+<link rel="stylesheet" href="assets/css/lectura-indicadores.css?v=30-lectura-1">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+  <header class="v6-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row"><span class="v6-section-identity">Demografía</span><nav aria-label="Navegación principal"><a href="index.html">Portada</a><a class="current" href="demografia.html">Demografía</a><a href="territorio.html">Territorio</a><a href="infraestructuras.html">Infraestructuras</a><a href="sector_primario.html">Sector primario y agroalimentario</a><a href="mercado_laboral.html">Mercado laboral</a><a href="economia.html">Economía</a><a href="turismo.html">Turismo</a></nav></div>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="page-intro">
+      <p class="eyebrow">Área 02</p>
+      <h1>Demografía</h1>
+      <p>Consulta y compara la población y la densidad de los concejos y parroquias estadísticas de Asturias. Las series municipales se refieren al 1 de enero; el observatorio identifica el cambio de fuente entre 2022 y 2023.</p>
+      <p><a class="balance-pilot-link" href="#dinamica">Ver el saldo vegetativo y el migratorio</a></p>
+    </section>
+
+    <nav class="section-tabs" aria-label="Apartados demográficos">
+      <button class="active" data-section="population" type="button">Población total</button>
+      <button data-section="density" type="button">Densidad de población</button>
+      <button data-section="evolution" type="button">Evolución</button>
+      <button data-section="age" type="button">Estructura por edad</button>
+      <button data-section="nationality" type="button">Nacionalidad</button>
+      <button data-section="dynamics" type="button">Dinámica demográfica</button>
+      <button data-section="methodology" type="button">Metodología</button>
+    </nav>
+
+    <section class="filters contextual-filters" aria-label="Filtros del apartado">
+      <div class="filter-heading"><div><strong>Filtros del apartado</strong><span id="filter-scope-note">Años, municipios y sexo</span></div><button id="reset-filters" class="text-button" type="button">Restablecer</button></div>
+      <div class="filter-grid">
+        <details class="filter" id="filter-years"><summary><span>Años</span><strong id="years-summary">Todos</strong></summary><div class="filter-popover"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list" id="years-list"></div></div></details>
+        <details class="filter wide" id="filter-municipalities"><summary><span>Municipios</span><strong id="municipalities-summary">78 seleccionados</strong></summary><div class="filter-popover"><input id="municipality-search" class="filter-search" type="search" placeholder="Buscar municipio"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list municipalities" id="municipalities-list"></div></div></details>
+        <details class="filter wide context-hidden" id="filter-parishes" hidden><summary><span>Parroquias</span><strong id="parishes-summary">Todas</strong></summary><div class="filter-popover"><input id="parish-filter-search" class="filter-search" type="search" placeholder="Buscar parroquia"><div class="filter-actions parish-filter-actions"><button type="button" data-parish-action="all">Todas</button><button type="button" data-parish-action="none">Ninguna</button></div><div class="check-list municipalities" id="parishes-list"></div><div class="filter-done"><button type="button" data-parish-action="done">Hecho</button></div></div></details>
+        <details class="filter" id="filter-sex"><summary><span>Sexo</span><strong id="sex-summary">Total</strong></summary><div class="filter-popover"><div class="check-list" id="sex-list"></div><p class="filter-help">Edad y población: 2001–2026. Nacionalidad por sexo: 2023–2026.</p></div></details>
+        <details class="filter" id="filter-age"><summary><span>Edad</span><strong id="age-summary">3 grupos</strong></summary><div class="filter-popover"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list" id="age-list"></div></div></details>
+        <details class="filter" id="filter-nationality"><summary><span>Nacionalidad</span><strong id="nationality-summary">2 categorías</strong></summary><div class="filter-popover"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list" id="nationality-list"></div></div></details>
+        <details class="filter wide" id="filter-indicators"><summary><span>Indicadores</span><strong id="indicators-summary">Todos</strong></summary><div class="filter-popover"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list indicators" id="indicators-list"></div></div></details>
+      </div>
+      <p class="map-note" id="context-filter-note">Si hay varios años seleccionados, el mapa y la tabla muestran el último disponible; la serie temporal conserva todos los años elegidos. Clic en un concejo para seleccionarlo; Ctrl/Cmd/Mayús + clic para comparar varios.</p>
+    </section>
+
+    <div id="data-sections">
+      <section class="data-section active" data-panel="population">
+        <header class="panel-heading"><div><p class="eyebrow">Población residente</p><h2>Población total</h2><p>Distribución municipal y parroquial de la población.</p></div></header>
+        <div class="metric-select-wrap"><label for="metric-population">Indicador</label><select id="metric-population"></select></div>
+        <div data-demography-view="population-municipal">
+          <div class="visual-grid"><article class="map-card"><div class="map-layout"><div class="map-host" id="map-population"></div><div class="legend" id="legend-population"></div></div></article><article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="table-population-year"></span></div><div class="table-scroll"><table id="table-population"></table></div></article></div>
+          <div class="chart-grid"><article class="chart-card"><div class="card-title"><h3>Comparación con Asturias</h3><span id="share-population-note"></span></div><div id="share-population"></div></article><article class="chart-card"><div class="card-title"><h3>Evolución temporal</h3><span id="trend-population-note"></span></div><div id="trend-population"></div></article></div>
+        </div>
+
+        <div class="parish-widget" data-parish-widget data-metric="population" data-demography-view="population-parish" hidden>
+          <p class="view-context-note">Entidades colectivas del Nomenclátor del INE a 1 de enero de 2025. La selección de parroquias se encuentra en el panel lateral.</p>
+          <div class="primary-kpis territory-kpis" data-role="kpis"></div>
+          <div class="parish-layout">
+            <article class="table-card"><div class="card-title"><h3>Parroquias estadísticas</h3><span data-role="table-note">857 parroquias</span></div><div class="table-scroll"><table data-role="table"></table></div></article>
+            <article class="chart-card"><div class="card-title"><h3 data-role="ranking-title">Población parroquial</h3><span>25 valores mayores</span></div><div class="territory-bars-scroll" data-role="ranking"></div></article>
+          </div>
+          <div class="note-strip"><strong>Precaución de lectura:</strong> son entidades colectivas con delimitación estadística y no constituyen deslinde oficial. Dos espacios de Castrillón y Langreo no están adscritos a entidad colectiva; sus 37.727 residentes no se incluyen en el total parroquial.</div>
+          <p class="source-links">Fuente: <a href="https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&amp;cid=1254736177010&amp;menu=resultados&amp;idp=1254735572981" target="_blank" rel="noopener noreferrer">INE, Nomenclátor 2025</a>.</p>
+        </div>
+      </section>
+
+      <section class="data-section" data-panel="density">
+        <header class="panel-heading"><div><p class="eyebrow">Intensidad de ocupación</p><h2>Densidad de población</h2><p>Habitantes por kilómetro cuadrado en las escalas municipal y parroquial.</p></div></header>
+        <div class="metric-select-wrap"><label for="metric-density">Indicador</label><select id="metric-density"></select></div>
+        <div data-demography-view="density-municipal">
+          <p class="view-context-note">Población a 1 de enero de cada año dividida entre la superficie municipal SITPA. La superficie se mantiene constante en toda la serie.</p>
+          <div class="visual-grid"><article class="map-card"><div class="map-layout"><div class="map-host" id="map-density"></div><div class="legend" id="legend-density"></div></div></article><article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="table-density-year"></span></div><div class="table-scroll"><table id="table-density"></table></div></article></div>
+          <div class="chart-grid"><article class="chart-card"><div class="card-title"><h3>Comparación con Asturias</h3><span id="share-density-note"></span></div><div id="share-density"></div></article><article class="chart-card"><div class="card-title"><h3>Evolución temporal</h3><span id="trend-density-note"></span></div><div id="trend-density"></div></article></div>
+          <p class="source-links">Fuentes: INE y SADEI, población a 1 de enero; SITPA, superficie de los concejos. Indicador calculado como población / superficie.</p>
+        </div>
+
+        <div class="parish-widget" data-parish-widget data-metric="density" data-demography-view="density-parish" hidden>
+          <p class="view-context-note">Población INE de 2025 dividida entre la superficie de las parroquias estadísticas de SADEI. La selección de parroquias se encuentra en el panel lateral.</p>
+          <div class="primary-kpis territory-kpis" data-role="kpis"></div>
+          <div class="parish-layout">
+            <article class="table-card"><div class="card-title"><h3>Parroquias estadísticas</h3><span data-role="table-note">857 parroquias</span></div><div class="table-scroll"><table data-role="table"></table></div></article>
+            <article class="chart-card"><div class="card-title"><h3 data-role="ranking-title">Densidad parroquial</h3><span>25 valores mayores</span></div><div class="territory-bars-scroll" data-role="ranking"></div></article>
+          </div>
+          <div class="note-strip"><strong>Precaución de lectura:</strong> la densidad se refiere a parroquias estadísticas y no a delimitaciones oficiales. Los espacios no adscritos de Castrillón y Langreo no se incluyen en el cálculo parroquial.</div>
+          <p class="source-links">Fuentes: <a href="https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&amp;cid=1254736177010&amp;menu=resultados&amp;idp=1254735572981" target="_blank" rel="noopener noreferrer">INE, Nomenclátor 2025</a> y <a href="https://www.sadei.es/sadei/Resources/PX/Databases/01/02/04/01020404.xlsx" target="_blank" rel="noopener noreferrer">SADEI, superficie de las unidades territoriales</a>.</p>
+        </div>
+      </section>
+
+      <section class="data-section" data-panel="evolution"><header class="panel-heading"><div><p class="eyebrow">Cambio demográfico</p><h2>Evolución de la población</h2><p>Variación anual e índice de largo plazo.</p></div></header><div class="metric-select-wrap"><label for="metric-evolution">Indicador</label><select id="metric-evolution"></select></div><div class="visual-grid"><article class="map-card"><div class="map-layout"><div class="map-host" id="map-evolution"></div><div class="legend" id="legend-evolution"></div></div></article><article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="table-evolution-year"></span></div><div class="table-scroll"><table id="table-evolution"></table></div></article></div><div class="chart-grid"><article class="chart-card"><div class="card-title"><h3>Comparación con Asturias</h3><span id="share-evolution-note"></span></div><div id="share-evolution"></div></article><article class="chart-card"><div class="card-title"><h3>Evolución temporal</h3><span id="trend-evolution-note"></span></div><div id="trend-evolution"></div></article></div></section>
+
+      <section class="data-section" data-panel="age"><header class="panel-heading"><div><p class="eyebrow">2001–2026</p><h2>Estructura por edad</h2><p>Grandes grupos, envejecimiento, dependencia y distribución quinquenal por sexo.</p></div></header><div class="metric-select-wrap"><label for="metric-age">Indicador</label><select id="metric-age"></select></div><div data-demography-view="age-standard"><div class="visual-grid"><article class="map-card"><div class="map-layout"><div class="map-host" id="map-age"></div><div class="legend" id="legend-age"></div></div></article><article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="table-age-year"></span></div><div class="table-scroll"><table id="table-age"></table></div></article></div><div class="chart-grid"><article class="chart-card"><div class="card-title"><h3>Comparación con Asturias</h3><span id="share-age-note"></span></div><div id="share-age"></div></article><article class="chart-card"><div class="card-title"><h3>Evolución temporal</h3><span id="trend-age-note"></span></div><div id="trend-age"></div></article></div></div><div data-demography-view="age-pyramid" hidden><p class="view-context-note">Distribución por grupos quinquenales y sexo. Se agrega la población de los municipios seleccionados y se representa el último año seleccionado con datos.</p><div class="primary-kpis" id="age-pyramid-kpis"></div><div class="age-pyramid-layout"><article class="chart-card"><div class="card-title"><h3>Pirámide de población</h3><span id="age-pyramid-year"></span></div><div id="age-pyramid-chart"></div></article><article class="table-card"><div class="card-title"><h3>Detalle por cohortes</h3><span>Personas</span></div><div class="table-scroll"><table id="age-pyramid-table"></table></div></article></div><p class="source-links">Fuentes: <a href="https://www.sadei.es/" target="_blank" rel="noopener noreferrer">SADEI, explotación del Padrón municipal</a> hasta 2022 e <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68542" target="_blank" rel="noopener noreferrer">INE, Censo anual de población</a> desde 2023.</p></div></section>
+
+      <section class="data-section" data-panel="nationality"><header class="panel-heading"><div><p class="eyebrow">2002–2026</p><h2>Nacionalidad</h2><p>Población española y extranjera y su peso relativo.</p></div></header><div class="metric-select-wrap"><label for="metric-nationality">Indicador</label><select id="metric-nationality"></select></div><div class="visual-grid"><article class="map-card"><div class="map-layout"><div class="map-host" id="map-nationality"></div><div class="legend" id="legend-nationality"></div></div></article><article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="table-nationality-year"></span></div><div class="table-scroll"><table id="table-nationality"></table></div></article></div><div class="chart-grid"><article class="chart-card"><div class="card-title"><h3>Comparación con Asturias</h3><span id="share-nationality-note"></span></div><div id="share-nationality"></div></article><article class="chart-card"><div class="card-title"><h3>Evolución temporal</h3><span id="trend-nationality-note"></span></div><div id="trend-nationality"></div></article></div></section>
+
+      <section class="data-section" data-panel="dynamics"><header class="panel-heading"><div><p class="eyebrow">Movimiento natural y migratorio</p><h2>Dinámica demográfica</h2><p>Nacimientos, defunciones, saldo vegetativo y migraciones según la disponibilidad de cada serie. Nacimientos, defunciones y saldo vegetativo llegan a 2025; las tasas brutas, a 2024.</p></div></header><div class="metric-select-wrap"><label for="metric-dynamics">Indicador</label><select id="metric-dynamics"></select></div>
+        <div class="balance-pilot" id="balance-pilot" hidden>
+          <div class="balance-pilot-main">
+            <section class="balance-pilot-card" aria-labelledby="balance-heading">
+              <h3 id="balance-heading">Saldo vegetativo y saldo migratorio</h3>
+              <p class="balance-pilot-scope" id="balance-scope" aria-live="polite"></p>
+              <div id="balance-content"></div>
+              <p class="balance-pilot-caption">Las barras a la izquierda de cero indican saldo negativo; las de la derecha, positivo. Son dos componentes del cambio demográfico, no una medida directa de cuánto cambió la población censada.</p>
+            </section>
+            <aside class="balance-pilot-card" aria-labelledby="balance-guide-heading">
+              <h3 id="balance-guide-heading">Cómo leer el indicador</h3>
+              <div id="balance-guide"></div>
+            </aside>
+          </div>
+        </div><div class="visual-grid"><article class="map-card"><div class="map-layout"><div class="map-host" id="map-dynamics"></div><div class="legend" id="legend-dynamics"></div></div></article><article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="table-dynamics-year"></span></div><div class="table-scroll"><table id="table-dynamics"></table></div></article></div><div class="chart-grid"><article class="chart-card"><div class="card-title"><h3>Comparación con Asturias</h3><span id="share-dynamics-note"></span></div><div id="share-dynamics"></div></article><article class="chart-card"><div class="card-title"><h3>Evolución temporal</h3><span id="trend-dynamics-note"></span></div><div id="trend-dynamics"></div></article></div></section>
+
+      <section class="data-section methodology" data-panel="methodology"><header class="panel-heading"><div><p class="eyebrow">Trazabilidad</p><h2>Metodología y fuentes</h2><p>Cómo leer series con distinta cobertura y un cambio de fuente estadística.</p></div></header><div class="method-grid"><article><span class="method-period">Hasta 2022</span><h3>Padrón municipal / SADEI</h3><p>Series históricas consolidadas a partir de la explotación estadística del Padrón municipal difundida por SADEI.</p></article><article><span class="method-period">Desde 2023</span><h3>Censo anual / INE</h3><p>Estructura por edad y nacionalidad procedentes del Censo anual de población. Tablas INE 68542 y 68535. En población total prevalece la suma de los grupos de edad consolidados del Censo.</p></article><article><span class="method-period">2001–2026</span><h3>Edad quinquenal</h3><p>La pirámide agrega hombres y mujeres en 21 grupos, desde 0–4 hasta 100 o más años. El año mostrado es el último seleccionado con datos.</p></article><article class="method-warning"><span class="method-period">Advertencia</span><h3>Ruptura de fuente</h3><p>El salto 2022–2023 puede recoger diferencias metodológicas además de cambios demográficos reales. Las comparaciones deben interpretarse con cautela.</p></article></div><p class="map-note">Los mapas municipales usan intervalos de igual amplitud con límites enteros. Solo se muestran los intervalos con datos; los límites dependen del indicador y del año.</p><div class="definitions"><h3>Definiciones</h3><dl><div><dt>Índice de envejecimiento</dt><dd>Población de 65 o más años por cada 100 personas de 0 a 14 años.</dd></div><div><dt>Tasa de dependencia</dt><dd>Población de 0 a 14 y de 65 o más años por cada 100 personas de 15 a 64 años.</dd></div><div><dt>Densidad municipal</dt><dd>Población a 1 de enero de cada año dividida entre la superficie municipal SITPA, expresada en habitantes por km².</dd></div><div><dt>Población extranjera</dt><dd>Personas cuya nacionalidad no es española; no equivale a población nacida en el extranjero.</dd></div></dl></div><div class="note-strip"><strong>Otras coberturas:</strong> densidad municipal y edad quinquenal, 2001–2026; nacimientos, defunciones y saldo vegetativo, 2001–2025; tasas brutas de movimiento natural, hasta 2024; saldos migratorios, 2021–2025. El desglose por sexo de nacionalidad está disponible desde 2023.</div><p class="source-links">Fuente: <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68542">INE, tabla 68542</a> · <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68535">INE, tabla 68535</a>. El movimiento natural de 2025 procede de SADEI: <a href="https://www.sadei.es/sadei/pxweb/es/01/02__08__06__06/0208060624.px/">nacimientos por residencia de la madre</a> y <a href="https://www.sadei.es/sadei/pxweb/es/01/02__08__10/02081002.px/">defunciones por residencia</a>. Los saldos migratorios de 2025 proceden de la <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=69767" target="_blank" rel="noopener noreferrer">EMCR, tabla 69767 del INE</a>. Los CSV procesados se incluyen en la carpeta <code>datos</code> de la distribución.</p></section>
+    </div>
+  </main>
+
+  <div id="tooltip" class="tooltip" role="status"></div>
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Demografía · <span id="data-version">Datos consolidados</span></span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/js/chart-tooltips.js?v=11.tooltips"></script>
+  <script src="assets/js/map-selection.js?v=12.selection"></script>
+  <script src="assets/data/demografia.js?v=30-revision-20261204"></script>
+  <script src="assets/data/territorio.js"></script>
+  <script src="assets/data/parroquias.js"></script>
+  <script src="assets/data/mapa.js"></script>
+  <script src="assets/js/map-breaks-mapas.js?v=30-mapas-20261205"></script>
+  <script src="assets/js/demografia-saldos.js?v=30-piloto-demografia-20261205"></script>
+  <script src="assets/js/app-mapas.js?v=30-mapas-20261205"></script>
+  <script src="assets/js/parroquias.js?v=15.1"></script>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+<script defer src="assets/js/demografia-lectura.js?v=30-lectura-1"></script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,3246 @@
+{
+  "version": "22.0.0-revision-laboral",
+  "generated": "2026-11-14",
+  "territorio": {
+    "municipios": 78,
+    "asturias_internal_code": "33000",
+    "asturias_note": "33000 identifica internamente el agregado oficial Asturias; no es un código municipal INE."
+  },
+  "estados_dato": {
+    "observado": "Valor oficial publicado, incluido cero real.",
+    "sin_dato": "Celda publicada sin valor.",
+    "no_aplicable": "El indicador no resulta aplicable.",
+    "censurado": "Valor oficial oculto o acotado; valor=null y valor_original conservado sin estimación."
+  },
+  "censura_estadistica": {
+    "regla_tgss": "Las celdas <5 mantienen estado_dato=censurado, valor=null y valor_original='<5'.",
+    "regla_dirce": "Las celdas anonimizadas '..' por secreto estadístico mantienen estado_dato=censurado y valor=null.",
+    "regla_larga_duracion": "Las celdas '<=5' mantienen estado_dato=censurado, valor=null y valor_original sin cambios.",
+    "restricciones_interfaz": [
+      "No reconstruir ni estimar celdas censuradas.",
+      "No tratar la censura como cero.",
+      "No fabricar agregados exactos ni porcentajes cuyo numerador dependa de censura.",
+      "No mostrar donut Selección frente a Asturias sin un total oficial compatible.",
+      "Usar el total oficial Asturias cuando exista y advertir que la cifra exacta puede no estar disponible por secreto estadístico."
+    ]
+  },
+  "rupturas": {
+    "ruptura_cnae_2009": {
+      "inicio": 2009,
+      "descripcion": "CNAE-93 y CNAE-2009 se mantienen como clasificaciones separadas."
+    },
+    "ruptura_cnae_2025": {
+      "inicio": 2026,
+      "descripcion": "TGSS usa CNAE-2025 desde 2026; no se incorpora 2026 sin diciembre completo."
+    },
+    "ruptura_paro_cnae_2025": {
+      "inicio": "2026-03",
+      "descripcion": "Paro registrado: CNAE-2025 desde marzo de 2026; fuera de esta fase anual."
+    },
+    "ruptura_regimenes_afiliacion_2012": {
+      "inicio": 2012,
+      "descripcion": "Integración de los anteriores regímenes agrario y de hogar en sistemas especiales del Régimen General."
+    }
+  },
+  "cubes": {
+    "actividad_censal": {
+      "fuente_id": "sadei_0206021004",
+      "periodo_primero": 2021,
+      "periodo_ultimo": 2024,
+      "periodos": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "situacion_actividad"
+      ],
+      "observaciones": 2844,
+      "estados": {
+        "observado": 2844
+      },
+      "indicador_id": "poblacion_segun_relacion_actividad",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "afiliacion_detallada": {
+      "fuente_id": "tgss_afiliacion_detallada_cnae09",
+      "periodo_primero": 2011,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 78,
+      "incluye_asturias_oficial": false,
+      "dimensiones": [
+        "actividad",
+        "colectivo",
+        "regimen",
+        "sexo"
+      ],
+      "observaciones": 120595,
+      "estados": {
+        "censurado": 63460,
+        "observado": 57135
+      },
+      "indicador_id": "afiliaciones_alta_laboral",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "no_disponible_para_este_cruce"
+    },
+    "afiliacion_extranjeros": {
+      "fuente_id": "trabajastur_extranjeros",
+      "periodo_primero": 2011,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 1,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo"
+      ],
+      "observaciones": 15,
+      "estados": {
+        "observado": 15
+      },
+      "indicador_id": "afiliaciones_extranjeros",
+      "unidad_id": "personas",
+      "regla_agregacion": "no_agregable",
+      "referencia_asturias": "oficial"
+    },
+    "afiliacion_regimen": {
+      "fuente_id": "tgss_afiliacion_regimen",
+      "periodo_primero": 2003,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "regimen"
+      ],
+      "observaciones": 12719,
+      "estados": {
+        "censurado": 1385,
+        "observado": 11334
+      },
+      "indicador_id": "afiliaciones_alta_laboral",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "contratos_extranjeros": {
+      "fuente_id": "trabajastur_extranjeros",
+      "periodo_primero": 2012,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo"
+      ],
+      "observaciones": 1106,
+      "estados": {
+        "observado": 1106
+      },
+      "indicador_id": "contratos_extranjeros",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "contratos_sector": {
+      "fuente_id": "sadei_03100216",
+      "periodo_primero": 2003,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo"
+      ],
+      "observaciones": 9085,
+      "estados": {
+        "observado": 9085
+      },
+      "indicador_id": "contratos_registrados",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "contratos_sexo_tipo": {
+      "fuente_id": "sadei_03100214",
+      "periodo_primero": 2003,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "sexo",
+        "tipo_contrato"
+      ],
+      "observaciones": 16353,
+      "estados": {
+        "observado": 16353
+      },
+      "indicador_id": "contratos_registrados",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "empleo_cnae2009": {
+      "fuente_id": "sadei_03040402",
+      "periodo_primero": 2009,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo",
+        "condicion_laboral"
+      ],
+      "observaciones": 116841,
+      "estados": {
+        "observado": 116841
+      },
+      "indicador_id": "empleo",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "empleo_cnae93": {
+      "fuente_id": "sadei_03040602",
+      "periodo_primero": 2000,
+      "periodo_ultimo": 2008,
+      "periodos": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo",
+        "condicion_laboral"
+      ],
+      "observaciones": 68256,
+      "estados": {
+        "observado": 68256
+      },
+      "indicador_id": "empleo",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "empleo_r4": {
+      "fuente_id": "sadei_03040204",
+      "periodo_primero": 2000,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo",
+        "condicion_laboral"
+      ],
+      "observaciones": 30810,
+      "estados": {
+        "observado": 30810
+      },
+      "indicador_id": "empleo",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "empresas_dirce": {
+      "fuente_id": "sadei_050210",
+      "periodo_primero": 2012,
+      "periodo_ultimo": 2024,
+      "periodos": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo"
+      ],
+      "observaciones": 11297,
+      "estados": {
+        "censurado": 5130,
+        "observado": 6167
+      },
+      "indicador_id": "empresas_activas",
+      "unidad_id": "empresas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "ocupados_cno11": {
+      "fuente_id": "sadei_0206021014",
+      "periodo_primero": 2021,
+      "periodo_ultimo": 2023,
+      "periodos": [
+        2021,
+        2022,
+        2023
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "ocupacion"
+      ],
+      "observaciones": 2607,
+      "estados": {
+        "observado": 2607
+      },
+      "indicador_id": "ocupados_residentes_por_ocupacion",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "ocupados_rama_residentes": {
+      "fuente_id": "sadei_0206021018",
+      "periodo_primero": 2021,
+      "periodo_ultimo": 2023,
+      "periodos": [
+        2021,
+        2022,
+        2023
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo"
+      ],
+      "observaciones": 1422,
+      "estados": {
+        "observado": 1422
+      },
+      "indicador_id": "ocupados_residentes_por_rama",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "paro_extranjeros": {
+      "fuente_id": "trabajastur_extranjeros",
+      "periodo_primero": 2011,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo"
+      ],
+      "observaciones": 1185,
+      "estados": {
+        "observado": 1185
+      },
+      "indicador_id": "paro_registrado_extranjeros",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "paro_larga_duracion": {
+      "fuente_id": "trabajastur_paro_larga_duracion",
+      "periodo_primero": 2020,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo"
+      ],
+      "observaciones": 474,
+      "estados": {
+        "censurado": 33,
+        "observado": 441
+      },
+      "indicador_id": "paro_registrado_larga_duracion",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "paro_sexo_edad": {
+      "fuente_id": "sadei_03060404",
+      "periodo_primero": 2005,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "edad",
+        "sexo"
+      ],
+      "observaciones": 54747,
+      "estados": {
+        "observado": 54747
+      },
+      "indicador_id": "paro_registrado",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "paro_sexo_estudios": {
+      "fuente_id": "sadei_03060408",
+      "periodo_primero": 2005,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "estudios",
+        "sexo"
+      ],
+      "observaciones": 69678,
+      "estados": {
+        "observado": 69678
+      },
+      "indicador_id": "paro_registrado",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "paro_sexo_ocupacion": {
+      "fuente_id": "sadei_03060410",
+      "periodo_primero": 2005,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "ocupacion",
+        "sexo"
+      ],
+      "observaciones": 54747,
+      "estados": {
+        "observado": 54747
+      },
+      "indicador_id": "paro_registrado",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "paro_sexo_sector": {
+      "fuente_id": "sadei_03060406",
+      "periodo_primero": 2005,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo",
+        "sexo"
+      ],
+      "observaciones": 29862,
+      "estados": {
+        "observado": 29862
+      },
+      "indicador_id": "paro_registrado",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "paro_total_sexo": {
+      "fuente_id": "sadei_03060212",
+      "periodo_primero": 2000,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "sexo"
+      ],
+      "observaciones": 6162,
+      "estados": {
+        "observado": 6162
+      },
+      "indicador_id": "paro_registrado",
+      "unidad_id": "personas",
+      "regla_agregacion": "suma",
+      "referencia_asturias": "oficial"
+    },
+    "tasas_censales": {
+      "fuente_id": "sadei_0206021008",
+      "periodo_primero": 2021,
+      "periodo_ultimo": 2024,
+      "periodos": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "tasa"
+      ],
+      "observaciones": 1264,
+      "estados": {
+        "observado": 1264
+      },
+      "indicador_id": "tasa_censal_oficial",
+      "unidad_id": "porcentaje",
+      "regla_agregacion": "no_agregable",
+      "referencia_asturias": "oficial"
+    },
+    "tasas_censales_sexo_edad": {
+      "fuente_id": "sadei_0206021009",
+      "periodo_primero": 2021,
+      "periodo_ultimo": 2024,
+      "periodos": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "edad",
+        "sexo",
+        "tasa"
+      ],
+      "observaciones": 4740,
+      "estados": {
+        "observado": 4740
+      },
+      "indicador_id": "tasa_censal_oficial",
+      "unidad_id": "porcentaje",
+      "regla_agregacion": "no_agregable",
+      "referencia_asturias": "oficial"
+    }
+  },
+  "future_derived": [
+    "% de empleo por rama",
+    "Índice de especialización laboral",
+    "% de afiliación RETA",
+    "% de contratos indefinidos",
+    "% de contratos temporales",
+    "Composiciones del paro",
+    "Peso de cada ocupación",
+    "Índice de especialización profesional",
+    "Empresas por rama",
+    "% de extranjeros sobre un total oficial temporalmente compatible",
+    "% de paro de larga duración solo con paro medio anual municipal compatible"
+  ],
+  "pending": {
+    "contratos_jornada": "No incorporado: el banco municipal permanente consultado no ofrece actualmente un cubo municipal estable y reproducible por jornada.",
+    "tgss_empresas_ccc": "No incorporado: los ficheros TGSS usados en Fase A contienen afiliaciones, no una serie municipal estable de empresas/CCC compatible.",
+    "afiliacion_extranjeros_municipal": "El informe oficial I de Trabajastur solo publica afiliación de extranjeros para Asturias, no por concejo.",
+    "contratos_extranjeros_2011": "No anualizado: la serie disponible comienza en julio de 2011 y no contiene los doce meses.",
+    "discapacidad": "Fuera de alcance por falta de desagregación municipal suficiente."
+  },
+  "fuentes": [
+    {
+      "fuente_id": "sadei_03040204",
+      "organismo": "SADEI",
+      "titulo": "Empleo según condición laboral y sector de actividad (R4). Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/03__04__02/03040204.px/",
+      "periodo_cubierto": [
+        "2000",
+        "2025"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/empleo_r4_parte_01.json",
+          "periods": [
+            "2025",
+            "2024",
+            "2023",
+            "2022",
+            "2021",
+            "2020",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "2014",
+            "2013",
+            "2012",
+            "2011",
+            "2010",
+            "2009",
+            "2008",
+            "2007",
+            "2006",
+            "2005",
+            "2004",
+            "2003",
+            "2002",
+            "2001",
+            "2000"
+          ],
+          "bytes": 1467552,
+          "sha256": "ef502f1556a3bf61b6c5d356a24fb0e877b969f51048015c1c0478092ebbcfcb",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/03__04__02/03040204.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/empleo_r4_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_03040602",
+      "organismo": "SADEI",
+      "titulo": "Empleo según condición laboral y rama de actividad (CNAE-93). Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/03__04__06/03040602.px/",
+      "periodo_cubierto": [
+        "2000",
+        "2008"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/empleo_cnae93_parte_01.json",
+          "periods": [
+            "2008",
+            "2007",
+            "2006",
+            "2005",
+            "2004",
+            "2003",
+            "2002",
+            "2001",
+            "2000"
+          ],
+          "bytes": 3170555,
+          "sha256": "4054c2943873288cbf86c48dca498da7aa7962422cb901cfd605a0e299c19bc4",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/03__04__06/03040602.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/empleo_cnae93_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_03040402",
+      "organismo": "SADEI",
+      "titulo": "Empleo según condición laboral y rama de actividad. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/03__04__04/03040402.px/",
+      "periodo_cubierto": [
+        "2009",
+        "2025"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/empleo_cnae2009_parte_01.json",
+          "periods": [
+            "2025",
+            "2024",
+            "2023",
+            "2022",
+            "2021",
+            "2020",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "2014",
+            "2013"
+          ],
+          "bytes": 4216628,
+          "sha256": "1b128183b8bf25d47b021b716c28948d3da0b91167aceaa5311f758ee4594a9d",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/03__04__04/03040402.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        },
+        {
+          "file": "sadei/empleo_cnae2009_parte_02.json",
+          "periods": [
+            "2012",
+            "2011",
+            "2010",
+            "2009"
+          ],
+          "bytes": 1283194,
+          "sha256": "f0f0e3435ede15679736a08cb6203ce50a420f9410bd35c2b16e215d696075e1",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/03__04__04/03040402.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/empleo_cnae2009_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_03060212",
+      "organismo": "SADEI",
+      "titulo": "Paro registrado según sexo. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/03__06__02/03060212.px/",
+      "periodo_cubierto": [
+        "2000-12",
+        "2025-12"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/paro_total_sexo_parte_01.json",
+          "periods": [
+            "2025-12",
+            "2024-12",
+            "2023-12",
+            "2022-12",
+            "2021-12",
+            "2020-12",
+            "2019-12",
+            "2018-12",
+            "2017-12",
+            "2016-12",
+            "2015-12",
+            "2014-12",
+            "2013-12",
+            "2012-12",
+            "2011-12",
+            "2010-12",
+            "2009-12",
+            "2008-12",
+            "2007-12",
+            "2006-12",
+            "2005-12",
+            "2004-12",
+            "2003-12",
+            "2002-12",
+            "2001-12",
+            "2000-12"
+          ],
+          "bytes": 274173,
+          "sha256": "87ad4b98d49b894b659ce095562db02b05fcc9c888686c7871a7748cfec66903",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/03__06__02/03060212.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/paro_total_sexo_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_03060404",
+      "organismo": "SADEI",
+      "titulo": "Paro registrado según sexo y grupos de edad. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/03__06__04/03060404.px/",
+      "periodo_cubierto": [
+        "2005",
+        "2025"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/paro_sexo_edad_parte_01.json",
+          "periods": [
+            "2025",
+            "2024",
+            "2023",
+            "2022",
+            "2021",
+            "2020",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "2014",
+            "2013",
+            "2012",
+            "2011",
+            "2010",
+            "2009",
+            "2008",
+            "2007",
+            "2006",
+            "2005"
+          ],
+          "bytes": 2535835,
+          "sha256": "34fd742715d70d59f62f648c1d7be62326c9cec34c461df7e81c710ddb26b3c8",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/03__06__04/03060404.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/paro_sexo_edad_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_03060406",
+      "organismo": "SADEI",
+      "titulo": "Paro registrado según sexo y sector de actividad. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/03__06__04/03060406.px/",
+      "periodo_cubierto": [
+        "2005",
+        "2025"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/paro_sexo_sector_parte_01.json",
+          "periods": [
+            "2025",
+            "2024",
+            "2023",
+            "2022",
+            "2021",
+            "2020",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "2014",
+            "2013",
+            "2012",
+            "2011",
+            "2010",
+            "2009",
+            "2008",
+            "2007",
+            "2006",
+            "2005"
+          ],
+          "bytes": 1384964,
+          "sha256": "93d56cb854077a68c26b4c0c5669ce30e41c491b55aaf8923c5265411e34ae65",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/03__06__04/03060406.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/paro_sexo_sector_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_03060408",
+      "organismo": "SADEI",
+      "titulo": "Paro registrado según sexo y nivel de estudios. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/03__06__04/03060408.px/",
+      "periodo_cubierto": [
+        "2005",
+        "2025"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/paro_sexo_estudios_parte_01.json",
+          "periods": [
+            "2025",
+            "2024",
+            "2023",
+            "2022",
+            "2021",
+            "2020",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "2014",
+            "2013",
+            "2012",
+            "2011",
+            "2010",
+            "2009",
+            "2008",
+            "2007",
+            "2006",
+            "2005"
+          ],
+          "bytes": 3221589,
+          "sha256": "9d3335f6e09cbb0945cba6beb735a1e0363e8475ef6d433d9b9f0092aad9b9f0",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/03__06__04/03060408.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/paro_sexo_estudios_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_03060410",
+      "organismo": "SADEI",
+      "titulo": "Paro registrado según sexo y ocupación. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/03__06__04/03060410.px/",
+      "periodo_cubierto": [
+        "2005",
+        "2025"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/paro_sexo_ocupacion_parte_01.json",
+          "periods": [
+            "2025",
+            "2024",
+            "2023",
+            "2022",
+            "2021",
+            "2020",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "2014",
+            "2013",
+            "2012",
+            "2011",
+            "2010",
+            "2009",
+            "2008",
+            "2007",
+            "2006",
+            "2005"
+          ],
+          "bytes": 2530747,
+          "sha256": "e51eeff7b33d8887fc022c885204d1395ea418ca03ad73ac92ffc0af963659fe",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/03__06__04/03060410.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/paro_sexo_ocupacion_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_03100214",
+      "organismo": "SADEI",
+      "titulo": "Contratación laboral según sexo y tipo de contrato. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/03__10__02/03100214.px/",
+      "periodo_cubierto": [
+        "2003",
+        "2025"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/contratos_sexo_tipo_parte_01.json",
+          "periods": [
+            "2025",
+            "2024",
+            "2023",
+            "2022",
+            "2021",
+            "2020",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "2014",
+            "2013",
+            "2012",
+            "2011",
+            "2010",
+            "2009",
+            "2008",
+            "2007",
+            "2006",
+            "2005",
+            "2004",
+            "2003"
+          ],
+          "bytes": 773528,
+          "sha256": "84e35ee556c0b4c3e97e107c9acc722914e0a7fdc15cef9b2bfb96027b25bcfa",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/03__10__02/03100214.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/contratos_sexo_tipo_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_03100216",
+      "organismo": "SADEI",
+      "titulo": "Contratación laboral según sector económico. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/03__10__02/03100216.px/",
+      "periodo_cubierto": [
+        "2003",
+        "2025"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/contratos_sector_parte_01.json",
+          "periods": [
+            "2025",
+            "2024",
+            "2023",
+            "2022",
+            "2021",
+            "2020",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "2014",
+            "2013",
+            "2012",
+            "2011",
+            "2010",
+            "2009",
+            "2008",
+            "2007",
+            "2006",
+            "2005",
+            "2004",
+            "2003"
+          ],
+          "bytes": 391528,
+          "sha256": "21da2c5c6b3d808119fcc21bd9d84f4b8c8122a8529f121634f3b9981f04ce5c",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/03__10__02/03100216.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/contratos_sector_metadata.json"
+    },
+    {
+      "fuente_id": "tgss_afiliacion_regimen",
+      "organismo": "Tesorería General de la Seguridad Social",
+      "titulo": "Municipios. Total afiliados por régimen. Último día del mes",
+      "identificador_endpoint": [
+        "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST167/5b11b695-cf1c-4abe-8a12-ecd2d0d15271/2683/2684",
+        "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST167/5b11b695-cf1c-4abe-8a12-ecd2d0d15271/2683/3460",
+        "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST167/5b11b695-cf1c-4abe-8a12-ecd2d0d15271/2683/0985c546-dd0e-491b-b5e3-4e5e621c69b8",
+        "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10/EST305/c43ad8ea-fe79-4329-ac8e-e5758f3c4d7a/6609c55f-65e4-4e64-b1ab-8917fce27a84"
+      ],
+      "periodo_cubierto": [
+        "2003",
+        "2025"
+      ],
+      "formato": "XLSX",
+      "metodo": "Descarga automática del fichero de diciembre de cada año",
+      "files": [
+        {
+          "file": "tgss/afiliacion_regimen_2003_12.xlsx",
+          "period": "2003",
+          "url": "https://www.seg-social.es/descarga/es/178100",
+          "bytes": 564092,
+          "sha256": "4de0f1070ff8dec539653314636203f7752f0c4824d8d70fa964d83ad7f686a6"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2004_12.xlsx",
+          "period": "2004",
+          "url": "https://www.seg-social.es/descarga/es/178098",
+          "bytes": 565398,
+          "sha256": "d6bcb014b6ceb81b36f38a2bfb93b8b55b1dbe3bc8dca3a55f45a050c4d58b19"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2005_12.xlsx",
+          "period": "2005",
+          "url": "https://www.seg-social.es/descarga/es/178086",
+          "bytes": 568592,
+          "sha256": "34be19f6667dd202bc2b1db4df11b95a1afbf992abccffa1de29a718f3c3323d"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2006_12.xlsx",
+          "period": "2006",
+          "url": "https://www.seg-social.es/descarga/es/178043",
+          "bytes": 510701,
+          "sha256": "0a6cbe4b16604b2a035e0509c8b8ec1852e293928a2558a2be672c63a85dc87a"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2007_12.xlsx",
+          "period": "2007",
+          "url": "https://www.seg-social.es/descarga/es/178021",
+          "bytes": 510642,
+          "sha256": "bf7e73d3955a136f5eabb2b6e6885ffbd49a2fdafa3b64061bf1521b6b811f40"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2008_12.xlsx",
+          "period": "2008",
+          "url": "https://www.seg-social.es/descarga/es/142392",
+          "bytes": 578364,
+          "sha256": "b8e368e01461fdfa4360a440ecd8b9fbe27bb0484904529beaf0ecd1061ababb"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2009_12.xlsx",
+          "period": "2009",
+          "url": "https://www.seg-social.es/descarga/es/141280",
+          "bytes": 578630,
+          "sha256": "8e6774fbf69faf83bb8d457c44f05c2b2264f34f97a69249c86e15232c143704"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2010_12.xlsx",
+          "period": "2010",
+          "url": "https://www.seg-social.es/descarga/es/143456",
+          "bytes": 578334,
+          "sha256": "b9ec878f4f2ef40ec760a99956cb446a32a741645b11754b3c23a29e75edcc83"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2011_12.xlsx",
+          "period": "2011",
+          "url": "https://www.seg-social.es/descarga/es/161229",
+          "bytes": 578710,
+          "sha256": "04b9ec686abc4c3e2bf17bd9cfece88f58fd1eddbcce1d0aba465be3b718d3ec"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2012_12.xlsx",
+          "period": "2012",
+          "url": "https://www.seg-social.es/descarga/es/175223",
+          "bytes": 581545,
+          "sha256": "5c7d47ac2cb86aab5d1edfc0cfcf9bfc2877e5a52a82cc25665e1f1c3a1bd51b"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2013_12.xlsx",
+          "period": "2013",
+          "url": "https://www.seg-social.es/descarga/es/178899",
+          "bytes": 575426,
+          "sha256": "4e05793173090d9f887eb31d572c9dba461164164a903aa656dc16bcbe2e4273"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2014_12.xlsx",
+          "period": "2014",
+          "url": "https://www.seg-social.es/descarga/es/195748",
+          "bytes": 576163,
+          "sha256": "c98a369c8a81631fb06d8998f4e07af6510a29ab697c3ec1e1ee6cdc7aa1fe12"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2015_12.xlsx",
+          "period": "2015",
+          "url": "https://www.seg-social.es/descarga/es/209930",
+          "bytes": 562213,
+          "sha256": "0bb4922b185402169b8cbd8af94b8d15c719fc0aa942cb22bf6fa1bc65a5c724"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2016_12.xlsx",
+          "period": "2016",
+          "url": "https://www.seg-social.es/descarga/es/221277",
+          "bytes": 574626,
+          "sha256": "11b0093c6bf1cad58822aedeb59a714da58d23ae86fd9e947c474bc4bd391ceb"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2017_12.xlsx",
+          "period": "2017",
+          "url": "https://www.seg-social.es/descarga/es/229756",
+          "bytes": 576729,
+          "sha256": "a175ff4b7586707eb025addc05e8e4c651cdc26134ff40a4d94d066e91ae6752"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2018_12.xlsx",
+          "period": "2018",
+          "url": "https://www.seg-social.es/descarga/es/Municipios122018",
+          "bytes": 576945,
+          "sha256": "89be0eb567a692ed5ad1f4acbdc2d395c82d34cd9fa4ce1da051bba2c6012604"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2019_12.xlsx",
+          "period": "2019",
+          "url": "https://www.seg-social.es/descarga/es/MuniDiciembre2019",
+          "bytes": 612146,
+          "sha256": "c913cf0e60f097b3163d966654f7b40e2bc3ab4ee8f88849116bbae9ff2e1acf"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2020_12.xlsx",
+          "period": "2020",
+          "url": "https://www.seg-social.es/descarga/es/Muni122020",
+          "bytes": 591679,
+          "sha256": "1653fd75a7cbebcba1cc61c6d33b10a84f4fd00ef0444c3e0806b266f63f94a8"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2021_12.xlsx",
+          "period": "2021",
+          "url": "https://www.seg-social.es/descarga/es/Muni122021",
+          "bytes": 520870,
+          "sha256": "0286d9da78ca7ffe7f7efc20d91e42937143e5e62d58bdbd6abc0d2bf7fa7b06"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2022_12.xlsx",
+          "period": "2022",
+          "url": "https://www.seg-social.es/descarga/es/Muni122022",
+          "bytes": 521637,
+          "sha256": "a511993da405c69942933f0f228c422a20b28848dcb9e7aa329075e992c51365"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2023_12.xlsx",
+          "period": "2023",
+          "url": "https://www.seg-social.es/descarga/es/Muni122023",
+          "bytes": 522024,
+          "sha256": "d690050ba36634ff57ea1c00f4a0583250bd852bc19a027c01738a801ec5529c"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2024_12.xlsx",
+          "period": "2024",
+          "url": "https://www.seg-social.es/descarga/es/Muni122024",
+          "bytes": 521597,
+          "sha256": "338a0332abb0a75c05e372909f3431d6a50059d251e5d676191c6892ff14771a"
+        },
+        {
+          "file": "tgss/afiliacion_regimen_2025_12.xlsx",
+          "period": "2025",
+          "url": "https://www.seg-social.es/descarga/es/Muni122025",
+          "bytes": 521381,
+          "sha256": "3ebad0a445816b2ddf38b504ae64f8134a58ec55c5970dab88866b7c0a83e9c1"
+        }
+      ]
+    },
+    {
+      "fuente_id": "tgss_afiliacion_detallada_cnae09",
+      "organismo": "Tesorería General de la Seguridad Social",
+      "titulo": "Afiliados por municipios CNAE 2D, regímenes y sexo",
+      "identificador_endpoint": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST167/5b11b695-cf1c-4abe-8a12-ecd2d0d15271/963fe7f0-2d82-4a1b-bbe9-e20436ccf9a7",
+      "periodo_cubierto": [
+        "2011",
+        "2025"
+      ],
+      "formato": "XLSX",
+      "metodo": "Descarga automática del fichero de diciembre de cada año; celdas <5 conservadas como censuradas",
+      "files": [
+        {
+          "file": "tgss/afiliacion_detallada_2011_12.xlsx",
+          "period": "2011",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1211.xlsx",
+          "bytes": 18723035,
+          "sha256": "38dc09d59b2ca190758f162ebdec1d555a01721a19e2cacffe99bbbe3dcd8817"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2012_12.xlsx",
+          "period": "2012",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1212.xlsx",
+          "bytes": 23971436,
+          "sha256": "8f38b78a8c6c0bf8ca933baff6b74e8cf236a16d22da5a0cb914ee8ed043bc6b"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2013_12.xlsx",
+          "period": "2013",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1213.xlsx",
+          "bytes": 23932551,
+          "sha256": "e8c665965f0c5182d663ede48b0878a0d5cf9a3c819038004c0dbfa491546772"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2014_12.xlsx",
+          "period": "2014",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1214.xlsx",
+          "bytes": 24201745,
+          "sha256": "4fe57b435b44d421726f39e710b3075e07a0ae7d8f80537d7ad4634f408bd2a2"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2015_12.xlsx",
+          "period": "2015",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1215.xlsx",
+          "bytes": 24301545,
+          "sha256": "b31d96b1b438fe4f5edb74640361dcfcb0f017a0be1944d3307fd8bafa5c2de7"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2016_12.xlsx",
+          "period": "2016",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1216.xlsx",
+          "bytes": 24463396,
+          "sha256": "04a39d05433bb3fb7ceeb078207fca183bdc364dee93ab6b6f45d1176a4f5907"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2017_12.xlsx",
+          "period": "2017",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1217.xlsx",
+          "bytes": 24531143,
+          "sha256": "a107777a1ed7f735144ccac5b26672d3c05158f7f303eca9ae3fc5a0c4fef415"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2018_12.xlsx",
+          "period": "2018",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1218.xlsx",
+          "bytes": 24723940,
+          "sha256": "e4798d94f159f0bb36e5721c30b00a6edfae3a69bebc9b912d0f7cd1fa78e125"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2019_12.xlsx",
+          "period": "2019",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1219.xlsx",
+          "bytes": 24895618,
+          "sha256": "c16b069069074126acdabe2625166e09905a392ffb5f9fd5ae98ab7b27fd2be3"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2020_12.xlsx",
+          "period": "2020",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1220.xlsx",
+          "bytes": 24799649,
+          "sha256": "2d0815ed339c95088db4d7ddaae4bc8f700304f14bcde9b2097abb141d399f1d"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2021_12.xlsx",
+          "period": "2021",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1221.xlsx",
+          "bytes": 25055109,
+          "sha256": "6a61b1c86a47257438e920a22cb8da6dd3fcdb5a53fd07a7b1f3a6b460e919a5"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2022_12.xlsx",
+          "period": "2022",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1222.xlsx",
+          "bytes": 25280217,
+          "sha256": "843d390bdcf957b64ba47310d680988a2abe336c98a5fc07bb29eb8a115e78c1"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2023_12.xlsx",
+          "period": "2023",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1223.xlsx",
+          "bytes": 27075538,
+          "sha256": "693a1ed136918f1b87d67984107e2ef0775124edcf8a819f7aad0e0b5968a374"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2024_12.xlsx",
+          "period": "2024",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1224.xlsx",
+          "bytes": 25398208,
+          "sha256": "9b634c4869c99572cf06890760dac07c65a5d9e60c77211b0e23996b7075d4a7"
+        },
+        {
+          "file": "tgss/afiliacion_detallada_2025_12.xlsx",
+          "period": "2025",
+          "url": "https://www.seg-social.es/descargas/STAT/MUNCNAE1225.xlsx",
+          "bytes": 26086912,
+          "sha256": "26e5265a00e2c2cad35bdc5c67129e4d920256e7223e2ac255910cd25c9b21ab"
+        }
+      ]
+    },
+    {
+      "fuente_id": "sadei_0206021004",
+      "organismo": "SADEI",
+      "titulo": "Población de 16 y más años según relación con la actividad. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/02__06__02__10/0206021004.px/",
+      "periodo_cubierto": [
+        "2021",
+        "2024"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/actividad_censal_parte_01.json",
+          "periods": [
+            "2024",
+            "2023",
+            "2022",
+            "2021"
+          ],
+          "bytes": 123709,
+          "sha256": "f53981b0580f5098a29d326d618aedb8ded8423a951f3b1af87f7e05d1ec7e77",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/02__06__02__10/0206021004.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/actividad_censal_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_0206021008",
+      "organismo": "SADEI",
+      "titulo": "Tasas de actividad, de empleo, de paro y de pensionistas. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/02__06__02__10/0206021008.px/",
+      "periodo_cubierto": [
+        "2021",
+        "2024"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/tasas_censales_parte_01.json",
+          "periods": [
+            "2024",
+            "2023",
+            "2022",
+            "2021"
+          ],
+          "bytes": 57118,
+          "sha256": "bd78eb57b2d98a39e38684ef86b84f052b00e95e7c108ea7d8b461fec8efc845",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/02__06__02__10/0206021008.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/tasas_censales_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_0206021009",
+      "organismo": "SADEI",
+      "titulo": "Tasas de actividad, de empleo y de paro por sexo y edad. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/02__06__02__10/0206021009.px/",
+      "periodo_cubierto": [
+        "2021",
+        "2024"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/tasas_censales_sexo_edad_parte_01.json",
+          "periods": [
+            "2024",
+            "2023",
+            "2022",
+            "2021"
+          ],
+          "bytes": 232599,
+          "sha256": "b3f602b2f5d274f334fc7d7c876b2835d0dc5d4b599c7ccc03ba1a414d9bd8e5",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/02__06__02__10/0206021009.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/tasas_censales_sexo_edad_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_0206021014",
+      "organismo": "SADEI",
+      "titulo": "Población de 16 y más años ocupada según ocupación (CNO-11). Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/02__06__02__10/0206021014.px/",
+      "periodo_cubierto": [
+        "2021",
+        "2023"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/ocupados_cno11_parte_01.json",
+          "periods": [
+            "2021",
+            "2022",
+            "2023"
+          ],
+          "bytes": 111917,
+          "sha256": "28a19adf83972955da8c89d5982f40e7529c61fb3c38a8c89a9d7fc57aa7b6a5",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/02__06__02__10/0206021014.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/ocupados_cno11_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_0206021018",
+      "organismo": "SADEI",
+      "titulo": "Población de 16 más años ocupada según rama de actividad del establecimiento. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/02__06__02__10/0206021018.px/",
+      "periodo_cubierto": [
+        "2021",
+        "2023"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/ocupados_rama_residentes_parte_01.json",
+          "periods": [
+            "2021",
+            "2022",
+            "2023"
+          ],
+          "bytes": 61374,
+          "sha256": "609c99ced2e11ffc3b70609bb6fe10787e391229d2b29d7adc6f8867e16471b8",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/02__06__02__10/0206021018.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/ocupados_rama_residentes_metadata.json"
+    },
+    {
+      "fuente_id": "sadei_050210",
+      "organismo": "SADEI",
+      "titulo": "Empresas activas según actividad principal. Concejos. PxWeb",
+      "identificador_endpoint": "https://www.sadei.es/sadei/pxweb/es/01/05__02/050210.px/",
+      "periodo_cubierto": [
+        "2012",
+        "2024"
+      ],
+      "formato": "JSON PxWeb",
+      "metodo": "Formulario PxWeb oficial troceado automáticamente",
+      "files": [
+        {
+          "file": "sadei/empresas_dirce_parte_01.json",
+          "periods": [
+            "2024",
+            "2023",
+            "2022",
+            "2021",
+            "2020",
+            "2019",
+            "2018",
+            "2017",
+            "2016",
+            "2015",
+            "2014",
+            "2013",
+            "2012"
+          ],
+          "bytes": 481312,
+          "sha256": "7b5c2b9836ed5baf21a59a63ddccb048c5d15acd6b4a8450d1bc1085e6485cb2",
+          "download_url": "https://www.sadei.es/sadei/pxweb/es/01/05__02/050210.px/table/tableViewLayout1/?downloadfile=FileTypeJson"
+        }
+      ],
+      "metadata_file": "sadei/empresas_dirce_metadata.json"
+    },
+    {
+      "fuente_id": "trabajastur_extranjeros",
+      "organismo": "Servicio Público de Empleo del Principado de Asturias",
+      "titulo": "Afiliación, contratación y paro registrado de extranjeros",
+      "identificador_endpoint": "https://trabajastur.asturias.es/estadisticas-de-empleo/informes-periodicos",
+      "periodo_cubierto": [
+        "2011",
+        "2025"
+      ],
+      "formato": "XLS/XLSX",
+      "metodo": "Descarga automática de los informes mensuales disponibles; contratos solo para años con enero-diciembre completos y paro/afiliación tomados de diciembre",
+      "files": [
+        {
+          "file": "trabajastur/extranjeros_2011_07.xls",
+          "period": "2011",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2011.xls/44bef7c4-b910-bd76-9bdf-8a2c15d7372f?version=1.0&t=1625570961458",
+          "bytes": 200192,
+          "sha256": "2a0885b7cab28e25d259a7169c1bafaff6d050bb7b886c5fc4646e96dc4c0735",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2011_08.xls",
+          "period": "2011",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2011.xls/cdf5997a-e583-f8ec-44bd-3a3550eb33cd?version=1.0&t=1625571085868",
+          "bytes": 199680,
+          "sha256": "ead5c0a72cf93f83c62c2324b6f5b9d8857d1b9a1e8e799ce65c53dbe2f4f4ca",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2011_09.xls",
+          "period": "2011",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2011.xls/a5f5ec14-976e-4923-b12a-eb391996ffd8?version=1.0&t=1625570773855",
+          "bytes": 200192,
+          "sha256": "e83aece30a476e6b1192e06f2dec94fc6ca68a9aedd3f17a4416c69970afeca9",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2011_10.xls",
+          "period": "2011",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2011.xls/4e11f5a2-05f4-ffca-3c66-64c9e7cd97d6?version=1.0&t=1625570838849",
+          "bytes": 201216,
+          "sha256": "9db195ece8d9d61e91ec5390ebc37eb468066f44d33d442dc630df02ee3edcc0",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2011_11.xls",
+          "period": "2011",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2011.xls/48b77af2-dfda-c755-2b2d-4b1eed981760?version=1.0&t=1625570837064",
+          "bytes": 199168,
+          "sha256": "9f6875f1426987ba456971d8826a024c7cddbcd887e40d50012db8a7088cf34d",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2011_12.xls",
+          "period": "2011",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2011.xls/2f112b95-c964-ac59-77be-dc0e1ff52697?version=1.0&t=1625571087786",
+          "bytes": 198144,
+          "sha256": "4df219cc1bc91048d09b42d920dd6ccd15ee8fd1c464e2918d9260ba29e23832",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_01.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2012.xls/23234308-1cf4-f87c-63a2-372c504babce?version=1.0&t=1625571030909",
+          "bytes": 200704,
+          "sha256": "6f601ae1d880d16c2591615b10169656f3f57a5c153121eb6e678c773be1342b",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_02.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2012.xls/fc41e7f0-f62e-37b1-7bc5-2f5c2d81dea2?version=1.0&t=1625571033007",
+          "bytes": 201216,
+          "sha256": "7878f173ce4d2f63e307141a7a8bdf11c745e9496106f19ff6186a0231abc06b",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_03.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2012.xls/5bf188f3-cbdc-e23b-ecd0-de582fd03065?version=1.0&t=1625570899495",
+          "bytes": 194560,
+          "sha256": "f03b014fb019c858276904dd023a00dbd5984a7e95e5715307c32c9915c1508d",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_04.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2012.xls/760ca0c7-cdfb-2ec2-b3fa-90a2ce340fbf?version=1.0&t=1625571169519",
+          "bytes": 198144,
+          "sha256": "e3387b1089a04627f3c626e49e093e5ea9f34e98944a4df483ddcbf4764de328",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_05.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2012.xls/9bc9dadc-ea02-a5d0-6f8e-983b43c6ace0?version=1.0&t=1625570901298",
+          "bytes": 207360,
+          "sha256": "de1a849a7574001d75d9167a5a901827c76910e9c246f3d97b048fb71fc40de0",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_06.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2012.xls/38ab94c8-98ec-04e0-782b-9b0c69e587de?version=1.0&t=1625570963443",
+          "bytes": 205312,
+          "sha256": "a8a44304f00a939757bdda1f9f71ce94fccd2ba7cdc6645dc82db38239a81294",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_07.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2012.xls/ad05b577-ff90-241b-a138-1bc747263f76?version=1.0&t=1625570961581",
+          "bytes": 197120,
+          "sha256": "18854271695d42a0166349f78c0f898c6f5b463c3faaa63b6dfe51999696fa83",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_08.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2012.xls/756aa74e-e6ab-b467-055c-c743c9ffa384?version=1.0&t=1625571086127",
+          "bytes": 200192,
+          "sha256": "258b3287e1e70b24f8d3cfb6447d40c0e6eba7390d7dff0ceef01b1641bb0def",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_09.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2012.xls/51cac46e-5f96-033c-6e17-1691cc7cdc7e?version=1.0&t=1625570774019",
+          "bytes": 199168,
+          "sha256": "3d5ea475a30308aa145b0b950cb756a34a176476308390863309d4377c292041",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_10.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2012.xls/d9ad1b0c-2e2d-5021-7efe-94fdf9182f4b?version=1.0&t=1625570838990",
+          "bytes": 207872,
+          "sha256": "68eb5fa1286bbd367c1845ff7d90778d06bcf80d3b05a6ab7f52a9386a5d8ce9",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_11.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2012.xls/6fcb85e8-d43c-af75-e2de-1cb6893ebb4d?version=1.0&t=1625570837211",
+          "bytes": 206848,
+          "sha256": "1182187ded6bc9bbfcd3bff2b88a572c27159b6f2d08e8d2b37d54e2630c670d",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2012_12.xls",
+          "period": "2012",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2012.xls/6f6fa98f-b991-1877-4ad6-0b2a73994da9?version=1.0&t=1625571087939",
+          "bytes": 206336,
+          "sha256": "aa4a01a664e14b611b9ae0432244c350f3f49ef1d4c9bea5cdf1c331dca3e8e2",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_01.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2013.xls/b730a69b-baa4-112f-6b62-9382b522a5ab?version=1.0&t=1625571031064",
+          "bytes": 204288,
+          "sha256": "f0f7e10b0685d7ce5f2d3d11a44c625b6a16dddcccbabe4bea24a4a0d6067334",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_02.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2013.xls/62df3c62-5824-8b5e-0660-2a4244f31d15?version=1.0&t=1625571033156",
+          "bytes": 203776,
+          "sha256": "269446b1b62d845d4040bdcb059f90b078fa2e18c3752bca4dcb7213f9b221aa",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_03.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2013.xls/1167f6c6-9169-bb9e-414a-bfb59719e0d1?version=1.0&t=1625570899640",
+          "bytes": 203776,
+          "sha256": "7ccb2f10a207d1c393e5fbd042cdbf38b5aadc7851fe0a9cf4cb832e2e2d0a27",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_04.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2013.xls/ca9555d4-730e-ea2e-ec9f-0cb1f1e1f996?version=1.0&t=1625571169765",
+          "bytes": 202240,
+          "sha256": "06f7f2cf6c09ba30f502cd913ec9659fc164749647209b10398006463114b674",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_05.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2013.xls/8b9d6d7c-0a44-2c22-0dea-59daa9b04830?version=1.0&t=1625570901451",
+          "bytes": 202240,
+          "sha256": "713433ce2b90f25cf9c2996e0f39586e76b15268339e86599a243811f45abf5b",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_06.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2013.xls/c80f590c-c974-2cb5-6e7c-7aef526f2f8b?version=1.0&t=1625570963620",
+          "bytes": 203264,
+          "sha256": "e041567b9ce8578e5cc8d12405336b0b79c12478cb045c0e4390afee49e97a8b",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_07.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2013.xls/7f9a747f-13d9-ad6b-3304-3858b1565ffc?version=1.0&t=1625570961765",
+          "bytes": 203776,
+          "sha256": "769991ecbcb71d687c9d31d28e4d82de7a60cfbf937e81229ed290c6e61c2b93",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_08.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2013.xls/a15ef20c-c428-3066-5d88-1f25dc81b8c7?version=1.0&t=1625571086287",
+          "bytes": 190976,
+          "sha256": "c081ca428a964ebe5bea1a43aca804f7f93ef0faa31908c947d46f64899fb41b",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_09.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2013.xls/ecb62477-42e3-bbe1-f352-150a04988bf6?version=1.0&t=1625570774179",
+          "bytes": 190464,
+          "sha256": "dfca93391f404272be3a5ea43bc001c60da76724b1a5d9b52f4ed4750713acf0",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_10.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2013.xls/c7092315-4d63-c735-271c-4c911cf2bb8e?version=1.0&t=1625570839153",
+          "bytes": 190464,
+          "sha256": "883940febcfb7f48b2db24592c66766195e3b15fd9d08402d46f148d44cee32d",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_11.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2013.xls/e560bf0a-799f-a397-340a-50b2ae922609?version=1.0&t=1625570837388",
+          "bytes": 189952,
+          "sha256": "6c904698e32d4c7ce81f7549b2c5e8467f4df3457c0f895bf14101d4a6ee9d49",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2013_12.xls",
+          "period": "2013",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2013.xls/6b2b8a91-c6e0-bfe0-c94e-dc795921cc67?version=1.0&t=1625571088088",
+          "bytes": 186880,
+          "sha256": "1ecaef93cf87d1209b353fad82d7766b184e41d2dc495794e728cf4ab2120c80",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_01.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2014.xls/cdac63be-a9e0-b105-0d02-f2f30fcc901b?version=1.0&t=1625571031199",
+          "bytes": 192000,
+          "sha256": "b0352e3aff6f74bc1e81e264cb6c556e1783b3df899492da188aae5b9e140861",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_02.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2014.xls/2fddf111-a517-0657-16f4-7d25ae8adfa4?version=1.0&t=1625571033313",
+          "bytes": 190976,
+          "sha256": "5f35a7a588cc897806e20fcbd72a836a3900c0b6cbf679922aa763a167b945e4",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_03.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2014.xls/10f4d383-b0d6-a31f-8c13-d1f4182b7a84?version=1.0&t=1625570899781",
+          "bytes": 208384,
+          "sha256": "01162318ffe7ac35d74fe541b1b4b03729444bbb221daf052853daa80e0b4bbd",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_04.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2014.xls/3e4f8202-3fe3-be8d-3f7d-b3144bb6cb98?version=1.0&t=1625571169929",
+          "bytes": 210432,
+          "sha256": "aee14afa0632d0fded2fb9a9d57ee82b348c31148f044e24239192263a6174a5",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_05.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2014.xls/d5e183e7-7e33-717e-7904-c61135a3d566?version=1.0&t=1625570901595",
+          "bytes": 210432,
+          "sha256": "a9fd2019a06c12dffc965bf5309e7b41bcc6d9ba155f9b3e914cbd396452fe31",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_06.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2014.xls/d8a2a1a9-5b96-734b-fe2c-9680d5d1cbf0?version=1.0&t=1625570963784",
+          "bytes": 208896,
+          "sha256": "506d939515bf4eee8e6ce44e46b069a8ec2bfd077a6aec220822de11d6e8dca2",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_07.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2014.xls/a8e4dd23-9bbf-d519-e11c-6a98acfde0f9?version=1.0&t=1625570961908",
+          "bytes": 217600,
+          "sha256": "5c629aeb815ded343cddcd663f2bf4dd28dd00048ac1db1b3598a9a59b6eb29e",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_08.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2014.xls/4db5f642-ac59-dc0e-7d14-54b973db60f1?version=1.0&t=1625571086439",
+          "bytes": 206848,
+          "sha256": "dabfc84a7403fad34bb54095112d9043b61c19a7a80bf55df10297c9f29cef3c",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_09.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2014.xls/4f0efe5c-a3c5-6076-cc25-3a9daf5d5805?version=1.0&t=1625570774310",
+          "bytes": 206336,
+          "sha256": "b687051bab4a08a7796c29bb5e3bd99bb2d52bf6532c4455858e4fdc69895458",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_10.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2014.xls/dae2e6a9-c201-7e29-f3bf-9365e07479b4?version=1.0&t=1625570839320",
+          "bytes": 206848,
+          "sha256": "16369cc5fa1adc22ca3f5ecf92658c27e48b136ab7f2f588c4d9f385551ff4d3",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_11.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2014.xls/abee0d1f-4e8b-c66d-30ad-718fdbb77512?version=1.0&t=1625570837534",
+          "bytes": 206336,
+          "sha256": "ea18efe5308dbb401b999acfe921a7e8db9e050d9a475809b80ae4d946c398f0",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2014_12.xls",
+          "period": "2014",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2014.xls/b3615b33-e61a-177c-3528-f2952c801371?version=1.0&t=1625571088235",
+          "bytes": 208384,
+          "sha256": "94df31322291622d279b1910bf9d4ff0de2d6567d7335e914c975e5db80ae56d",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_01.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2015.xls/33d7289d-8ee5-63c2-8f53-b9b993620db9?version=1.0&t=1625571031445",
+          "bytes": 188416,
+          "sha256": "4b590c06cea695b4cb65da58a034984675bc69e7622012823ec63f3d1ac28dc7",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_02.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2015.xls/912587e5-5964-0f46-84f2-e9c96905122d?version=1.0&t=1625571033522",
+          "bytes": 188416,
+          "sha256": "2ee507681fa6ce09a55d08c135529f750b1c6ceaeddb352704b9e334dba60227",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_03.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2015.xls/83aa1562-619d-ed01-1a5d-bdbb7bd0cf1f?version=1.0&t=1625570899915",
+          "bytes": 188928,
+          "sha256": "12a21a88a4a3472f14abf5afb6379410a2ff7765a5725c8494ac431481130479",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_04.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2015.xls/950efc5d-ec7f-4408-c870-8e83b7022d21?version=1.0&t=1625571170140",
+          "bytes": 198144,
+          "sha256": "6ac0957ee4c5edc41f629e2f114a453c3fd451eee5828dee92145d5b21c9cc5b",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_05.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2015.xls/31d3d911-bafb-f4c5-1263-44f02fb5e831?version=1.0&t=1625570901745",
+          "bytes": 197120,
+          "sha256": "35fa7513038cb9bcee3b2dca2c296e98c7cb043cdf1803f7026853b8fcccd740",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_06.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2015.xls/0c52c126-77a1-09d1-575e-cbca3686e0f2?version=1.0&t=1625570898176",
+          "bytes": 198656,
+          "sha256": "50985e5978bb0f4bb87d86d87c75818c88730c162d631fc9f2e4dae8d9af454d",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_07.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2015.xls/3b3191af-5a19-df0e-436a-26e0468f086a?version=1.0&t=1625570962077",
+          "bytes": 199168,
+          "sha256": "61d2c595738ddc7b2957d0093fbf33dd6654d3ba679728e6c5a845bd9bf2c277",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_08.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2015.xls/d0dcac3b-8af3-fd07-a9a7-cebd5a3aa8d0?version=1.0&t=1625571086632",
+          "bytes": 196608,
+          "sha256": "9752cebbea7c284092411e14dfe4e5fb7fb12ff673a2b761bc6269e4819e5837",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_09.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2015.xls/a8a49cdf-f220-bfe8-aebf-3c4825c15d51?version=1.0&t=1625570774475",
+          "bytes": 193536,
+          "sha256": "c32c49d276acd783ba0a6b2f3a106b4d0352546273a2d0382cc372df4c4fbae4",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_10.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2015.xls/049d7bb3-fbe7-f6cf-6207-bce9e9876b12?version=1.0&t=1625570772129",
+          "bytes": 196096,
+          "sha256": "d4d929d8144d68d0788851a230b6b54a2a8f3513e72b8b0887e2c3b670b31ef4",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_11.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2015.xls/ab000bf8-7c96-c868-9d5f-8b04ca9b6fa8?version=1.0&t=1625570837668",
+          "bytes": 197120,
+          "sha256": "0f03de5c90b16d95e691be113af6dccfea6f11a02ba91c93156cc2815b50a06b",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2015_12.xls",
+          "period": "2015",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2015.xls/6930576f-1115-8307-ff33-a81f940af998?version=1.0&t=1625571029438",
+          "bytes": 195584,
+          "sha256": "281d5707190e073d3e2c85a2d9789fea6801eb7489677e2694d9d45c791eaf3d",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_01.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2016.xls/748ba74f-4652-d52a-bf02-4275d7c6de80?version=1.0&t=1625571031638",
+          "bytes": 200704,
+          "sha256": "8539070eba7b299aadedbdc10a8da3e021db9b286ba67dc47cc00e0d5eaa4b2d",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_02.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2016.xls/c8e5c77d-70ed-84da-0609-6e300d2e887b?version=1.0&t=1625570960319",
+          "bytes": 1025024,
+          "sha256": "089b9eea30b0735e91bc2ce12b44d7058a9478de63545588469f639e0618946b",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_03.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2016.xls/46bce64c-c6cb-83ee-a3db-6524d7fb9b46?version=1.0&t=1625570900080",
+          "bytes": 1025536,
+          "sha256": "99683574cb24e6566141f1794e71fb7eed2de2069706e257dfeef52094c25372",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_04.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2016.xls/66efb074-cf27-8fee-c99b-f1ed0da13229?version=1.0&t=1625571084625",
+          "bytes": 1033216,
+          "sha256": "ce95cf9556fd3a0a88ad428b5c63c273c8c7db99a36536655c989d550e741338",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_05.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2016.xls/6e9becbb-0a90-b332-3779-96418956373d?version=1.0&t=1625570835894",
+          "bytes": 1032192,
+          "sha256": "5bfadfbecc97f5accd5fb9fdcf283a550fa5742acef46245f07b27095779b51b",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_06.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2016.xls/4dd8721e-22ac-4b88-2c03-98711a4b8ebd?version=1.0&t=1625570898329",
+          "bytes": 1033216,
+          "sha256": "63ca7c109488dfd46b9ec1344a5e8a9c2e926c3f6db84f9190f7a6a4f3bd144d",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_07.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2016.xls/ce69bf65-aad4-9947-7a76-12882f91c7c9?version=1.0&t=1625570962225",
+          "bytes": 1033216,
+          "sha256": "64a4722ff83eaf4709114d48ba012ecdb6a185d1971aee0a5ea562badc208673",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_08.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2016.xls/e0b57cd3-638a-d5d5-bf96-384858fb03ac?version=1.0&t=1625571086788",
+          "bytes": 1033216,
+          "sha256": "e9a9b5b1a7d25de04e72d59e1202b39402ff26db433b05547ef4be3eb715d05d",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_09.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2016.xls/f0127357-4cf9-f223-4fc6-95213c795f36?version=1.0&t=1625570774624",
+          "bytes": 1036800,
+          "sha256": "0068b5f4000c3752f1108b0341193381dfbb5385e2aef6853fffbf4fa0b45ab4",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_10.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2016.xls/6c525eb6-24e0-109c-1e42-ad61cb11ad1b?version=1.0&t=1625570772403",
+          "bytes": 1036800,
+          "sha256": "61b89bcf241fafa2b41114fcd1c1a41e0cb2a2aa3b31b2326e406f2e770ce60e",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_11.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2016.xls/1518aef8-59c0-cba3-93f8-a826737bc6ec?version=1.0&t=1625570837813",
+          "bytes": 1038848,
+          "sha256": "8d14810f5e0337bc07760114908dfd76ecdea85c805d87a5de46b5c0c98a621e",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2016_12.xls",
+          "period": "2016",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2016.xls/205def1e-1379-921c-3749-d769df0536b3?version=1.0&t=1625571029699",
+          "bytes": 1038848,
+          "sha256": "b85049a13cedc96cba9dd12adea8b451ba3afe7587ad398f63cf9601ced73df1",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_01.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2017.xls/07fa4fcd-fcd5-6168-0f0f-2053aff890e5?version=1.0&t=1625571031777",
+          "bytes": 207872,
+          "sha256": "e9757803c6e8ebd42a8847af1835677bca63b091dd34c6d7919662ff94077908",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_02.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2017.xls/a897421f-6205-2eb2-5839-d347e14945b1?version=1.0&t=1625570960508",
+          "bytes": 214016,
+          "sha256": "1eabf117f095ca5045af702e2dba1376ff60509fdf6aecb0187bc72d3858c9e0",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_03.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2017.xls/fc59518d-eeea-aa61-32dd-fd6ee53e81e7?version=1.0&t=1625570900269",
+          "bytes": 212992,
+          "sha256": "1bbc2a94b27b1b49dcff68cfb7233cb8cc4952c7210266898383a3951beb0b26",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_04.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2017.xls/76c7f73a-23ff-e3d1-ad5e-1df4a9573393?version=1.0&t=1625571084812",
+          "bytes": 212992,
+          "sha256": "2a3b78446b748ea633a5de98d350cf4903eba7bdcea6e80783dd8c9fb89e418c",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_05.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2017.xls/eeb9b56b-782c-2307-846b-a5c75ae4e932?version=1.0&t=1625570836076",
+          "bytes": 212992,
+          "sha256": "de684787cf4f4e608698a03fbba80d97287a28433a53188fbf24cfb14bbdd2b8",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_06.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2017.xls/849e1537-bad3-d4bb-0a5d-0b7181150985?version=1.0&t=1625570898510",
+          "bytes": 213504,
+          "sha256": "fe732dc2464cacfe8369ba1d7aaad0163360c5ec763dcc6aa7883224609d50e6",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_07.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2017.xls/c66a1fbf-082d-1cae-66b6-fa8099b5db10?version=1.0&t=1625570962429",
+          "bytes": 220672,
+          "sha256": "4aa3a17c1b9897ad5c1894a27f314c388b618fd6a039accd1b84c65b5a9cb6ea",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_08.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2017.xls/3144e5fc-80b9-c1d8-25e2-998c3c241601?version=1.0&t=1625571087047",
+          "bytes": 219136,
+          "sha256": "79c544322ad5299a481a3201ff31f2565c563ffef016f822d623275460983657",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_09.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2017.xls/6197481b-3920-6686-b237-413dbb1bf6be?version=1.0&t=1625570774831",
+          "bytes": 219648,
+          "sha256": "14ff2abd535f68d140c64099088c18130a745bf2ae1d3c9c2370c8a22f8e2032",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_10.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2017.xls/d7483343-095a-2498-6096-332235ed2c89?version=1.0&t=1625570772935",
+          "bytes": 224256,
+          "sha256": "3d0ce41197b07f9a23a0ea7e2fa5b7b34c35f2dfb7c01ee6047dc58257bb30c6",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_11.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2017.xls/df97154e-519b-afbe-8722-d6c45a5662e1?version=1.0&t=1625570838061",
+          "bytes": 223744,
+          "sha256": "bb9ad77be34f441006c0c532d7197338cf290d903ea114f9407c41f468f3fc55",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2017_12.xls",
+          "period": "2017",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2017.xls/4057bbb2-8084-5680-aa1f-f7366db3cc92?version=1.0&t=1625571029897",
+          "bytes": 226816,
+          "sha256": "81232a11fd854051a3f6ea4d4069723dfb553db59900ef883931e27fbd28c179",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_01.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2018.xls/be0d8391-e634-d1f9-a1ed-17ae72c28042?version=1.0&t=1625571031932",
+          "bytes": 211456,
+          "sha256": "bff55e501e659512fe3aefff1d61cee941f4875f902f3403b0aa99e771b13ab6",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_02.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2018.xls/c9770a0e-d29e-2a0c-b3c3-64372674ff47?version=1.0&t=1625570960666",
+          "bytes": 210432,
+          "sha256": "8a696dee035c0045c9e032ea40da0a644c152c311f8dfea8db62aaf685d7dbe0",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_03.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2018.xls/980fce75-98e0-e326-6e16-d8dde620b62b?version=1.0&t=1625570900427",
+          "bytes": 214528,
+          "sha256": "2297692449af2bbf9b1715cc2a89f932b2c529e33af21526a6f9d5f2b7f1745a",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_04.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2018.xls/17b744ed-19a0-93e4-c48d-b2b7aeb8fe18?version=1.0&t=1625571084968",
+          "bytes": 214528,
+          "sha256": "f46a2fe271c3f3867f65d4e71dddddcd2b42e0ece4dc36d242db857356b3052e",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_05.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2018.xls/ce75c179-d8b5-2e18-77e9-cdb17615e052?version=1.0&t=1625570836243",
+          "bytes": 214016,
+          "sha256": "13a9dd7631b84ae1186ad9666b071fb0b9bc5db55c626a61468092ae7a90b645",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_06.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2018.xls/bf2dbc54-e64a-a559-3fcc-fa473cb19cae?version=1.0&t=1625570898812",
+          "bytes": 454144,
+          "sha256": "e9c034ac52d528f7359755309a433fa2b95d8d9ac0c1392734c3781104fd5acc",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_07.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2018.xls/428c0f85-1374-caa4-ce23-c80280b5c9ce?version=1.0&t=1625570962590",
+          "bytes": 455680,
+          "sha256": "14cb57c5b22b057138e1289606fd2a781266971cf57696948174e07b9f5f41d7",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_08.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2018.xls/63046f09-0c10-2adf-3894-53004ddca021?version=1.0&t=1625571087217",
+          "bytes": 456704,
+          "sha256": "75aa175964115496d713e5b01e102049d5a957bc99de7b7f95c009a87172a919",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_09.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2018.xls/52da0c93-1110-076b-34c6-5caf91137d6f?version=1.0&t=1625570775014",
+          "bytes": 456192,
+          "sha256": "18d21bfb31bf7874d0e1e85f68c8d189c31139e584f0375fd8771c331f29333c",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_10.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2018.xls/38bee9bd-242e-f64a-2ac4-ba1813cfd75c?version=1.0&t=1625570773109",
+          "bytes": 458240,
+          "sha256": "25ed89467391117f697c5df0391fe5338fc477ff4f53c87a1ad339a251a34c38",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_11.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2018.xls/d2aa2178-d3c9-c18a-b932-aca3b6f973ae?version=1.0&t=1625570838245",
+          "bytes": 456704,
+          "sha256": "c8493a6984e7c6af92670da490e83108767be6cf3cd74bb0f14946931516e545",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2018_12.xls",
+          "period": "2018",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2018.xls/31fccd7e-b6b6-8cab-97e1-d07004a976f0?version=1.0&t=1625571030059",
+          "bytes": 461312,
+          "sha256": "27eb1a5d2a597c1a2e4b9aba296e450c99adf0fd3e3c54f700d77d42972d297e",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_01.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2019.xls/c34abbe0-b6e6-7e7a-e093-b438f2b9b557?version=1.0&t=1625571032143",
+          "bytes": 226816,
+          "sha256": "2a8a8dd8a59d913196f654e835df3e50bb29932d5e55c31044e6d582c319bd86",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_02.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2019.xls/9aa854df-bf07-4963-5326-23cf39c0eefe?version=1.0&t=1625570960811",
+          "bytes": 226304,
+          "sha256": "f234cd60e95ba1c12e7e1a44209ff0b4bd0b25a63bcd456886efc775050b4c13",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_03.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2019.xls/53ad47b2-2cb3-a305-f8e4-a547f546db8c?version=1.0&t=1625570900622",
+          "bytes": 225792,
+          "sha256": "d25c337e0a38c83b3f657a8899e9d6a6ad6483007183a2f73976c45b64737ba7",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_04.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2019.xls/7811fe73-35f3-6422-3a99-a987182e50e2?version=1.0&t=1625571085139",
+          "bytes": 226816,
+          "sha256": "f73fcb52e59ce70e3ac7e2425d7bb15ccfe1be5461c7ae29c1efe110415b2f5f",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_05.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2019.xls/4fd6c87d-5049-4b21-16e4-5008de4c9b20?version=1.0&t=1625570836403",
+          "bytes": 226816,
+          "sha256": "899c183b09964389d77ce71daab2a8a292d1db918568c5975f510d2d26c44a80",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_06.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2019.xls/02bd0e9d-5def-5023-a38c-5db21da369f6?version=1.0&t=1625570899006",
+          "bytes": 226816,
+          "sha256": "63e3aff7376448a37de2e2917fd5f9a32ec3b2e38a2e238517d0f2ba495fcd71",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_07.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2019.xls/232b51e0-f4bf-2b44-59d8-8f2469af7b66?version=1.0&t=1625570962750",
+          "bytes": 226304,
+          "sha256": "355a0e76213f5babab8d4fb9d5baac51b2762ba15ba18439d69ddf6b9f605b14",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_08.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2019.xls/fb620a08-650e-914a-703b-936238ab2609?version=1.0&t=1625571087413",
+          "bytes": 226816,
+          "sha256": "75849c4a2ab4b1bccd0ae7d0f354d765bfab8b319a1302ca8ace8bcbffb80b04",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_09.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2019.xls/d09feeea-0ae0-d483-976d-732af05ac993?version=1.0&t=1625570775198",
+          "bytes": 228352,
+          "sha256": "27a4bee30ea0ca0570ce517cfcd549757a88e6a8837450130faa3780dfa8cbb5",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_10.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2019.xls/95e5aa7f-5a34-c1ef-57c0-3ac8e468f1ec?version=1.0&t=1625570773340",
+          "bytes": 232960,
+          "sha256": "d5bf019cf86f7d4b9bca65d392c47546eafec6a09736c27d96098deb5fa5422c",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_11.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2019.xls/e6b1a2c8-68ea-5521-5eba-fd32344dbea4?version=1.0&t=1625570838425",
+          "bytes": 233472,
+          "sha256": "22081db9602dbaa249aef5cf3b634505e1c4d567f1e2d85541ca7d8c1f4d7c73",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2019_12.xls",
+          "period": "2019",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2019.xls/d6971364-56b5-1bfe-f5bb-bfd17cb1a8a0?version=1.0&t=1625571030243",
+          "bytes": 231936,
+          "sha256": "925563db1180d9ac21e7dfeeee4340c1141b1ce74aea46a8893dfd0cd7a51f08",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_01.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2020.xls/50accde9-9c49-2d1e-8b71-8c810b62017b?version=1.0&t=1625571032305",
+          "bytes": 241152,
+          "sha256": "4dff256db7362cf118b76d269316510ef977aa90bf8555324b6d730149a51476",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_02.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2020.xls/a38a761c-32f9-8841-6263-aff72e57dd54?version=1.0&t=1625570960989",
+          "bytes": 241152,
+          "sha256": "d05480ae10213d1e8a414f42711d34ea339b70da427c680da3d903dfb7dc94e6",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_03.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2020.xls/cd213bcf-de6d-3ab2-9c7f-1e60ff583a02?version=1.0&t=1625570900808",
+          "bytes": 240128,
+          "sha256": "3c7e1e3d1bbf6e956085b2746c9b6a590bef5d6cb668550384aab418930d5032",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_04.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2020.xls/f8171225-4520-f813-2197-ef61b933266b?version=1.0&t=1625571085306",
+          "bytes": 239616,
+          "sha256": "852d49bd308e83bc512d0bef6f0487474654a5786a323b19cfd292d40c8a5e90",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_05.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2020.xls/acb8e623-adf6-f8cd-983a-2012a0afb656?version=1.0&t=1625570836568",
+          "bytes": 240128,
+          "sha256": "9e57d35d8bd0b990aa1e6f9300f01d526651cc6de3d9eb26dcccdfebeb35d87f",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_06.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2020.xls/9566092c-5528-1180-f419-8fcf8fb17245?version=1.0&t=1625570899197",
+          "bytes": 242176,
+          "sha256": "f9a422d355cc10092722936fedfe14b71939620b5e6f8afca779b98f86561f48",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_07.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2020+%281%29.xls/24d6e9a6-b0be-8dc0-8887-d2c971faee8d?version=1.0&t=1625570962902",
+          "bytes": 244224,
+          "sha256": "f908ec5662527d80ad85c4be3973bb48d37772e45287c32ff95418075526517f",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_08.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2020.xls/dfaf0073-c2cf-8e03-791a-91ce6fd48d6c?version=1.0&t=1625571087549",
+          "bytes": 243200,
+          "sha256": "c2041e1b52937297eaefe6545cc7a83bed911c095ef23bffa3a3109bbbaeb887",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_09.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2020.xls/d61d4dda-9127-883f-0cb3-28fb861d3892?version=1.0&t=1625570775369",
+          "bytes": 243712,
+          "sha256": "b42fb25cbb2e949fb70c0dc1a854d81ed88293f80fc096037d1336fa901a8775",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_10.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2020.xls/15e44419-c331-7575-9abf-937f029d74f1?version=1.0&t=1625570773543",
+          "bytes": 244736,
+          "sha256": "a7358d018b8d8814a82fdb8f6cb34814580334adf844d863ecf2720cdd1cbcfb",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_11.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2020.xls/343a816c-35d7-17c6-4798-f65b8e67a4a2?version=1.0&t=1625570838593",
+          "bytes": 243200,
+          "sha256": "e18de632dba528a86fd884e370967dcbe970932e0c7278fe58bd18671f5838fc",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2020_12.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2020.xls/10612bf6-bc87-fce7-145c-94b54ed73e2c?version=1.0&t=1625571030417",
+          "bytes": 243712,
+          "sha256": "75fbde4a624e71d0f29ac7dfc75219b0f502996e00f8f5f6f5627de7a73a5013",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_01.xls",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2021.xls/f39a03c0-9f69-891f-0849-a69ae69cd854?version=1.0&t=1625571032430",
+          "bytes": 243200,
+          "sha256": "97f8b3daaba803c7a534d6ffd6e54947aa87173b2651f7362dd202b96dcdffbb",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_02.xls",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2021.xls/ffcee988-31e1-33ff-4af2-3ef21eac4ad6?version=1.0&t=1625570961155",
+          "bytes": 242688,
+          "sha256": "33a5733d12acf224cb18be7e4870ab8f37e3fdecae67639000f37d9fad8e6fc5",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_03.xls",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2021.xls/d1ba6c04-2409-b8b4-8357-46442d1c050b?version=1.0&t=1625570901038",
+          "bytes": 240128,
+          "sha256": "6fe341e4c1a1dbc0f0ce4c413c93964c3af98a557e70d878bf755b13ce1ad9a1",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_04.xls",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2021.xls/10c144c0-2679-dbd2-7be3-c3d186be7799?version=1.0&t=1625571085571",
+          "bytes": 241152,
+          "sha256": "dc9c018f513154afa6e3dbed722cced05cf8523eba69abf3257ff7f0780af0e9",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_05.xls",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2021.xls/a9c15b7d-213e-7f27-970b-752b1dc18cc2?version=1.0&t=1625570836764",
+          "bytes": 219648,
+          "sha256": "5500a1f16835afd85b322ba6e5745474ccb2cb34f78cd29fce07462468f80d15",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_06.xls",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2021.xls/0adb6d81-da84-5c78-41dd-e1823318eb0d?version=1.0&t=1631867808316",
+          "bytes": 241152,
+          "sha256": "2052eeadbd1eae611755b047a9a53838586fc9544cb38d4cc52332ea90e01ddd",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_07.xls",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2021.xls/b33c4b34-1747-6adf-7a4e-bb092c8bb13c?version=1.0&t=1631868267328",
+          "bytes": 241664,
+          "sha256": "ff3e12dd2b2b541f4e33f66d6bdc44ad03d264a7389ae4c13e3cbad3369d2f43",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_08.xls",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2021.xls/98002193-5e76-6e9e-5e2b-ffa449925654?version=1.0&t=1632727470645",
+          "bytes": 240128,
+          "sha256": "f89fc30a4dc7ced98ed5d9b94a806937c6bfa2343bdc15654b17c77d7d690b07",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_09.xls",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2021.xls/4f540eb5-9715-d982-a27b-02e5e24cdd3a?version=1.0&t=1634803230333",
+          "bytes": 241664,
+          "sha256": "5b17d11636ceed5e04c5552d9af3c55faec61685d33f74a518fb7b20a7338b5e",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_10.xlsx",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2021.xlsx/a565ab78-4e98-c61d-1fea-c3223e506aff?version=1.0&t=1637229361321",
+          "bytes": 138957,
+          "sha256": "644de51c78cbeff186d35e599d326e6e8e28ca84f01cbcc865a85781e6b1586b",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_11.xlsx",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2021.xlsx/d18f7038-f4ae-ed1f-be53-731832c06016?version=1.0&t=1659429496435",
+          "bytes": 139082,
+          "sha256": "ab54534a1c42f44d781cc3498ef392a0af8d124b459a14dce39283f5799971a1",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2021_12.xlsx",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2021.xlsx/55a54647-8bf1-1df7-823c-621e435f42df?version=1.0&t=1642594054685",
+          "bytes": 138579,
+          "sha256": "9ddfa9658c460a7e9fb916ee0728785f55815fcc92177d15f71b42234be1bed4",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_01.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2022.xlsx/0efffc0b-cca8-0625-fa1d-7a633fcc81a6?version=1.0&t=1645089167749",
+          "bytes": 139433,
+          "sha256": "9cafe9859bc14714c9944205fc4c5284e279cf2fabe34d063c324f3b1070bccf",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_02.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2022.xlsx/10cad4b5-6092-3adb-90c9-4bf5a6b0c733?version=1.0&t=1647509196049",
+          "bytes": 139519,
+          "sha256": "fd596cad26753f8241e9ed0451009fa96de11ae03793269668dec98b5509ec02",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_03.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2022.xlsx/c9b796e6-8476-c879-a1ab-5327bdb59a4a?version=1.0&t=1650459475612",
+          "bytes": 140080,
+          "sha256": "633bb7111a46fceb404b4a0e1a5d812c448cf7774c4f29514294e43d64754013",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_04.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2022.xlsx/d940fda9-e5a2-fe37-d6f8-d198c28647a6?version=1.0&t=1652862754346",
+          "bytes": 139692,
+          "sha256": "0f4dad985cc2cda575635e92de184c79d634d6f4fa481c2dc6ab576665a5837d",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_05.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2022.xlsx/b388f47e-5a29-95c5-ab87-88f584385a1e?version=1.0&t=1655972916851",
+          "bytes": 139396,
+          "sha256": "c3f108587c26b0154e59890774a54c8fd8f846dd668d17a9214628c969dfdfa4",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_06.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2022+%281%29.xlsx/2572b568-2949-ad83-4a66-7819141f0912?version=1.0&t=1658303920581",
+          "bytes": 140215,
+          "sha256": "136e1a723d0520705f1b754331feb98256e4de3b1ca30c172b1cbc1483dfeb8c",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_07.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2022.xlsx/166a7bd1-2e29-5d9a-ca02-c8468c1889e8?version=1.0&t=1660807820839",
+          "bytes": 141360,
+          "sha256": "3017d99e997ad14de1879299cc81816f3c8f08ecb5783ddb063fced080c3a7ed",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_08.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2022+%281%29.xlsx/f7f45cf1-f064-13c6-682d-31eb56c2fd7e?version=1.0&t=1664451584034",
+          "bytes": 140919,
+          "sha256": "15b788fb7bc6f139e5ddcc3c421c472460ba6af287b354795e7285f139623b25",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_09.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2022.xlsx/f1522a41-b893-4784-f98b-ff7383edb310?version=1.0&t=1666608861358",
+          "bytes": 144124,
+          "sha256": "39751839da5fbf4afa9c7ab04858f0a91270b443d413eb5d4528696f159738db",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_10.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2022.xlsx/a331b4c9-e2ba-b26b-84b8-4057f25c288e?version=1.0&t=1668689544383",
+          "bytes": 143381,
+          "sha256": "ebf3785e5da61fbaa9cb42f97279737e9942717ed36306267b4305366d52d458",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_11.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2022.xlsx/e112df85-2132-8b85-9db3-25003903cc4d?version=1.0&t=1671697892085",
+          "bytes": 143132,
+          "sha256": "3ed4b73c86cf3913a110d155a0fbd2e1aa55b71d0ea3fd6e3fee88e36e0be2d0",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2022_12.xlsx",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2022.xlsx/c92a2c6a-3067-aa24-bd8f-22f70f0a0cb8?version=1.0&t=1673945901601",
+          "bytes": 142564,
+          "sha256": "71d18387a300844bc793c554bae6bd1e0b44f10d20ac854f22f34dcbfdad9c83",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_01.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2023.xlsx/ec2c775d-54d9-1502-6f21-f04a867e5fe9?version=1.0&t=1677055966190",
+          "bytes": 141758,
+          "sha256": "374887ed34fd17a0a8c27c048e2a3d4b18be33066bd2e45c6af1e54f362e08d6",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_02.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2023.xlsx/ce36196c-9ae6-b91f-5ba4-fabe3c0bd620?version=1.0&t=1678958533853",
+          "bytes": 141257,
+          "sha256": "efb981063a1351ca870644e11764e519d80dff5b1342f642abe3848e36522c76",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_03.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2023.xlsx/d87a2937-30fd-129f-1bbf-d17e14d043a7?version=1.0&t=1681805571823",
+          "bytes": 143542,
+          "sha256": "87cd1c43114d47d0316c09c9cbd7805d2a0ba4bf66f0455fb8564f0716283f29",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_04.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2023.xlsx/40b3d42c-c2e6-3668-63dc-5ae1b40d55ff?version=1.0&t=1684311334825",
+          "bytes": 142307,
+          "sha256": "599a036a4de651f216aae10ebab9b1fb2a96591504c49300c2bea1eeb6d0e322",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_05.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2023.xlsx/7447f89b-9dd0-2da4-0784-0cbc9c8b39c0?version=1.0&t=1687424960509",
+          "bytes": 144076,
+          "sha256": "ba9ae3d33017b54428a482c77e971d223de6feda53d750c3c38fed9683e00c0d",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_06.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2023.xlsx/2bba3382-3763-288f-3480-7e0c0fde454a?version=1.0&t=1689668373329",
+          "bytes": 144464,
+          "sha256": "e19806443326c9c54d6e79b79832e2d0b906616929e8e5ee3fd4dfd1a9e78e3c",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_07.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2023.xlsx/8a3e0907-2a0b-406c-7322-cc07d1bf85fc?version=1.0&t=1692337012051",
+          "bytes": 144779,
+          "sha256": "ef9fcc655edcde7d33cbb1213dabac4a99a34b08a399b6cbafa95beeff7cea53",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_08.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2023.xlsx/44b39844-ca20-3749-a970-6552096e9ac4?version=1.0&t=1695124966864",
+          "bytes": 143482,
+          "sha256": "93effd641d09c6ae7cca45820e4782c1257fbbde86031421376fc67be8b21b82",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_09.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2023.xlsx/99d26ae8-c5b9-4513-d74c-e90ff4029df8?version=1.0&t=1699005956781",
+          "bytes": 144711,
+          "sha256": "b3ddacd1b92f889ef709f6050b72ffa9bfe230ec9d43c40751a8fc98cf9a898d",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_10.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2023.xlsx/aa72de5f-0731-79e7-fb7a-5a40e9211a0c?version=1.0&t=1700562422263",
+          "bytes": 145184,
+          "sha256": "82d3f9e416b554f1327b689f5295e61891754abd1a39b4bb34f07439f23097ac",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_11.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2023.xlsx/00aabb24-7071-45a5-71c2-c84a1b487b62?version=1.0&t=1702982555631",
+          "bytes": 144724,
+          "sha256": "99d36c420d5424ba77147f6118b6ec2baf5b59775b7c8c218e9f28077e792247",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2023_12.xlsx",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2023.xlsx/a4f2f15b-c4ac-f14e-531e-69566e51271c?version=1.0&t=1705570558679",
+          "bytes": 138723,
+          "sha256": "97730e8c4b62502da9b5ee0f82a6a9c271c820cf6eadf196ed6a16a3c83cf2e1",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_01.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2024.xlsx/c526e1ab-4923-5881-983f-edc17b7c4b55?version=1.0&t=1708075246998",
+          "bytes": 157144,
+          "sha256": "70cb72bc0cda5fed2a36e754ffbd7828652e3ff13244a907798067a9588d8c80",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_02.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2024.xlsx/569a0a56-8acd-4f33-600a-78bb0d601127?version=1.0&t=1711547197787",
+          "bytes": 157389,
+          "sha256": "182cdc63ebf620c1874fce3575f7570bbb2a4fa7a2847ef02d468e6e6930508e",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_03.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2024.xlsx/b0ed53f5-5126-3bba-0ef9-49978be08779?version=1.0&t=1713255625126",
+          "bytes": 157349,
+          "sha256": "554bf59a97126e87260face6cf497fb1ecfe9631e564b415d7713095117b36cc",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_04.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2024.xlsx/2664ce09-0930-3b4d-b60e-62c1c71f1748?version=1.0&t=1716184959406",
+          "bytes": 157705,
+          "sha256": "4526503d9b90dd30e90cb81a3f2273f55ba64cfa429ab280f2f4d04d6b2bda19",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_05.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2024.xlsx/3d5b8097-a03d-3d22-e92d-49bc322fd6d4?version=1.0&t=1718690826201",
+          "bytes": 157695,
+          "sha256": "b7a1562c6fdb7e6aa965d4ee8ebb36499d70f6dd5a663a660369002916315bcd",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_06.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2024.xlsx/a9bef77b-1378-5932-3776-d39846043289?version=1.0&t=1721125360324",
+          "bytes": 158161,
+          "sha256": "22a9a0e2f0fc1c8c0cb77c8daa544636c24747c4a6d4dcc329cbb1dc03022dab",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_07.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2024.xlsx/b52496e4-1949-a67c-662e-fae81a446058?version=1.0&t=1723631587113",
+          "bytes": 163298,
+          "sha256": "ec3d2eeed5335f49d7696dec30f362f3b06cd34b02a74e1faee444fa5307a8fc",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_08.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2024.xlsx/761dcbb1-34ce-9003-cae3-eeddd951de22?version=1.0&t=1726652578644",
+          "bytes": 157033,
+          "sha256": "502fef8ce37b25a958ae35e9586431a3e759f04f14e0e23a3b0f476476384f5d",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_09.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2024.xlsx/2ba36f02-7f50-0d27-f4ba-4c84224bc680?version=1.0&t=1728982425282",
+          "bytes": 158132,
+          "sha256": "167fd7f58906a23fd9b952fdabfdf26062239fa5f5bc7886263e7c19059eb7bb",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_10.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2024.xlsx/9c6d1b0a-2d5d-6624-a7c5-7cb2d98bc00b?version=1.0&t=1731680283075",
+          "bytes": 1261904,
+          "sha256": "c30cd5a050c8ac37bda84ec9dded30ca0f36dbe04beedcf83dc4c56fdf7a6602",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_11.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2024.xlsx/a2d2177d-8e04-49b5-59bd-3e928851d11f?version=1.0&t=1758634778701",
+          "bytes": 1129482,
+          "sha256": "4de6579bc99ba390c96005ee06da086f8e61c032cd1e36902f4ebd959b41b1a2",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2024_12.xlsx",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2024.xlsx/2c3199e2-9ea3-54c9-5fd1-3881fd21672a?version=1.0&t=1758637193396",
+          "bytes": 1125775,
+          "sha256": "3d2c8cca1403d9dcbf6fea6439a317d3af6d3c77d4eee12357028ed59914877a",
+          "month": 12
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_01.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIEnero2025.xlsx/112f45de-781e-d4e2-3e30-e9f47d390281?version=1.0&t=1758635779900",
+          "bytes": 1264044,
+          "sha256": "2279f17023981de49d6f15db47bcbdb28443ee73cb982587da203e3a820bb00e",
+          "month": 1
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_02.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIFebrero2025.xlsx/fa4697de-f2ed-9725-aeb8-ceed9a51bb75?version=1.0&t=1758637097800",
+          "bytes": 1269845,
+          "sha256": "e85be05eef3f5d2d4f6676287ede81dd5005a899cab958d706d6b8e042493d42",
+          "month": 2
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_03.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMarzo2025.xlsx/bc82bc79-5b43-46e3-a5cc-f7fb1170e83c?version=1.0&t=1758637022932",
+          "bytes": 1265015,
+          "sha256": "bb5c820d81c5ef888daf3e010a94e1291b773b6e195de98a0c1ecfc1d0efea16",
+          "month": 3
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_04.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAbril2025.xlsx/14b0ff7d-2d71-3309-cb62-1a74b4832d4c?version=1.0&t=1758636139906",
+          "bytes": 1265137,
+          "sha256": "aaa40c7bf694171b402b6e0103afaba9e5d99a179817c7ed5eb556133a95681e",
+          "month": 4
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_05.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIMayo2025.xlsx/ca2e9017-e059-31d8-c571-52628b43e1e9?version=1.0&t=1758635802383",
+          "bytes": 1265629,
+          "sha256": "c2b98c5ecea77db9f077241d423c37ab802a497cd99519a0d99f71ff5460fa20",
+          "month": 5
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_06.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJunio2025.xlsx/304fa7e3-962d-dd6c-679e-e78e6fcb0a1b?version=1.0&t=1758637110683",
+          "bytes": 1105335,
+          "sha256": "e414822cfceaa429f9daa3652ecd63b83a09f05d31b7800141ac6a61428b2c05",
+          "month": 6
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_07.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIJulio2025.xlsx/67656e45-d397-8ab0-4021-30abbddcc5cf?version=1.0&t=1758636376021",
+          "bytes": 1105638,
+          "sha256": "7969497daca6a6c26d87aadd4b47e9e0d21bf48f31d5529eb050f7ba0dd78613",
+          "month": 7
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_08.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIAgosto2025.xlsx/314b3584-3626-f840-0573-7c09405a2a39?version=1.0&t=1765274608204",
+          "bytes": 1105042,
+          "sha256": "5fc5d1dca4d8914fff06523a8a1164e709f0c5f954afcd94476aaaf84b0ea460",
+          "month": 8
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_09.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoISeptiembre2025.xlsx/25c12045-c172-555c-ec3c-0eb92a220a51?version=1.0&t=1765274846490",
+          "bytes": 1105439,
+          "sha256": "04d9681ac0df15ce3b01e862dd6eb44136393d1c3a0ec622a956cd25d8b50283",
+          "month": 9
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_10.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIOctubre2025.xlsx/a0221cf5-eb2d-f995-c316-acc20dfb32b8?version=1.0&t=1765274943408",
+          "bytes": 1105536,
+          "sha256": "841cace000d6f7fc08eaad4662b5995446ae56c5018799524ab9581858631f7f",
+          "month": 10
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_11.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoINoviembre2025.xlsx/6df94452-c6b1-a777-d81d-b90380dad52f?version=1.0&t=1765964288558",
+          "bytes": 1105223,
+          "sha256": "75d189368e64667cab815491d8b52cf9b2b6743db0e3b8e1d609a6d3dd8feccc",
+          "month": 11
+        },
+        {
+          "file": "trabajastur/extranjeros_2025_12.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3116960/DocumentoIDiciembre2025.xlsx/a9bb4634-9b34-40eb-7c37-2adf919b75df?version=1.0&t=1769159639014",
+          "bytes": 1110949,
+          "sha256": "67f8666459ba75123523fd50e63fd46c2b29533f771027001d250a069a465b4c",
+          "month": 12
+        }
+      ]
+    },
+    {
+      "fuente_id": "trabajastur_paro_larga_duracion",
+      "organismo": "Servicio Público de Empleo del Principado de Asturias",
+      "titulo": "Parados de larga duración por concejos. Media anual",
+      "identificador_endpoint": "https://trabajastur.asturias.es/estadisticas-de-empleo/informes-periodicos",
+      "periodo_cubierto": [
+        "2020",
+        "2025"
+      ],
+      "formato": "XLS/XLSX",
+      "metodo": "Descarga automática del informe anual oficial",
+      "files": [
+        {
+          "file": "trabajastur/larga_duracion_2020.xls",
+          "period": "2020",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3117067/DocumentoN2020.xls/f684c9ed-c052-5798-6c1c-79fce09bde51?version=1.0&t=1654859146814",
+          "bytes": 7610880,
+          "sha256": "4302a65ac92d8bb94f16a1d76ca48f483e16cea8c061bee8d80241b3228cdb66"
+        },
+        {
+          "file": "trabajastur/larga_duracion_2021.xls",
+          "period": "2021",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3117067/DocumentoN2021.xls/2ab896e4-0ad0-340c-e9f7-bd046f49f181?version=1.0&t=1654859331100",
+          "bytes": 7905792,
+          "sha256": "153cab166c196d396a297417681f6d7beb7449e0bfe01173f6c3c074428d8879"
+        },
+        {
+          "file": "trabajastur/larga_duracion_2022.xls",
+          "period": "2022",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3117067/DocumentoN2022.xls/d9d3f02d-aaef-c0d6-b8e2-cdd5da176382?version=1.0&t=1680595679025",
+          "bytes": 7966720,
+          "sha256": "990952a98cd9e7d16087852c1e2fd532ad0acf7508d4e401e11b2c549fdd4494"
+        },
+        {
+          "file": "trabajastur/larga_duracion_2023.xls",
+          "period": "2023",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3117067/DocumentoN2023.xls/3f897f63-678b-04a6-ffd2-78b956b2b021?version=1.0&t=1709902483824",
+          "bytes": 8532992,
+          "sha256": "98966665b2a1412aa0fe4db4f7436bad47dfeae13582f975f796a9726bede9ce"
+        },
+        {
+          "file": "trabajastur/larga_duracion_2024.xls",
+          "period": "2024",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3117067/DocumentoN2024.xls/f8dc600c-5d9e-a478-aebc-82f5b58e9080?version=1.0&t=1758634264162",
+          "bytes": 9076736,
+          "sha256": "bf9af73371751047eb4e11a924190b0544898eaf3d674b26d493fc6271596628"
+        },
+        {
+          "file": "trabajastur/larga_duracion_2025.xlsx",
+          "period": "2025",
+          "url": "https://trabajastur.asturias.es/documents/3068289/3117067/DocumentoN2025.xlsx/4b59c81e-17dc-ca01-d378-6758dd22f2af?version=1.0&t=1770896675193",
+          "bytes": 1074708,
+          "sha256": "16f65d201d81b6919a9256b62dc807f894a050f5cfa09e1e7f6c06e7f81da582"
+        }
+      ]
+    }
+  ]
+}

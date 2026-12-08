@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Mercado laboral de los 78 concejos de Asturias.">
+  <title>Mercado laboral · Observatorio de Asturias</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <link rel="stylesheet" href="assets/css/lectura-social.css?v=30-social-20261205">
+<link rel="stylesheet" href="assets/css/lectura-indicadores.css?v=30-lectura-1">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+  <header class="v6-section-header labor-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row"><span class="v6-section-identity">Mercado laboral</span><nav aria-label="Navegación principal"><a href="index.html">Portada</a><a href="demografia.html">Demografía</a><a href="territorio.html">Territorio</a><a href="infraestructuras.html">Infraestructuras</a><a href="sector_primario.html">Sector primario y agroalimentario</a><a class="current" href="mercado_laboral.html">Mercado laboral</a><a href="economia.html">Economía</a><a href="turismo.html">Turismo</a></nav></div>
+    </div>
+  </header>
+
+  <main class="dashboard labor-dashboard primary-v11">
+    <section class="page-intro">
+      <p class="eyebrow">Área 03</p>
+      <h1>Mercado laboral</h1>
+      <p>Empleo, afiliación, empresas, paro, contratación, actividad y estructura profesional con datos municipales oficiales y referencia regional.</p>
+    </section>
+
+    <nav class="section-tabs labor-tabs" id="labor-tabs" aria-label="Subapartados de Mercado laboral"></nav>
+
+    <section class="filters contextual-filters labor-controls" aria-label="Filtros">
+      <div class="filter-heading"><div><strong>Filtros</strong><span id="labor-filter-summary">Selección municipal y dimensiones disponibles</span></div><button id="labor-reset" class="text-button" type="button">Restablecer</button></div>
+      <div class="filter-grid labor-filter-grid">
+        <details class="filter wide" id="labor-filter-territories"><summary><span>Territorio</span><strong id="labor-territories-summary">Todos</strong></summary><div class="filter-popover"><input id="labor-territory-search" class="filter-search" type="search" placeholder="Buscar concejo"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list municipalities" id="labor-territories-list"></div><div class="filter-done"><button type="button" data-action="done">Hecho</button></div></div></details>
+        <div id="labor-dynamic-filters" class="labor-dynamic-filters"></div>
+      </div>
+      <p class="map-note">Los filtros muestran exclusivamente las dimensiones disponibles en cada cubo. Clic en el mapa selecciona un concejo; Ctrl/Cmd/Mayús permite selección múltiple.</p>
+    </section>
+
+    <section class="labor-heading panel-heading">
+      <div><p class="eyebrow">Subapartado</p><h2 id="labor-view-title">Empleo</h2><p id="labor-view-description"></p></div>
+      <div class="labor-heading-actions"><button type="button" id="labor-export" class="method-button">Exportar datos</button></div>
+    </section>
+    <div class="metric-select-wrap"><label for="labor-indicator">Indicador</label><select id="labor-indicator"></select></div>
+
+    <section id="labor-kpis" class="primary-kpis" aria-live="polite"></section>
+    <section id="labor-social-insight" class="obs-social" data-preview hidden></section>
+
+    <section class="visual-grid labor-map-grid">
+      <article class="map-card"><div class="card-title"><h3 id="labor-map-title">Mapa municipal</h3><span id="labor-map-period">—</span></div><div class="map-layout"><div class="map-host" id="labor-map"></div><div class="legend" id="labor-legend"></div></div></article>
+      <article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="labor-table-unit">—</span></div><div class="table-scroll"><table id="labor-municipal-table"></table></div></article>
+    </section>
+
+    <section class="chart-grid one-column">
+      <article class="chart-card"><div class="card-title"><h3>Selección frente a Asturias</h3><span id="labor-donut-note">Comparación territorial</span></div><div id="labor-donut" class="labor-ranking-scroll"></div></article>
+    </section>
+
+    <section class="labor-lower-grid">
+      <article class="chart-card"><div class="card-title"><h3 id="labor-trend-title">Evolución</h3><span id="labor-trend-note">Periodos reales</span></div><div id="labor-trend"></div></article>
+      <article class="table-card"><div class="card-title"><h3>Detalle de la serie</h3><span id="labor-detail-unit">—</span></div><div class="table-scroll"><table id="labor-detail-table"></table></div></article>
+    </section>
+
+    <section class="definitions labor-methodology"><div class="card-title"><h3>Fuente y metodología</h3><button type="button" class="method-button" id="labor-method-button">Ver ficha completa</button></div><div id="labor-method-summary"></div></section>
+  </main>
+
+  <dialog id="labor-method-dialog" class="method-dialog"><form method="dialog"><button class="dialog-close" aria-label="Cerrar">×</button><div id="labor-method-content"></div><button class="dialog-ok">Cerrar</button></form></dialog>
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Mercado laboral · Datos oficiales</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/js/chart-tooltips.js?v=12.labor"></script>
+  <script src="assets/js/map-selection.js?v=12.selection"></script>
+  <script src="assets/data/mercado_laboral.js?v=30-revision-20261204"></script>
+  <script src="assets/data/mapa.js"></script>
+  <script src="assets/js/comparison-components.js?v=12.labor"></script>
+  <script src="assets/js/map-breaks-mapas.js?v=30-mapas-20261205"></script>
+  <script src="assets/js/mercado_laboral-lectura.js?v=30-social-20261205"></script>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+<script defer src="assets/js/fichas-indicadores.js?v=30-lectura-1"></script>
+</body>
+</html>
+
+
+

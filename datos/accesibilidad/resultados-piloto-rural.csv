@@ -1,0 +1,13 @@
+﻿ambito;codigo_ine;nombre;unidad_origen;poblacion_2025;con_ruta;sin_ruta;media_min;hab_hasta_10_min;hab_hasta_20_min;hab_hasta_30_min;hab_hasta_45_min;hab_hasta_60_min;destino_fuera_asturias
+restauracion;33028;Ibias;entidad singular;1084;1073;11;11,05;440;943;1036;1073;1073;0
+restauracion;;Ibias y Taramundi;Mixta;1629;1618;11;8,38;950;1488;1581;1618;1618;0
+restauracion;33071;Taramundi;entidad singular;545;545;0;3,12;510;545;545;545;545;0
+bares;33028;Ibias;entidad singular;1084;1073;11;11,05;440;943;1036;1073;1073;0
+bares;;Ibias y Taramundi;Mixta;1629;1618;11;8,5;936;1488;1581;1618;1618;0
+bares;33071;Taramundi;entidad singular;545;545;0;3,47;496;545;545;545;545;0
+restaurantes;33028;Ibias;entidad singular;1084;1073;11;11,11;440;943;1036;1073;1073;0
+restaurantes;;Ibias y Taramundi;Mixta;1629;1618;11;8,8;885;1488;1581;1618;1618;0
+restaurantes;33071;Taramundi;entidad singular;545;545;0;4,24;445;545;545;545;545;0
+alimentacion;33028;Ibias;entidad singular;1084;1073;11;15,87;414;622;934;1073;1073;0
+alimentacion;;Ibias y Taramundi;Mixta;1629;1618;11;12,19;811;1167;1479;1618;1618;0
+alimentacion;33071;Taramundi;entidad singular;545;545;0;4,94;397;545;545;545;545;0

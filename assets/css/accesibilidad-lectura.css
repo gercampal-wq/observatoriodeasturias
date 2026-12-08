@@ -1,0 +1,33 @@
+.access-reading { --access-within:#116660; --access-above:#ad5e2e; --access-unrouted:#677784; min-width:0; margin:16px 0; padding:clamp(16px,2.4vw,27px); border:1px solid var(--line); border-radius:var(--radius); background:#fff; box-shadow:0 10px 28px rgba(23,49,59,.05) }
+.access-reading[hidden] { display:none }
+.access-reading h3 { margin:.22rem 0 .24rem; font-size:clamp(1.25rem,3vw,1.58rem); line-height:1.2; letter-spacing:-.02em }
+.access-reading .access-reading-scope { margin:0 0 1rem; color:#4d646b; font-size:.84rem; overflow-wrap:anywhere }
+.access-reading-grid { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:clamp(16px,2.8vw,36px); align-items:start }
+.access-reading figure { margin:0; min-width:0 }
+.access-reading figcaption { margin-top:.4rem; font-size:.74rem; color:#4d646b }
+.access-reading-plot { display:block; width:100%; min-width:0; height:auto; font-family:var(--font); border-radius:5px; background:#f7faf9 }
+.access-reading-plot .access-grid { stroke:#d4e0df; stroke-width:1 }
+.access-reading-plot .access-axis { fill:#415960; font-size:13px }
+.access-reading-plot .access-path { fill:none; stroke:var(--access-within); stroke-width:2; stroke-dasharray:4 4; stroke-linecap:round }
+.access-reading-plot .access-point { fill:#fff; stroke:var(--access-within); stroke-width:2.5 }
+.access-reading-plot .access-point.is-selected { fill:var(--access-within); stroke:#d2eeea; stroke-width:3 }
+.access-reading-plot .access-pct { fill:#154342; font-size:14px; font-weight:750 }
+.access-reading-controls { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin:.18rem 0 .65rem }
+.access-reading-controls button { border:1px solid #aebfbd; border-radius:6px; color:#234d50; background:#fff; min-height:40px; padding:4px 3px; cursor:pointer; font-size:.84rem; font-weight:700; white-space:nowrap }
+.access-reading-controls button:hover { background:#e5f4f1 }
+.access-reading-controls button[aria-pressed=true] { border-color:#116660; color:#fff; background:#116660 }
+.access-reading-controls button:focus-visible { outline:2px solid #0e5557; outline-offset:3px }
+.access-reading-controls-label { display:block; font-size:.79rem; font-weight:750; color:#344e53 }
+.access-reading-stack { display:flex; background:#edf2f2; height:12px; border-radius:4px; overflow:hidden; margin:0 0 .35rem }
+.access-reading-stack .access-within,.access-reading-line .access-within { background:var(--access-within) }
+.access-reading-stack .access-above,.access-reading-line .access-above { background:var(--access-above) }
+.access-reading-stack .access-unrouted,.access-reading-line .access-unrouted { background:repeating-linear-gradient(135deg,#657784 0 3px,#b6c3c9 3px 6px) }
+.access-reading dl { margin:.1rem 0; font-size:.82rem }
+.access-reading-line { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.3rem; padding:.46rem .05rem; border-bottom:1px solid #e8eeee }
+.access-reading-line dt { display:flex; align-items:start; gap:.4rem; min-width:0; line-height:1.28 }
+.access-reading-line dt span { width:10px; height:10px; border-radius:2px; margin-top:.17rem; flex:none }
+.access-reading-line dd { margin:0; text-align:right; font-variant-numeric:tabular-nums; align-self:center; font-size:.78rem; white-space:nowrap }
+.access-reading .access-reading-note { margin:1rem 0 0; color:#4d646b; font-size:.76rem; line-height:1.44 }
+.access-reading .access-reading-note button { margin-left:.3em; padding:0; border:0; background:none; color:#155f65; font-size:inherit; font-weight:700; text-decoration:underline; cursor:pointer }
+@media(max-width:700px) { .access-reading-grid { grid-template-columns:minmax(0,1fr); gap:17px } }
+@media(max-width:380px) { .access-reading-line { grid-template-columns:1fr } .access-reading-line dd { text-align:left; padding-left:1rem } }

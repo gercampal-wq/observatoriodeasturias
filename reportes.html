@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Generador de informes municipales del Observatorio de Asturias.">
+  <title>Generador de informes · Observatorio de Asturias</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <link rel="stylesheet" href="assets/css/reportes.css?v=28.2">
+  <link rel="stylesheet" href="assets/css/observatorio-lectura-areas.css?v=30-previa-areas-20261205">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body class="report-builder-page">
+  <header class="v6-section-header reports-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row">
+        <span class="v6-section-identity">Generador de informes</span>
+        <nav aria-label="Navegación principal"><a href="index.html">Portada</a><a href="territorio.html">Territorio</a><a href="demografia.html">Demografía</a><a href="mercado_laboral.html">Mercado laboral</a><a href="economia.html">Economía</a><a href="sector_primario.html">Sector primario</a><a href="industria.html">Industria</a><a href="turismo.html">Turismo</a></nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard report-dashboard">
+    <section class="page-intro report-page-intro">
+      <p class="eyebrow">Documento a medida</p>
+      <h1>Crear informe municipal</h1>
+      <p>Selecciona el ámbito y los indicadores que deben formar parte del informe. El documento incluye únicamente comparaciones, gráficos y tablas que aportan información útil.</p>
+    </section>
+
+    <div id="report-app" class="report-workspace">
+      <aside class="report-config-panel" aria-label="Configuración del informe">
+        <section class="report-config-section" aria-labelledby="report-scope-title">
+          <div class="report-step-heading"><span>1</span><div><h2 id="report-scope-title">Ámbito territorial</h2><p>Elige un municipio o un conjunto.</p></div></div>
+          <fieldset class="report-scope-options">
+            <legend class="sr-only">Tipo de selección territorial</legend>
+            <label><input id="report-mode-single" type="radio" name="report-scope" value="single" checked> Un municipio</label>
+            <label><input id="report-mode-multi" type="radio" name="report-scope" value="multi"> Varios municipios</label>
+          </fieldset>
+          <div class="report-selection-summary" id="report-summary" aria-live="polite">Ningún municipio seleccionado</div>
+          <label class="report-field" for="report-municipality-search"><span>Buscar municipio</span><input id="report-municipality-search" type="search" placeholder="Escribe un nombre…" autocomplete="off"></label>
+          <div class="report-list-actions"><button id="report-municipalities-all" type="button" class="text-button" hidden>Seleccionar todos</button><button id="report-municipalities-none" type="button" class="text-button">Limpiar</button></div>
+          <div id="report-municipalities" class="report-municipality-list" role="group" aria-label="Municipios"></div>
+        </section>
+
+        <section class="report-config-section report-indicator-picker" aria-labelledby="report-indicators-title">
+          <div class="report-step-heading"><span>2</span><div><h2 id="report-indicators-title">Indicadores</h2><p>Añádelos por áreas al índice.</p></div></div>
+          <label class="report-field" for="report-indicator-search"><span>Buscar indicador</span><input id="report-indicator-search" type="search" placeholder="Población, empleo, turismo…" autocomplete="off"></label>
+          <div id="report-area-list" class="report-indicator-catalog" aria-live="polite"></div>
+          <p id="report-multi-help" class="report-help" hidden>Con varios municipios solo están disponibles los indicadores que pueden sumarse sin alterar su significado.</p>
+        </section>
+      </aside>
+
+      <section class="report-plan-panel" aria-labelledby="report-index-title">
+        <div class="report-step-heading"><span>3</span><div><h2 id="report-index-title">Índice del informe</h2><p>Ordena los indicadores antes de generar el documento.</p></div></div>
+        <div id="report-selected-empty" class="report-index-empty"><strong>El índice está vacío.</strong><span>Selecciona uno o varios indicadores en el panel de la izquierda.</span></div>
+        <ol id="report-selected-list" class="report-index-list" aria-label="Indicadores seleccionados"></ol>
+        <div id="report-warning" class="report-builder-warning" role="status" aria-live="polite" hidden></div>
+        <div class="report-builder-actions">
+          <button id="report-generate" data-testid="generate-report" class="report-primary-button" type="button">Generar vista previa</button>
+          <button id="report-clear" class="method-button" type="button">Limpiar selección</button>
+        </div>
+        <p class="report-plan-note">La selección y su orden quedan guardados en la dirección de esta página para poder recuperar o compartir la configuración.</p>
+      </section>
+    </div>
+
+    <section id="report-output" class="report-preview-shell" hidden aria-labelledby="report-title">
+      <div class="report-preview-toolbar">
+        <div><p class="eyebrow">Vista previa</p><h2 id="report-title">Informe municipal</h2></div>
+        <div class="report-preview-actions"><button id="report-csv" data-testid="report-csv" class="method-button" type="button">Descargar CSV</button><button id="report-print" data-testid="report-print" class="report-primary-button" type="button">Imprimir o guardar en PDF</button></div>
+      </div>
+
+      <article id="report-document" class="report-document">
+        <div id="report-empty" class="report-index-empty" hidden><strong>No hay contenido que mostrar.</strong><span>Selecciona al menos un municipio y un indicador.</span></div>
+        <header class="report-cover">
+          <img src="assets/logo-observatorio.svg?v=18.2" alt="" class="report-cover-logo">
+          <p class="report-cover-kicker">Observatorio de Asturias</p>
+          <h2>Informe municipal</h2>
+          <p id="report-cover-territory" class="report-cover-territory">—</p>
+          <dl class="report-cover-meta"><div><dt>Fecha de elaboración</dt><dd id="report-cover-date">—</dd></div><div><dt>Indicadores</dt><dd id="report-cover-count">—</dd></div></dl>
+        </header>
+
+        <nav class="report-contents" aria-labelledby="report-contents-title"><h2 id="report-contents-title">Índice</h2><ol id="report-contents"></ol></nav>
+        <div id="report-sections" class="report-sections" aria-live="polite"></div>
+
+        <footer class="report-document-footer"><strong>Observatorio de Asturias</strong><span>Información municipal procedente de fuentes oficiales. Las fuentes y periodos se identifican en cada indicador.</span></footer>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer legal-footer report-site-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Generador de informes · Versión 29</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/data/perfil_concejos.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/observatorio-comparacion-areas.js?v=30-previa-areas-20261205"></script>
+  <script src="assets/js/reportes-lectura-areas.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+</body>
+</html>

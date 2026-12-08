@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Infraestructuras y servicios locales de 74 concejos del ámbito EIEL de Asturias.">
+  <title>Infraestructuras · Observatorio de Asturias</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <link rel="stylesheet" href="assets/css/lectura-territorial.css?v=1">
+<link rel="stylesheet" href="assets/css/lectura-indicadores.css?v=30-lectura-1">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+  <header class="v6-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row"><span class="v6-section-identity">Infraestructuras</span><nav aria-label="Navegación principal"><a href="index.html">Portada</a><a href="demografia.html">Demografía</a><a href="territorio.html">Territorio</a><a class="current" href="infraestructuras.html">Infraestructuras</a><a href="sector_primario.html">Sector primario y agroalimentario</a><a href="mercado_laboral.html">Mercado laboral</a><a href="economia.html">Economía</a><a href="turismo.html">Turismo</a></nav></div>
+    </div>
+  </header>
+
+  <main class="dashboard infrastructure-dashboard">
+    <section class="page-intro">
+      <p class="eyebrow">Área 09</p>
+      <h1>Infraestructuras</h1>
+      <p>Abastecimiento, saneamiento, red viaria, alumbrado, equipamientos locales y conectividad digital. La EIEL cubre 74 concejos y la cobertura de banda ancha de SETELECO, los 78 concejos de Asturias.</p>
+    </section>
+
+    <section class="filters" aria-label="Filtros globales">
+      <div class="filter-heading"><div><strong>Filtros globales</strong><span>Se aplican al mapa, la tabla y los gráficos</span></div><button id="infra-reset" class="text-button" type="button">Restablecer</button></div>
+      <div class="filter-grid infra-filter-grid">
+        <details class="filter"><summary><span>Fase</span><strong>2025</strong></summary><div class="filter-popover static-filter"><p>Primera fase incorporada. El pipeline está preparado para añadir futuras actualizaciones.</p></div></details>
+        <details class="filter wide" id="infra-filter-municipalities"><summary><span>Municipios</span><strong id="infra-municipalities-summary">74 seleccionados</strong></summary><div class="filter-popover"><input id="infra-municipality-search" class="filter-search" type="search" placeholder="Buscar municipio"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list municipalities" id="infra-municipalities-list"></div></div></details>
+        <details class="filter wide" id="infra-filter-indicators"><summary><span>Indicadores</span><strong id="infra-indicators-summary">Todos</strong></summary><div class="filter-popover"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list indicators" id="infra-indicators-list"></div></div></details>
+      </div>
+      <p class="map-note">Clic en un concejo para seleccionarlo; Ctrl/Cmd/Mayús + clic para comparar varios. Los intervalos tienen la misma amplitud y límites enteros. Cambian con el indicador, no al seleccionar un concejo.</p>
+    </section>
+
+    <nav class="section-tabs" id="infra-tabs" aria-label="Apartados de infraestructuras">
+      <button class="active" data-block="abastecimiento" type="button">Abastecimiento</button>
+      <button data-block="saneamiento" type="button">Saneamiento</button>
+      <button data-block="red_viaria" type="button">Red viaria</button>
+      <button data-block="alumbrado" type="button">Alumbrado</button>
+      <button data-block="equipamientos" type="button">Equipamientos</button>
+      <button data-block="connectivity" type="button">Conectividad digital</button>
+      <button data-block="methodology" type="button">Metodología</button>
+    </nav>
+
+    <section class="data-section active" id="infra-data-panel">
+      <header class="panel-heading"><div><p class="eyebrow" id="infra-block-kicker">Servicios básicos</p><h2 id="infra-block-title">Abastecimiento</h2><p id="infra-block-description">Cobertura del servicio, red de distribución y capacidad de almacenamiento.</p></div></header>
+      <div class="metric-select-wrap"><label for="infra-metric">Indicador</label><select id="infra-metric"></select></div>
+      <article id="od-eiel-gap" class="od-extra" data-preview aria-labelledby="od-eiel-gap-heading" hidden>
+        <header><span class="od-tag">Infraestructuras · EIEL</span><h3 id="od-eiel-gap-heading">Viviendas sin conexión a la red</h3><p class="od-lead">¿En qué concejos quedan más viviendas sin conexión a esta red?</p><p class="od-help od-meta"></p></header>
+        <label class="od-sort">Ordenar por <select><option value="count">Número estimado sin conexión</option><option value="share">Porcentaje sin conexión</option></select></label>
+        <div class="od-chart-data" aria-live="polite"></div><p class="od-help">En el gráfico se muestran hasta 8 concejos. El detalle incluye toda la selección.</p>
+        <p class="od-help od-description"></p>
+        <details><summary>Ver detalle</summary><div class="od-table-wrap" tabindex="0"><table><thead><tr></tr></thead><tbody></tbody></table></div></details>
+      </article>
+
+      <div class="visual-grid">
+        <article class="map-card"><div class="map-layout"><div class="map-host" id="infra-map"></div><div class="legend" id="infra-legend"></div></div></article>
+        <article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span>Fase 2025</span></div><div class="table-scroll"><table id="infra-table"></table></div></article>
+      </div>
+      <div class="chart-grid">
+        <article class="chart-card"><div class="card-title"><h3 id="infra-share-title">Selección frente al total</h3><span id="infra-share-note">Total ámbito EIEL</span></div><div id="infra-share"></div></article>
+      </div>
+    </section>
+
+    <section class="data-section connectivity-panel" id="infra-connectivity">
+      <header class="panel-heading"><div><p class="eyebrow">Cohesión territorial digital</p><h2>Conectividad digital</h2><p>Cobertura agregada de redes fijas y móviles en los 78 concejos, expresada como porcentaje de hogares cubiertos.</p></div></header>
+      <div class="metric-select-wrap"><label for="connectivity-metric">Indicador</label><select id="connectivity-metric"></select></div>
+      <div class="parish-controls connectivity-sidebar-controls">
+        <details class="filter wide" id="connectivity-filter-municipalities"><summary><span>Municipios</span><strong id="connectivity-filter-summary">78 seleccionados</strong></summary><div class="filter-popover"><input id="connectivity-search" class="filter-search" type="search" placeholder="Buscar municipio"><div class="filter-actions"><button id="connectivity-all" type="button">Todos</button><button id="connectivity-none" type="button">Ninguno</button></div><div class="connectivity-selection check-list municipalities" id="connectivity-municipalities" aria-label="Selección de municipios"></div><div class="filter-done"><button id="connectivity-done" type="button">Hecho</button></div></div></details>
+      </div>
+      <p class="map-note">Clic en un concejo del mapa o de la tabla para seleccionarlo; Ctrl/Cmd/Mayús + clic permite comparar varios.</p>
+      <article id="od-digital-gap" class="od-extra" data-preview aria-labelledby="od-digital-gap-heading" hidden>
+        <header><span class="od-tag">Infraestructuras · Conectividad digital</span><h3 id="od-digital-gap-heading">Hogares sin cobertura digital</h3><p class="od-lead">¿Cuántos hogares se quedan fuera de la cobertura de la tecnología elegida?</p><p class="od-help od-meta"></p></header>
+        <label class="od-sort">Ordenar por <select><option value="count">Número estimado sin cobertura</option><option value="share">Porcentaje sin cobertura</option></select></label>
+        <div class="od-chart-data" aria-live="polite"></div><p class="od-help">En el gráfico se muestran hasta 8 concejos. El detalle incluye toda la selección.</p>
+        <p class="od-help od-description"></p>
+        <details><summary>Ver detalle</summary><div class="od-table-wrap" tabindex="0"><table><thead><tr></tr></thead><tbody></tbody></table></div></details>
+      </article>
+
+      <div class="visual-grid">
+        <article class="map-card"><div class="map-layout"><div class="map-host" id="connectivity-map"></div><div class="legend" id="connectivity-legend"></div></div></article>
+        <article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="connectivity-table-note">78 concejos</span></div><div class="table-scroll"><table id="connectivity-table"></table></div></article>
+      </div>
+      <div class="chart-grid one-column">
+        <article class="chart-card"><div class="card-title"><h3>Selección frente a Asturias</h3><span id="connectivity-comparison-note">Cobertura ponderada por hogares</span></div><div id="connectivity-comparison"></div></article>
+      </div>
+      <div class="note-strip"><strong>Referencia:</strong> 30 de junio de 2025. Población base INE 2024 y hogares base Catastro, enero de 2024. Los porcentajes reflejan hogares cubiertos, no superficie territorial ni calidad efectiva contratada.</div>
+      <p class="source-links">Fuente: <a href="https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/banda-ancha/informacion-cobertura/mapas-cobertura-agregada" target="_blank" rel="noopener noreferrer">SETELECO, mapas de cobertura agregada de banda ancha 2025</a>.</p>
+    </section>
+
+    <section class="data-section methodology" id="infra-methodology">
+      <header class="panel-heading"><div><p class="eyebrow">Trazabilidad</p><h2>Metodología y fuentes</h2><p>Una lectura municipal reproducible de la EIEL, sin confundir ausencia de cobertura con valor cero.</p></div></header>
+      <div class="method-grid">
+        <article><span class="method-period">Fuente</span><h3>EIEL, fase 2025</h3><p>Encuesta de Infraestructura y Equipamientos Locales del Ministerio de Política Territorial y Memoria Democrática. Los ficheros originales se conservan separados de la web.</p></article>
+        <article><span class="method-period">Ámbito</span><h3>74 concejos</h3><p>Avilés, Gijón, Oviedo y Siero quedan fuera del ámbito de este módulo. Se muestran en gris y nunca intervienen en totales, promedios o rankings.</p></article>
+        <article><span class="method-period">Agregación</span><h3>Sin medias de porcentajes</h3><p>Las magnitudes se suman. Los porcentajes y tasas se recalculan sobre la suma de sus numeradores y denominadores.</p></article>
+      </div>
+      <div class="definitions"><h3>Contenido de la primera versión</h3><dl><div><dt>Servicios básicos</dt><dd>Abastecimiento, depósitos, saneamiento y soluciones autónomas.</dd></div><div><dt>Redes y alumbrado</dt><dd>Longitudes por tipo y estado, puntos de luz e intensidad por población.</dd></div><div><dt>Equipamientos locales</dt><dd>Instalaciones deportivas, culturales, parques, edificios municipales, accesibilidad y edificios sin uso.</dd></div></dl></div>
+      <div class="note-strip"><strong>Lectura territorial:</strong> el agregado de referencia se denomina «Total ámbito EIEL — 74 concejos». Los centros sanitarios, educativos y asistenciales se reservarán para Sociedad y se obtendrán de sus registros sectoriales.</div>
+      <p class="source-links">Fuente: <a href="https://mptmd.gob.es/portal/politica-territorial/local/coop_econom_local_estado_fondos_europeos/eiel.html">Ministerio de Política Territorial y Memoria Democrática, EIEL</a>. <span>© Secretaría de Estado de Política Territorial.</span></p>
+    </section>
+  </main>
+
+  <div id="infra-tooltip" class="tooltip" role="status"></div>
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Infraestructuras · <span id="infra-data-version">EIEL 2025</span></span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/js/chart-tooltips.js?v=11.tooltips"></script>
+  <script src="assets/js/map-selection.js?v=12.selection"></script>
+  <script src="assets/data/infraestructuras.js"></script>
+  <script src="assets/data/conectividad.js"></script>
+  <script src="assets/data/mapa.js"></script>
+  <script src="assets/js/comparison-components.js?v=11.c7"></script>
+  <script src="assets/js/map-breaks-mapas.js?v=30-mapas-20261205"></script>
+  <script src="assets/js/infra-brechas.js?v=1"></script>
+  <script src="assets/js/infraestructuras-areas.js?v=1"></script>
+  <script src="assets/js/conectividad-areas.js?v=1"></script>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+<script defer src="assets/js/fichas-indicadores.js?v=30-lectura-1"></script>
+</body>
+</html>
+
+
+

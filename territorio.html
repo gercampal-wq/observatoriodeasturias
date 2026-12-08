@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Geografía, relieve, poblamiento, hidrografía y protección territorial de los 78 concejos de Asturias.">
+  <title>Territorio · Observatorio de Asturias</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <link rel="stylesheet" href="assets/css/lectura-territorial.css?v=1">
+<link rel="stylesheet" href="assets/css/lectura-indicadores.css?v=30-lectura-1">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+  <header class="v6-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row"><span class="v6-section-identity">Territorio</span><nav aria-label="Navegación principal"><a href="index.html">Portada</a><a href="demografia.html">Demografía</a><a class="current" href="territorio.html">Territorio</a><a href="infraestructuras.html">Infraestructuras</a><a href="sector_primario.html">Sector primario y agroalimentario</a><a href="mercado_laboral.html">Mercado laboral</a><a href="economia.html">Economía</a><a href="turismo.html">Turismo</a></nav></div>
+    </div>
+  </header>
+
+  <main class="dashboard territory-dashboard">
+    <section class="page-intro">
+      <p class="eyebrow">Área 01</p>
+      <h1>Territorio</h1>
+      <p>Geografía, relieve, poblamiento municipal y parroquial, hidrografía y protección territorial de Asturias.</p>
+    </section>
+
+    <section class="filters contextual-filters" aria-label="Filtros de Territorio">
+      <div class="filter-heading"><div><strong>Filtros</strong><span id="territory-filter-note">Se aplican al mapa, la tabla, los gráficos y la exportación</span></div><div class="territory-filter-tools"><button id="territory-export" class="text-button" type="button">Exportar CSV</button><button id="territory-reset" class="text-button" type="button">Restablecer</button></div></div>
+      <div class="filter-grid">
+        <details class="filter wide" id="territory-filter-territories"><summary><span>Territorio</span><strong id="territory-territories-summary">78 seleccionados</strong></summary><div class="filter-popover"><input id="territory-search" class="filter-search" type="search" placeholder="Buscar concejo"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button><button type="button" data-action="done">Aplicar</button></div><div class="check-list municipalities" id="territory-territories-list"></div></div></details>
+        <details class="filter" id="territory-filter-period"><summary><span>Periodo</span><strong id="territory-period-summary">Último disponible</strong></summary><div class="filter-popover"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button><button type="button" data-action="done">Aplicar</button></div><div class="check-list" id="territory-period-list"></div></div></details>
+        <details class="filter wide" id="territory-filter-category" hidden><summary><span id="territory-category-label">Categoría</span><strong id="territory-category-summary">Todas</strong></summary><div class="filter-popover"><div class="filter-actions"><button type="button" data-action="all">Todas</button><button type="button" data-action="none">Ninguna</button><button type="button" data-action="done">Aplicar</button></div><div class="check-list" id="territory-category-list"></div></div></details>
+        <label class="primary-select territory-measure" id="territory-measure-wrap" hidden><span>Medida</span><select id="territory-measure"></select></label>
+      </div>
+      <p class="map-note">El mapa y la tabla muestran el último periodo seleccionado. La evolución conserva todos los periodos elegidos. Clic en un concejo para seleccionarlo; Ctrl/Cmd/Mayús + clic para comparar varios.</p>
+    </section>
+
+    <nav class="section-tabs" id="territory-tabs" aria-label="Subapartados de Territorio">
+      <button class="active" data-view="geography" type="button">Geografía y relieve</button>
+      <button data-view="settlement" type="button">Poblamiento y organización territorial</button>
+      <button data-view="water" type="button">Hidrografía y costa</button>
+      <button data-view="cover" type="button">Cubierta y protección</button>
+      <button data-methodology type="button">Metodología</button>
+    </nav>
+
+    <section class="data-section active" id="territory-municipal-panel">
+      <header class="panel-heading"><div><p class="eyebrow" id="territory-kicker">Base territorial</p><h2 id="territory-title">Geografía y relieve</h2><p id="territory-description">Superficie municipal y parroquial, altitud y pendiente de Asturias.</p></div></header>
+      <div class="metric-select-wrap"><label for="territory-indicator">Indicador</label><select id="territory-indicator"></select></div>
+      <div class="primary-kpis territory-kpis" id="territory-kpis"></div>
+      <div id="od-territory-jump" class="od-territory-jump"><strong>Escala: concejos</strong><button id="od-to-parishes" type="button">Ver superficie de parroquias</button></div>
+      <article id="od-surface-density" class="od-extra" data-preview aria-labelledby="od-surface-heading" hidden>
+        <header><span class="od-tag">Territorio · Concejos</span><h3 id="od-surface-heading">Superficie y densidad de población</h3><p class="od-lead">¿Qué concejos tienen más habitantes por km² para una superficie similar?</p><p class="od-help od-meta"></p></header>
+        <div class="od-graphic"></div>
+        <div class="od-metadata"><span class="od-key">Selección</span><span class="od-key" style="--od-key-color:#a7bfbb">Resto de concejos</span></div>
+        <p class="od-focus" aria-live="polite"></p>
+        <p class="od-help">Densidad = población a 1 de enero dividida por la superficie oficial del concejo. El eje vertical comprime los valores altos (escala logarítmica ajustada para incluir el cero). Fuentes: <a href="https://sig.asturias.es/servicios/rest/services/UnidadesAdministrativas/MapServer/2">SITPA, superficie municipal</a> e <a href="https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&amp;cid=1254736176992&amp;menu=ultiDatos&amp;idp=1254735572981">INE, Censo anual de población</a>.</p>
+        <details><summary>Ver datos de superficie y densidad</summary><div class="od-table-wrap" tabindex="0"><table><thead><tr><th scope="col">Concejo</th><th scope="col">Superficie (km²)</th><th scope="col">Densidad (hab./km²)</th></tr></thead><tbody></tbody></table></div></details>
+      </article>
+
+
+      <div class="visual-grid">
+        <article class="map-card"><div class="card-title"><h3 id="territory-map-title">Mapa municipal</h3><span id="territory-map-period"></span></div><div class="map-layout"><div class="map-host" id="territory-map"></div><div class="legend" id="territory-legend"></div></div></article>
+        <article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="territory-table-unit"></span></div><div class="table-scroll"><table id="territory-table"></table></div></article>
+      </div>
+
+      <div class="labor-summary-grid territory-summary-grid">
+        <article class="chart-card" id="territory-donut-card"><div class="card-title"><h3>Selección frente al total de Asturias</h3><span id="territory-donut-note"></span></div><div id="territory-donut"></div></article>
+        <article class="chart-card" id="territory-category-card"><div class="card-title"><h3>Distribución por categorías</h3><span>Selección / Asturias</span></div><div class="territory-bars-scroll" id="territory-category-bars"></div></article>
+      </div>
+
+      <div class="chart-grid territory-trend-grid" id="territory-trend-grid" hidden>
+        <article class="chart-card"><div class="card-title"><h3 id="territory-trend-title">Evolución</h3><span id="territory-trend-note"></span></div><div class="chart-scroll" id="territory-trend"></div></article>
+        <article class="table-card"><div class="card-title"><h3>Detalle de la selección</h3><span id="territory-detail-unit"></span></div><div class="table-scroll"><table id="territory-detail-table"></table></div></article>
+      </div>
+
+      <article class="feature-card territory-methodology"><div class="card-title"><h3>Fuente y metodología</h3><span id="territory-data-version">Datos territoriales</span></div><div id="territory-method"></div></article>
+    </section>
+
+    <section class="data-section parish-panel parish-widget" id="territory-parish-panel" data-parish-widget data-metric="surface">
+      <header class="panel-heading"><div><p class="eyebrow">Escala: parroquias estadísticas</p><h2>Superficie parroquial</h2><p>Extensión de las 857 parroquias estadísticas de Asturias según SADEI.</p></div><button class="text-button" id="parish-back" type="button">Volver a indicadores municipales</button></header>
+      <div class="parish-controls">
+        <label><span>Concejo</span><select data-role="municipality"><option value="">Todos los concejos</option></select></label>
+        <label><span>Buscar parroquia</span><input data-role="search" type="search" placeholder="Nombre de parroquia"></label>
+      </div>
+      <div class="primary-kpis territory-kpis" data-role="kpis"></div>
+      <div class="parish-layout">
+        <article class="table-card"><div class="card-title"><h3>Parroquias estadísticas</h3><span data-role="table-note">857 parroquias</span></div><div class="table-scroll"><table data-role="table"></table></div></article>
+        <article class="chart-card"><div class="card-title"><h3 data-role="ranking-title">Superficie parroquial</h3><span>25 valores mayores</span></div><div class="territory-bars-scroll" data-role="ranking"></div></article>
+      </div>
+      <div class="note-strip"><strong>Precaución de lectura:</strong> son entidades colectivas con delimitación estadística y no constituyen deslinde oficial. Dos espacios de Castrillón y Langreo no están adscritos a entidad colectiva; sus 13,497 km² no se incluyen en el total parroquial.</div>
+      <p class="source-links">Fuente: <a href="https://www.sadei.es/sadei/Resources/PX/Databases/01/02/04/01020404.xlsx" target="_blank" rel="noopener noreferrer">SADEI, superficie de las unidades territoriales</a>.</p>
+    </section>
+  </main>
+
+  <dialog id="territory-method-dialog" class="method-dialog"><form method="dialog"><button class="dialog-close" aria-label="Cerrar">×</button><div id="territory-method-content"></div><button class="dialog-ok">Cerrar</button></form></dialog>
+
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Territorio · Datos oficiales</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/js/chart-tooltips.js?v=11.tooltips"></script>
+  <script src="assets/js/map-selection.js?v=12.selection"></script>
+  <script src="assets/js/comparison-components.js?v=11.shared"></script>
+  <script src="assets/data/territorio.js"></script>
+  <script src="assets/data/parroquias.js"></script>
+  <script src="assets/data/mapa.js"></script>
+  <script src="assets/js/map-breaks-mapas.js?v=30-mapas-20261205"></script>
+  <script src="assets/js/territorio-lectura.js?v=1"></script>
+  <script src="assets/js/territorio-areas.js?v=1"></script>
+  <script src="assets/js/parroquias.js?v=15"></script>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+<script defer src="assets/js/fichas-indicadores.js?v=30-lectura-1"></script>
+</body>
+</html>
+
+
+

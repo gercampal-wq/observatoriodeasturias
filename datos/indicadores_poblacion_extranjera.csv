@@ -1,0 +1,2575 @@
+cod_ine,municipio,periodo,sexo,pct_poblacion_extranjera
+33001,Allande,2023,Hombres,2.34
+33001,Allande,2024,Hombres,2.61
+33001,Allande,2025,Hombres,2.14
+33001,Allande,2026,Hombres,2.74
+33001,Allande,2023,Mujeres,4.44
+33001,Allande,2024,Mujeres,4.71
+33001,Allande,2025,Mujeres,4.35
+33001,Allande,2026,Mujeres,5.23
+33001,Allande,2002,Total,0.38
+33001,Allande,2003,Total,0.48
+33001,Allande,2004,Total,0.66
+33001,Allande,2005,Total,1.17
+33001,Allande,2006,Total,1.28
+33001,Allande,2007,Total,1.94
+33001,Allande,2008,Total,2.14
+33001,Allande,2009,Total,1.98
+33001,Allande,2010,Total,2.31
+33001,Allande,2011,Total,3.19
+33001,Allande,2012,Total,3.25
+33001,Allande,2013,Total,3.28
+33001,Allande,2014,Total,3.28
+33001,Allande,2015,Total,3.01
+33001,Allande,2016,Total,2.6
+33001,Allande,2017,Total,2.81
+33001,Allande,2018,Total,2.83
+33001,Allande,2019,Total,2.31
+33001,Allande,2020,Total,2.23
+33001,Allande,2021,Total,3.02
+33001,Allande,2022,Total,2.92
+33001,Allande,2023,Total,3.41
+33001,Allande,2024,Total,3.66
+33001,Allande,2025,Total,3.25
+33001,Allande,2026,Total,4.0
+33002,Aller,2023,Hombres,2.35
+33002,Aller,2024,Hombres,2.72
+33002,Aller,2025,Hombres,3.82
+33002,Aller,2026,Hombres,5.3
+33002,Aller,2023,Mujeres,3.14
+33002,Aller,2024,Mujeres,3.75
+33002,Aller,2025,Mujeres,4.64
+33002,Aller,2026,Mujeres,6.15
+33002,Aller,2002,Total,0.62
+33002,Aller,2003,Total,0.69
+33002,Aller,2004,Total,1.01
+33002,Aller,2005,Total,1.09
+33002,Aller,2006,Total,1.21
+33002,Aller,2007,Total,1.44
+33002,Aller,2008,Total,1.84
+33002,Aller,2009,Total,1.9
+33002,Aller,2010,Total,1.93
+33002,Aller,2011,Total,1.76
+33002,Aller,2012,Total,1.82
+33002,Aller,2013,Total,1.86
+33002,Aller,2014,Total,1.94
+33002,Aller,2015,Total,1.84
+33002,Aller,2016,Total,1.79
+33002,Aller,2017,Total,1.92
+33002,Aller,2018,Total,2.08
+33002,Aller,2019,Total,1.97
+33002,Aller,2020,Total,2.12
+33002,Aller,2021,Total,2.38
+33002,Aller,2022,Total,2.5
+33002,Aller,2023,Total,2.75
+33002,Aller,2024,Total,3.24
+33002,Aller,2025,Total,4.24
+33002,Aller,2026,Total,5.73
+33003,Amieva,2023,Hombres,2.07
+33003,Amieva,2024,Hombres,2.38
+33003,Amieva,2025,Hombres,3.3
+33003,Amieva,2026,Hombres,3.05
+33003,Amieva,2023,Mujeres,4.56
+33003,Amieva,2024,Mujeres,5.99
+33003,Amieva,2025,Mujeres,5.81
+33003,Amieva,2026,Mujeres,6.5
+33003,Amieva,2002,Total,0.11
+33003,Amieva,2003,Total,0.23
+33003,Amieva,2004,Total,0.23
+33003,Amieva,2005,Total,0.35
+33003,Amieva,2006,Total,0.24
+33003,Amieva,2007,Total,0.47
+33003,Amieva,2008,Total,0.6
+33003,Amieva,2009,Total,0.61
+33003,Amieva,2010,Total,0.75
+33003,Amieva,2011,Total,0.87
+33003,Amieva,2012,Total,1.37
+33003,Amieva,2013,Total,1.55
+33003,Amieva,2014,Total,0.92
+33003,Amieva,2015,Total,0.96
+33003,Amieva,2016,Total,0.7
+33003,Amieva,2017,Total,1.57
+33003,Amieva,2018,Total,1.48
+33003,Amieva,2019,Total,1.21
+33003,Amieva,2020,Total,0.96
+33003,Amieva,2021,Total,1.79
+33003,Amieva,2022,Total,2.99
+33003,Amieva,2023,Total,3.16
+33003,Amieva,2024,Total,3.98
+33003,Amieva,2025,Total,4.4
+33003,Amieva,2026,Total,4.53
+33004,Avilés,2023,Hombres,4.86
+33004,Avilés,2024,Hombres,5.53
+33004,Avilés,2025,Hombres,6.95
+33004,Avilés,2026,Hombres,8.18
+33004,Avilés,2023,Mujeres,5.02
+33004,Avilés,2024,Mujeres,5.71
+33004,Avilés,2025,Mujeres,6.52
+33004,Avilés,2026,Mujeres,7.5
+33004,Avilés,2002,Total,0.83
+33004,Avilés,2003,Total,1.18
+33004,Avilés,2004,Total,1.38
+33004,Avilés,2005,Total,1.66
+33004,Avilés,2006,Total,1.87
+33004,Avilés,2007,Total,2.31
+33004,Avilés,2008,Total,2.84
+33004,Avilés,2009,Total,3.86
+33004,Avilés,2010,Total,4.2
+33004,Avilés,2011,Total,4.23
+33004,Avilés,2012,Total,4.32
+33004,Avilés,2013,Total,4.17
+33004,Avilés,2014,Total,3.68
+33004,Avilés,2015,Total,3.45
+33004,Avilés,2016,Total,3.46
+33004,Avilés,2017,Total,3.39
+33004,Avilés,2018,Total,3.42
+33004,Avilés,2019,Total,3.62
+33004,Avilés,2020,Total,4.03
+33004,Avilés,2021,Total,4.19
+33004,Avilés,2022,Total,4.14
+33004,Avilés,2023,Total,4.94
+33004,Avilés,2024,Total,5.63
+33004,Avilés,2025,Total,6.72
+33004,Avilés,2026,Total,7.82
+33005,Belmonte de Miranda,2023,Hombres,1.21
+33005,Belmonte de Miranda,2024,Hombres,1.47
+33005,Belmonte de Miranda,2025,Hombres,2.42
+33005,Belmonte de Miranda,2026,Hombres,3.27
+33005,Belmonte de Miranda,2023,Mujeres,3.37
+33005,Belmonte de Miranda,2024,Mujeres,3.7
+33005,Belmonte de Miranda,2025,Mujeres,3.38
+33005,Belmonte de Miranda,2026,Mujeres,4.47
+33005,Belmonte de Miranda,2002,Total,0.18
+33005,Belmonte de Miranda,2003,Total,0.29
+33005,Belmonte de Miranda,2004,Total,0.39
+33005,Belmonte de Miranda,2005,Total,0.79
+33005,Belmonte de Miranda,2006,Total,0.97
+33005,Belmonte de Miranda,2007,Total,1.32
+33005,Belmonte de Miranda,2008,Total,2.48
+33005,Belmonte de Miranda,2009,Total,2.32
+33005,Belmonte de Miranda,2010,Total,2.4
+33005,Belmonte de Miranda,2011,Total,2.04
+33005,Belmonte de Miranda,2012,Total,2.3
+33005,Belmonte de Miranda,2013,Total,2.51
+33005,Belmonte de Miranda,2014,Total,2.36
+33005,Belmonte de Miranda,2015,Total,2.44
+33005,Belmonte de Miranda,2016,Total,2.5
+33005,Belmonte de Miranda,2017,Total,2.57
+33005,Belmonte de Miranda,2018,Total,1.64
+33005,Belmonte de Miranda,2019,Total,1.41
+33005,Belmonte de Miranda,2020,Total,1.67
+33005,Belmonte de Miranda,2021,Total,1.81
+33005,Belmonte de Miranda,2022,Total,2.04
+33005,Belmonte de Miranda,2023,Total,2.22
+33005,Belmonte de Miranda,2024,Total,2.51
+33005,Belmonte de Miranda,2025,Total,2.86
+33005,Belmonte de Miranda,2026,Total,3.82
+33006,Bimenes,2023,Hombres,3.3
+33006,Bimenes,2024,Hombres,4.07
+33006,Bimenes,2025,Hombres,4.1
+33006,Bimenes,2026,Hombres,4.63
+33006,Bimenes,2023,Mujeres,3.42
+33006,Bimenes,2024,Mujeres,4.18
+33006,Bimenes,2025,Mujeres,6.4
+33006,Bimenes,2026,Mujeres,5.75
+33006,Bimenes,2002,Total,0.58
+33006,Bimenes,2003,Total,1.2
+33006,Bimenes,2004,Total,0.91
+33006,Bimenes,2005,Total,1.08
+33006,Bimenes,2006,Total,0.89
+33006,Bimenes,2007,Total,1.4
+33006,Bimenes,2008,Total,1.47
+33006,Bimenes,2009,Total,1.81
+33006,Bimenes,2010,Total,1.85
+33006,Bimenes,2011,Total,2.42
+33006,Bimenes,2012,Total,2.55
+33006,Bimenes,2013,Total,2.15
+33006,Bimenes,2014,Total,2.31
+33006,Bimenes,2015,Total,2.43
+33006,Bimenes,2016,Total,2.69
+33006,Bimenes,2017,Total,2.53
+33006,Bimenes,2018,Total,2.18
+33006,Bimenes,2019,Total,2.56
+33006,Bimenes,2020,Total,2.5
+33006,Bimenes,2021,Total,2.66
+33006,Bimenes,2022,Total,3.41
+33006,Bimenes,2023,Total,3.36
+33006,Bimenes,2024,Total,4.13
+33006,Bimenes,2025,Total,5.27
+33006,Bimenes,2026,Total,5.2
+33007,Boal,2023,Hombres,0.55
+33007,Boal,2024,Hombres,0.85
+33007,Boal,2025,Hombres,1.97
+33007,Boal,2026,Hombres,2.56
+33007,Boal,2023,Mujeres,1.3
+33007,Boal,2024,Mujeres,1.19
+33007,Boal,2025,Mujeres,2.72
+33007,Boal,2026,Mujeres,2.47
+33007,Boal,2002,Total,0.79
+33007,Boal,2003,Total,1.46
+33007,Boal,2004,Total,0.71
+33007,Boal,2005,Total,0.5
+33007,Boal,2006,Total,0.66
+33007,Boal,2007,Total,1.0
+33007,Boal,2008,Total,1.23
+33007,Boal,2009,Total,1.67
+33007,Boal,2010,Total,1.61
+33007,Boal,2011,Total,1.66
+33007,Boal,2012,Total,1.38
+33007,Boal,2013,Total,1.35
+33007,Boal,2014,Total,0.94
+33007,Boal,2015,Total,0.96
+33007,Boal,2016,Total,0.55
+33007,Boal,2017,Total,0.76
+33007,Boal,2018,Total,1.21
+33007,Boal,2019,Total,1.53
+33007,Boal,2020,Total,1.01
+33007,Boal,2021,Total,0.96
+33007,Boal,2022,Total,0.83
+33007,Boal,2023,Total,0.92
+33007,Boal,2024,Total,1.01
+33007,Boal,2025,Total,2.33
+33007,Boal,2026,Total,2.51
+33008,Cabrales,2023,Hombres,5.06
+33008,Cabrales,2024,Hombres,5.07
+33008,Cabrales,2025,Hombres,5.85
+33008,Cabrales,2026,Hombres,8.26
+33008,Cabrales,2023,Mujeres,7.64
+33008,Cabrales,2024,Mujeres,8.55
+33008,Cabrales,2025,Mujeres,8.51
+33008,Cabrales,2026,Mujeres,9.75
+33008,Cabrales,2002,Total,1.06
+33008,Cabrales,2003,Total,1.5
+33008,Cabrales,2004,Total,1.96
+33008,Cabrales,2005,Total,2.18
+33008,Cabrales,2006,Total,2.35
+33008,Cabrales,2007,Total,2.25
+33008,Cabrales,2008,Total,2.91
+33008,Cabrales,2009,Total,3.58
+33008,Cabrales,2010,Total,4.53
+33008,Cabrales,2011,Total,4.63
+33008,Cabrales,2012,Total,5.01
+33008,Cabrales,2013,Total,4.95
+33008,Cabrales,2014,Total,3.72
+33008,Cabrales,2015,Total,3.53
+33008,Cabrales,2016,Total,3.64
+33008,Cabrales,2017,Total,4.83
+33008,Cabrales,2018,Total,4.65
+33008,Cabrales,2019,Total,4.59
+33008,Cabrales,2020,Total,5.26
+33008,Cabrales,2021,Total,5.36
+33008,Cabrales,2022,Total,4.51
+33008,Cabrales,2023,Total,6.34
+33008,Cabrales,2024,Total,6.8
+33008,Cabrales,2025,Total,7.15
+33008,Cabrales,2026,Total,8.98
+33009,Cabranes,2023,Hombres,6.93
+33009,Cabranes,2024,Hombres,8.48
+33009,Cabranes,2025,Hombres,8.89
+33009,Cabranes,2026,Hombres,9.74
+33009,Cabranes,2023,Mujeres,8.09
+33009,Cabranes,2024,Mujeres,9.43
+33009,Cabranes,2025,Mujeres,10.85
+33009,Cabranes,2026,Mujeres,12.04
+33009,Cabranes,2002,Total,0.68
+33009,Cabranes,2003,Total,1.05
+33009,Cabranes,2004,Total,2.1
+33009,Cabranes,2005,Total,2.01
+33009,Cabranes,2006,Total,2.21
+33009,Cabranes,2007,Total,3.28
+33009,Cabranes,2008,Total,3.96
+33009,Cabranes,2009,Total,3.91
+33009,Cabranes,2010,Total,3.98
+33009,Cabranes,2011,Total,4.54
+33009,Cabranes,2012,Total,4.56
+33009,Cabranes,2013,Total,6.11
+33009,Cabranes,2014,Total,5.77
+33009,Cabranes,2015,Total,5.87
+33009,Cabranes,2016,Total,5.51
+33009,Cabranes,2017,Total,6.05
+33009,Cabranes,2018,Total,6.28
+33009,Cabranes,2019,Total,6.58
+33009,Cabranes,2020,Total,7.85
+33009,Cabranes,2021,Total,7.29
+33009,Cabranes,2022,Total,7.82
+33009,Cabranes,2023,Total,7.5
+33009,Cabranes,2024,Total,8.95
+33009,Cabranes,2025,Total,9.86
+33009,Cabranes,2026,Total,10.9
+33010,Candamo,2023,Hombres,2.01
+33010,Candamo,2024,Hombres,1.83
+33010,Candamo,2025,Hombres,1.82
+33010,Candamo,2026,Hombres,2.23
+33010,Candamo,2023,Mujeres,3.03
+33010,Candamo,2024,Mujeres,3.2
+33010,Candamo,2025,Mujeres,3.0
+33010,Candamo,2026,Mujeres,3.51
+33010,Candamo,2002,Total,0.52
+33010,Candamo,2003,Total,0.41
+33010,Candamo,2004,Total,0.46
+33010,Candamo,2005,Total,0.6
+33010,Candamo,2006,Total,0.78
+33010,Candamo,2007,Total,0.81
+33010,Candamo,2008,Total,1.04
+33010,Candamo,2009,Total,1.1
+33010,Candamo,2010,Total,1.25
+33010,Candamo,2011,Total,1.84
+33010,Candamo,2012,Total,2.07
+33010,Candamo,2013,Total,2.0
+33010,Candamo,2014,Total,2.37
+33010,Candamo,2015,Total,1.65
+33010,Candamo,2016,Total,2.15
+33010,Candamo,2017,Total,2.12
+33010,Candamo,2018,Total,2.07
+33010,Candamo,2019,Total,2.11
+33010,Candamo,2020,Total,2.59
+33010,Candamo,2021,Total,2.39
+33010,Candamo,2022,Total,1.96
+33010,Candamo,2023,Total,2.53
+33010,Candamo,2024,Total,2.53
+33010,Candamo,2025,Total,2.42
+33010,Candamo,2026,Total,2.88
+33011,Cangas del Narcea,2023,Hombres,2.64
+33011,Cangas del Narcea,2024,Hombres,3.0
+33011,Cangas del Narcea,2025,Hombres,3.41
+33011,Cangas del Narcea,2026,Hombres,4.09
+33011,Cangas del Narcea,2023,Mujeres,3.67
+33011,Cangas del Narcea,2024,Mujeres,4.03
+33011,Cangas del Narcea,2025,Mujeres,4.66
+33011,Cangas del Narcea,2026,Mujeres,5.34
+33011,Cangas del Narcea,2002,Total,0.77
+33011,Cangas del Narcea,2003,Total,1.0
+33011,Cangas del Narcea,2004,Total,1.07
+33011,Cangas del Narcea,2005,Total,1.45
+33011,Cangas del Narcea,2006,Total,1.53
+33011,Cangas del Narcea,2007,Total,1.71
+33011,Cangas del Narcea,2008,Total,2.05
+33011,Cangas del Narcea,2009,Total,2.48
+33011,Cangas del Narcea,2010,Total,2.84
+33011,Cangas del Narcea,2011,Total,3.24
+33011,Cangas del Narcea,2012,Total,3.61
+33011,Cangas del Narcea,2013,Total,3.66
+33011,Cangas del Narcea,2014,Total,3.64
+33011,Cangas del Narcea,2015,Total,3.72
+33011,Cangas del Narcea,2016,Total,3.44
+33011,Cangas del Narcea,2017,Total,3.17
+33011,Cangas del Narcea,2018,Total,2.8
+33011,Cangas del Narcea,2019,Total,2.77
+33011,Cangas del Narcea,2020,Total,2.91
+33011,Cangas del Narcea,2021,Total,2.61
+33011,Cangas del Narcea,2022,Total,2.81
+33011,Cangas del Narcea,2023,Total,3.17
+33011,Cangas del Narcea,2024,Total,3.53
+33011,Cangas del Narcea,2025,Total,4.06
+33011,Cangas del Narcea,2026,Total,4.73
+33012,Cangas de Onís,2023,Hombres,7.23
+33012,Cangas de Onís,2024,Hombres,7.98
+33012,Cangas de Onís,2025,Hombres,8.58
+33012,Cangas de Onís,2026,Hombres,11.08
+33012,Cangas de Onís,2023,Mujeres,7.41
+33012,Cangas de Onís,2024,Mujeres,8.14
+33012,Cangas de Onís,2025,Mujeres,9.57
+33012,Cangas de Onís,2026,Mujeres,10.24
+33012,Cangas de Onís,2002,Total,1.31
+33012,Cangas de Onís,2003,Total,1.82
+33012,Cangas de Onís,2004,Total,2.77
+33012,Cangas de Onís,2005,Total,3.62
+33012,Cangas de Onís,2006,Total,3.69
+33012,Cangas de Onís,2007,Total,4.26
+33012,Cangas de Onís,2008,Total,6.11
+33012,Cangas de Onís,2009,Total,7.29
+33012,Cangas de Onís,2010,Total,7.59
+33012,Cangas de Onís,2011,Total,8.08
+33012,Cangas de Onís,2012,Total,9.05
+33012,Cangas de Onís,2013,Total,8.98
+33012,Cangas de Onís,2014,Total,8.54
+33012,Cangas de Onís,2015,Total,7.09
+33012,Cangas de Onís,2016,Total,6.14
+33012,Cangas de Onís,2017,Total,5.99
+33012,Cangas de Onís,2018,Total,5.73
+33012,Cangas de Onís,2019,Total,5.42
+33012,Cangas de Onís,2020,Total,6.22
+33012,Cangas de Onís,2021,Total,6.04
+33012,Cangas de Onís,2022,Total,6.31
+33012,Cangas de Onís,2023,Total,7.32
+33012,Cangas de Onís,2024,Total,8.06
+33012,Cangas de Onís,2025,Total,9.1
+33012,Cangas de Onís,2026,Total,10.65
+33013,Caravia,2023,Hombres,1.15
+33013,Caravia,2024,Hombres,1.55
+33013,Caravia,2025,Hombres,1.95
+33013,Caravia,2026,Hombres,2.03
+33013,Caravia,2023,Mujeres,3.36
+33013,Caravia,2024,Mujeres,2.56
+33013,Caravia,2025,Mujeres,2.6
+33013,Caravia,2026,Mujeres,3.62
+33013,Caravia,2002,Total,0.35
+33013,Caravia,2003,Total,0.52
+33013,Caravia,2004,Total,1.06
+33013,Caravia,2005,Total,0.54
+33013,Caravia,2006,Total,0.18
+33013,Caravia,2007,Total,0.87
+33013,Caravia,2008,Total,1.75
+33013,Caravia,2009,Total,1.12
+33013,Caravia,2010,Total,2.63
+33013,Caravia,2011,Total,1.92
+33013,Caravia,2012,Total,1.15
+33013,Caravia,2013,Total,0.99
+33013,Caravia,2014,Total,0.59
+33013,Caravia,2015,Total,0.6
+33013,Caravia,2016,Total,0.61
+33013,Caravia,2017,Total,0.85
+33013,Caravia,2018,Total,1.05
+33013,Caravia,2019,Total,1.05
+33013,Caravia,2020,Total,1.71
+33013,Caravia,2021,Total,1.38
+33013,Caravia,2022,Total,1.77
+33013,Caravia,2023,Total,2.2
+33013,Caravia,2024,Total,2.03
+33013,Caravia,2025,Total,2.26
+33013,Caravia,2026,Total,2.78
+33014,Carreño,2023,Hombres,2.96
+33014,Carreño,2024,Hombres,3.61
+33014,Carreño,2025,Hombres,3.93
+33014,Carreño,2026,Hombres,4.3
+33014,Carreño,2023,Mujeres,3.85
+33014,Carreño,2024,Mujeres,4.33
+33014,Carreño,2025,Mujeres,4.13
+33014,Carreño,2026,Mujeres,4.33
+33014,Carreño,2002,Total,0.69
+33014,Carreño,2003,Total,0.82
+33014,Carreño,2004,Total,1.01
+33014,Carreño,2005,Total,1.43
+33014,Carreño,2006,Total,1.5
+33014,Carreño,2007,Total,1.92
+33014,Carreño,2008,Total,2.17
+33014,Carreño,2009,Total,2.31
+33014,Carreño,2010,Total,2.51
+33014,Carreño,2011,Total,2.64
+33014,Carreño,2012,Total,2.9
+33014,Carreño,2013,Total,2.5
+33014,Carreño,2014,Total,2.33
+33014,Carreño,2015,Total,2.37
+33014,Carreño,2016,Total,2.42
+33014,Carreño,2017,Total,2.58
+33014,Carreño,2018,Total,2.59
+33014,Carreño,2019,Total,2.52
+33014,Carreño,2020,Total,2.78
+33014,Carreño,2021,Total,3.15
+33014,Carreño,2022,Total,3.35
+33014,Carreño,2023,Total,3.42
+33014,Carreño,2024,Total,3.98
+33014,Carreño,2025,Total,4.03
+33014,Carreño,2026,Total,4.32
+33015,Caso,2023,Hombres,2.74
+33015,Caso,2024,Hombres,2.67
+33015,Caso,2025,Hombres,3.37
+33015,Caso,2026,Hombres,3.77
+33015,Caso,2023,Mujeres,4.24
+33015,Caso,2024,Mujeres,5.17
+33015,Caso,2025,Mujeres,5.88
+33015,Caso,2026,Mujeres,6.78
+33015,Caso,2002,Total,0.5
+33015,Caso,2003,Total,0.41
+33015,Caso,2004,Total,0.9
+33015,Caso,2005,Total,1.2
+33015,Caso,2006,Total,1.38
+33015,Caso,2007,Total,1.65
+33015,Caso,2008,Total,1.99
+33015,Caso,2009,Total,1.55
+33015,Caso,2010,Total,1.84
+33015,Caso,2011,Total,2.01
+33015,Caso,2012,Total,1.56
+33015,Caso,2013,Total,1.2
+33015,Caso,2014,Total,1.0
+33015,Caso,2015,Total,1.5
+33015,Caso,2016,Total,1.42
+33015,Caso,2017,Total,1.84
+33015,Caso,2018,Total,1.42
+33015,Caso,2019,Total,1.33
+33015,Caso,2020,Total,2.06
+33015,Caso,2021,Total,2.08
+33015,Caso,2022,Total,2.7
+33015,Caso,2023,Total,3.38
+33015,Caso,2024,Total,3.72
+33015,Caso,2025,Total,4.43
+33015,Caso,2026,Total,5.03
+33016,Castrillón,2023,Hombres,2.03
+33016,Castrillón,2024,Hombres,2.46
+33016,Castrillón,2025,Hombres,2.49
+33016,Castrillón,2026,Hombres,2.88
+33016,Castrillón,2023,Mujeres,2.83
+33016,Castrillón,2024,Mujeres,3.01
+33016,Castrillón,2025,Mujeres,3.22
+33016,Castrillón,2026,Mujeres,3.67
+33016,Castrillón,2002,Total,0.79
+33016,Castrillón,2003,Total,1.04
+33016,Castrillón,2004,Total,1.16
+33016,Castrillón,2005,Total,1.41
+33016,Castrillón,2006,Total,1.47
+33016,Castrillón,2007,Total,1.5
+33016,Castrillón,2008,Total,1.82
+33016,Castrillón,2009,Total,2.2
+33016,Castrillón,2010,Total,2.28
+33016,Castrillón,2011,Total,2.21
+33016,Castrillón,2012,Total,2.2
+33016,Castrillón,2013,Total,2.18
+33016,Castrillón,2014,Total,2.09
+33016,Castrillón,2015,Total,1.98
+33016,Castrillón,2016,Total,1.85
+33016,Castrillón,2017,Total,1.74
+33016,Castrillón,2018,Total,1.89
+33016,Castrillón,2019,Total,1.96
+33016,Castrillón,2020,Total,2.15
+33016,Castrillón,2021,Total,2.24
+33016,Castrillón,2022,Total,2.26
+33016,Castrillón,2023,Total,2.44
+33016,Castrillón,2024,Total,2.74
+33016,Castrillón,2025,Total,2.87
+33016,Castrillón,2026,Total,3.29
+33017,Castropol,2023,Hombres,2.87
+33017,Castropol,2024,Hombres,2.72
+33017,Castropol,2025,Hombres,2.92
+33017,Castropol,2026,Hombres,3.41
+33017,Castropol,2023,Mujeres,2.73
+33017,Castropol,2024,Mujeres,2.94
+33017,Castropol,2025,Mujeres,3.07
+33017,Castropol,2026,Mujeres,3.31
+33017,Castropol,2002,Total,0.26
+33017,Castropol,2003,Total,0.49
+33017,Castropol,2004,Total,0.74
+33017,Castropol,2005,Total,0.78
+33017,Castropol,2006,Total,0.66
+33017,Castropol,2007,Total,0.79
+33017,Castropol,2008,Total,0.85
+33017,Castropol,2009,Total,1.17
+33017,Castropol,2010,Total,1.42
+33017,Castropol,2011,Total,1.65
+33017,Castropol,2012,Total,1.45
+33017,Castropol,2013,Total,1.79
+33017,Castropol,2014,Total,1.84
+33017,Castropol,2015,Total,1.68
+33017,Castropol,2016,Total,1.37
+33017,Castropol,2017,Total,1.54
+33017,Castropol,2018,Total,1.79
+33017,Castropol,2019,Total,1.97
+33017,Castropol,2020,Total,2.03
+33017,Castropol,2021,Total,2.25
+33017,Castropol,2022,Total,2.22
+33017,Castropol,2023,Total,2.8
+33017,Castropol,2024,Total,2.83
+33017,Castropol,2025,Total,3.0
+33017,Castropol,2026,Total,3.36
+33018,Coaña,2023,Hombres,2.34
+33018,Coaña,2024,Hombres,2.69
+33018,Coaña,2025,Hombres,2.83
+33018,Coaña,2026,Hombres,3.21
+33018,Coaña,2023,Mujeres,2.8
+33018,Coaña,2024,Mujeres,2.86
+33018,Coaña,2025,Mujeres,3.44
+33018,Coaña,2026,Mujeres,3.8
+33018,Coaña,2002,Total,0.85
+33018,Coaña,2003,Total,0.98
+33018,Coaña,2004,Total,1.14
+33018,Coaña,2005,Total,1.22
+33018,Coaña,2006,Total,1.23
+33018,Coaña,2007,Total,1.32
+33018,Coaña,2008,Total,2.11
+33018,Coaña,2009,Total,2.5
+33018,Coaña,2010,Total,2.63
+33018,Coaña,2011,Total,2.47
+33018,Coaña,2012,Total,2.6
+33018,Coaña,2013,Total,2.76
+33018,Coaña,2014,Total,2.76
+33018,Coaña,2015,Total,2.46
+33018,Coaña,2016,Total,2.03
+33018,Coaña,2017,Total,1.98
+33018,Coaña,2018,Total,2.04
+33018,Coaña,2019,Total,2.17
+33018,Coaña,2020,Total,2.12
+33018,Coaña,2021,Total,2.02
+33018,Coaña,2022,Total,1.95
+33018,Coaña,2023,Total,2.58
+33018,Coaña,2024,Total,2.77
+33018,Coaña,2025,Total,3.14
+33018,Coaña,2026,Total,3.51
+33019,Colunga,2023,Hombres,4.85
+33019,Colunga,2024,Hombres,5.2
+33019,Colunga,2025,Hombres,5.29
+33019,Colunga,2026,Hombres,5.97
+33019,Colunga,2023,Mujeres,5.39
+33019,Colunga,2024,Mujeres,4.86
+33019,Colunga,2025,Mujeres,5.0
+33019,Colunga,2026,Mujeres,5.33
+33019,Colunga,2002,Total,0.67
+33019,Colunga,2003,Total,0.72
+33019,Colunga,2004,Total,0.94
+33019,Colunga,2005,Total,1.26
+33019,Colunga,2006,Total,1.56
+33019,Colunga,2007,Total,2.25
+33019,Colunga,2008,Total,2.75
+33019,Colunga,2009,Total,2.99
+33019,Colunga,2010,Total,2.67
+33019,Colunga,2011,Total,3.32
+33019,Colunga,2012,Total,3.49
+33019,Colunga,2013,Total,4.16
+33019,Colunga,2014,Total,3.47
+33019,Colunga,2015,Total,3.33
+33019,Colunga,2016,Total,3.81
+33019,Colunga,2017,Total,3.87
+33019,Colunga,2018,Total,3.42
+33019,Colunga,2019,Total,3.78
+33019,Colunga,2020,Total,4.09
+33019,Colunga,2021,Total,4.02
+33019,Colunga,2022,Total,4.38
+33019,Colunga,2023,Total,5.13
+33019,Colunga,2024,Total,5.03
+33019,Colunga,2025,Total,5.15
+33019,Colunga,2026,Total,5.65
+33020,Corvera de Asturias,2023,Hombres,2.89
+33020,Corvera de Asturias,2024,Hombres,3.52
+33020,Corvera de Asturias,2025,Hombres,4.24
+33020,Corvera de Asturias,2026,Hombres,5.99
+33020,Corvera de Asturias,2023,Mujeres,3.54
+33020,Corvera de Asturias,2024,Mujeres,4.02
+33020,Corvera de Asturias,2025,Mujeres,4.93
+33020,Corvera de Asturias,2026,Mujeres,5.97
+33020,Corvera de Asturias,2002,Total,0.78
+33020,Corvera de Asturias,2003,Total,1.03
+33020,Corvera de Asturias,2004,Total,1.04
+33020,Corvera de Asturias,2005,Total,1.33
+33020,Corvera de Asturias,2006,Total,1.53
+33020,Corvera de Asturias,2007,Total,1.73
+33020,Corvera de Asturias,2008,Total,1.81
+33020,Corvera de Asturias,2009,Total,2.12
+33020,Corvera de Asturias,2010,Total,2.45
+33020,Corvera de Asturias,2011,Total,2.64
+33020,Corvera de Asturias,2012,Total,2.72
+33020,Corvera de Asturias,2013,Total,2.63
+33020,Corvera de Asturias,2014,Total,2.45
+33020,Corvera de Asturias,2015,Total,2.46
+33020,Corvera de Asturias,2016,Total,2.15
+33020,Corvera de Asturias,2017,Total,1.91
+33020,Corvera de Asturias,2018,Total,2.19
+33020,Corvera de Asturias,2019,Total,2.14
+33020,Corvera de Asturias,2020,Total,2.49
+33020,Corvera de Asturias,2021,Total,2.57
+33020,Corvera de Asturias,2022,Total,2.8
+33020,Corvera de Asturias,2023,Total,3.22
+33020,Corvera de Asturias,2024,Total,3.77
+33020,Corvera de Asturias,2025,Total,4.59
+33020,Corvera de Asturias,2026,Total,5.98
+33021,Cudillero,2023,Hombres,4.03
+33021,Cudillero,2024,Hombres,3.96
+33021,Cudillero,2025,Hombres,4.56
+33021,Cudillero,2026,Hombres,5.43
+33021,Cudillero,2023,Mujeres,3.72
+33021,Cudillero,2024,Mujeres,3.89
+33021,Cudillero,2025,Mujeres,4.43
+33021,Cudillero,2026,Mujeres,5.11
+33021,Cudillero,2002,Total,0.48
+33021,Cudillero,2003,Total,0.77
+33021,Cudillero,2004,Total,1.0
+33021,Cudillero,2005,Total,1.41
+33021,Cudillero,2006,Total,1.75
+33021,Cudillero,2007,Total,1.93
+33021,Cudillero,2008,Total,2.92
+33021,Cudillero,2009,Total,3.26
+33021,Cudillero,2010,Total,3.61
+33021,Cudillero,2011,Total,4.07
+33021,Cudillero,2012,Total,4.18
+33021,Cudillero,2013,Total,3.99
+33021,Cudillero,2014,Total,3.65
+33021,Cudillero,2015,Total,3.34
+33021,Cudillero,2016,Total,2.99
+33021,Cudillero,2017,Total,2.99
+33021,Cudillero,2018,Total,2.93
+33021,Cudillero,2019,Total,2.75
+33021,Cudillero,2020,Total,3.25
+33021,Cudillero,2021,Total,3.06
+33021,Cudillero,2022,Total,2.92
+33021,Cudillero,2023,Total,3.87
+33021,Cudillero,2024,Total,3.92
+33021,Cudillero,2025,Total,4.49
+33021,Cudillero,2026,Total,5.27
+33022,Degaña,2023,Hombres,2.18
+33022,Degaña,2024,Hombres,1.27
+33022,Degaña,2025,Hombres,1.27
+33022,Degaña,2026,Hombres,1.56
+33022,Degaña,2023,Mujeres,4.57
+33022,Degaña,2024,Mujeres,4.16
+33022,Degaña,2025,Mujeres,5.35
+33022,Degaña,2026,Mujeres,5.54
+33022,Degaña,2002,Total,1.35
+33022,Degaña,2003,Total,1.72
+33022,Degaña,2004,Total,0.78
+33022,Degaña,2005,Total,0.74
+33022,Degaña,2006,Total,0.98
+33022,Degaña,2007,Total,1.55
+33022,Degaña,2008,Total,2.28
+33022,Degaña,2009,Total,2.03
+33022,Degaña,2010,Total,2.53
+33022,Degaña,2011,Total,3.67
+33022,Degaña,2012,Total,4.15
+33022,Degaña,2013,Total,2.95
+33022,Degaña,2014,Total,2.34
+33022,Degaña,2015,Total,1.66
+33022,Degaña,2016,Total,1.73
+33022,Degaña,2017,Total,1.53
+33022,Degaña,2018,Total,1.58
+33022,Degaña,2019,Total,1.85
+33022,Degaña,2020,Total,2.16
+33022,Degaña,2021,Total,2.11
+33022,Degaña,2022,Total,2.07
+33022,Degaña,2023,Total,3.35
+33022,Degaña,2024,Total,2.7
+33022,Degaña,2025,Total,3.26
+33022,Degaña,2026,Total,3.49
+33023,"Franco, El",2023,Hombres,2.02
+33023,"Franco, El",2024,Hombres,1.97
+33023,"Franco, El",2025,Hombres,2.68
+33023,"Franco, El",2026,Hombres,3.15
+33023,"Franco, El",2023,Mujeres,2.55
+33023,"Franco, El",2024,Mujeres,2.96
+33023,"Franco, El",2025,Mujeres,2.93
+33023,"Franco, El",2026,Mujeres,3.96
+33023,"Franco, El",2002,Total,0.84
+33023,"Franco, El",2003,Total,1.08
+33023,"Franco, El",2004,Total,1.07
+33023,"Franco, El",2005,Total,0.98
+33023,"Franco, El",2006,Total,1.13
+33023,"Franco, El",2007,Total,1.07
+33023,"Franco, El",2008,Total,2.33
+33023,"Franco, El",2009,Total,3.14
+33023,"Franco, El",2010,Total,3.31
+33023,"Franco, El",2011,Total,2.91
+33023,"Franco, El",2012,Total,2.79
+33023,"Franco, El",2013,Total,2.75
+33023,"Franco, El",2014,Total,2.18
+33023,"Franco, El",2015,Total,1.68
+33023,"Franco, El",2016,Total,1.62
+33023,"Franco, El",2017,Total,1.54
+33023,"Franco, El",2018,Total,1.59
+33023,"Franco, El",2019,Total,1.69
+33023,"Franco, El",2020,Total,1.7
+33023,"Franco, El",2021,Total,1.88
+33023,"Franco, El",2022,Total,1.77
+33023,"Franco, El",2023,Total,2.29
+33023,"Franco, El",2024,Total,2.48
+33023,"Franco, El",2025,Total,2.81
+33023,"Franco, El",2026,Total,3.57
+33024,Gijón,2023,Hombres,6.56
+33024,Gijón,2024,Hombres,7.24
+33024,Gijón,2025,Hombres,8.04
+33024,Gijón,2026,Hombres,8.9
+33024,Gijón,2023,Mujeres,6.42
+33024,Gijón,2024,Mujeres,7.0
+33024,Gijón,2025,Mujeres,7.63
+33024,Gijón,2026,Mujeres,8.24
+33024,Gijón,2002,Total,1.76
+33024,Gijón,2003,Total,2.34
+33024,Gijón,2004,Total,2.58
+33024,Gijón,2005,Total,2.98
+33024,Gijón,2006,Total,3.0
+33024,Gijón,2007,Total,3.31
+33024,Gijón,2008,Total,4.2
+33024,Gijón,2009,Total,4.72
+33024,Gijón,2010,Total,4.79
+33024,Gijón,2011,Total,5.1
+33024,Gijón,2012,Total,5.22
+33024,Gijón,2013,Total,4.72
+33024,Gijón,2014,Total,4.81
+33024,Gijón,2015,Total,4.46
+33024,Gijón,2016,Total,4.46
+33024,Gijón,2017,Total,4.32
+33024,Gijón,2018,Total,4.54
+33024,Gijón,2019,Total,4.8
+33024,Gijón,2020,Total,5.27
+33024,Gijón,2021,Total,5.28
+33024,Gijón,2022,Total,5.44
+33024,Gijón,2023,Total,6.48
+33024,Gijón,2024,Total,7.11
+33024,Gijón,2025,Total,7.82
+33024,Gijón,2026,Total,8.55
+33025,Gozón,2023,Hombres,2.39
+33025,Gozón,2024,Hombres,3.01
+33025,Gozón,2025,Hombres,4.07
+33025,Gozón,2026,Hombres,3.52
+33025,Gozón,2023,Mujeres,2.84
+33025,Gozón,2024,Mujeres,3.2
+33025,Gozón,2025,Mujeres,3.18
+33025,Gozón,2026,Mujeres,3.32
+33025,Gozón,2002,Total,0.48
+33025,Gozón,2003,Total,0.61
+33025,Gozón,2004,Total,0.86
+33025,Gozón,2005,Total,1.08
+33025,Gozón,2006,Total,1.4
+33025,Gozón,2007,Total,1.6
+33025,Gozón,2008,Total,1.93
+33025,Gozón,2009,Total,2.22
+33025,Gozón,2010,Total,2.27
+33025,Gozón,2011,Total,2.65
+33025,Gozón,2012,Total,2.7
+33025,Gozón,2013,Total,2.64
+33025,Gozón,2014,Total,2.04
+33025,Gozón,2015,Total,1.99
+33025,Gozón,2016,Total,2.19
+33025,Gozón,2017,Total,1.93
+33025,Gozón,2018,Total,2.2
+33025,Gozón,2019,Total,2.21
+33025,Gozón,2020,Total,2.3
+33025,Gozón,2021,Total,2.38
+33025,Gozón,2022,Total,2.42
+33025,Gozón,2023,Total,2.62
+33025,Gozón,2024,Total,3.11
+33025,Gozón,2025,Total,3.62
+33025,Gozón,2026,Total,3.42
+33026,Grado,2023,Hombres,5.84
+33026,Grado,2024,Hombres,6.56
+33026,Grado,2025,Hombres,7.04
+33026,Grado,2026,Hombres,7.12
+33026,Grado,2023,Mujeres,6.06
+33026,Grado,2024,Mujeres,7.06
+33026,Grado,2025,Mujeres,7.56
+33026,Grado,2026,Mujeres,8.57
+33026,Grado,2002,Total,0.79
+33026,Grado,2003,Total,1.06
+33026,Grado,2004,Total,1.19
+33026,Grado,2005,Total,1.8
+33026,Grado,2006,Total,2.05
+33026,Grado,2007,Total,2.62
+33026,Grado,2008,Total,3.86
+33026,Grado,2009,Total,4.6
+33026,Grado,2010,Total,4.74
+33026,Grado,2011,Total,4.42
+33026,Grado,2012,Total,4.79
+33026,Grado,2013,Total,4.66
+33026,Grado,2014,Total,4.59
+33026,Grado,2015,Total,4.18
+33026,Grado,2016,Total,4.17
+33026,Grado,2017,Total,4.06
+33026,Grado,2018,Total,4.13
+33026,Grado,2019,Total,4.38
+33026,Grado,2020,Total,4.93
+33026,Grado,2021,Total,5.29
+33026,Grado,2022,Total,5.11
+33026,Grado,2023,Total,5.96
+33026,Grado,2024,Total,6.82
+33026,Grado,2025,Total,7.31
+33026,Grado,2026,Total,7.87
+33027,Grandas de Salime,2023,Hombres,1.27
+33027,Grandas de Salime,2024,Hombres,3.47
+33027,Grandas de Salime,2025,Hombres,4.98
+33027,Grandas de Salime,2026,Hombres,6.27
+33027,Grandas de Salime,2023,Mujeres,4.29
+33027,Grandas de Salime,2024,Mujeres,6.35
+33027,Grandas de Salime,2025,Mujeres,7.95
+33027,Grandas de Salime,2026,Mujeres,9.01
+33027,Grandas de Salime,2002,Total,0.62
+33027,Grandas de Salime,2003,Total,0.49
+33027,Grandas de Salime,2004,Total,0.41
+33027,Grandas de Salime,2005,Total,0.51
+33027,Grandas de Salime,2006,Total,0.69
+33027,Grandas de Salime,2007,Total,0.9
+33027,Grandas de Salime,2008,Total,1.63
+33027,Grandas de Salime,2009,Total,2.33
+33027,Grandas de Salime,2010,Total,1.83
+33027,Grandas de Salime,2011,Total,2.17
+33027,Grandas de Salime,2012,Total,2.2
+33027,Grandas de Salime,2013,Total,1.85
+33027,Grandas de Salime,2014,Total,1.59
+33027,Grandas de Salime,2015,Total,1.29
+33027,Grandas de Salime,2016,Total,1.33
+33027,Grandas de Salime,2017,Total,1.49
+33027,Grandas de Salime,2018,Total,1.64
+33027,Grandas de Salime,2019,Total,2.51
+33027,Grandas de Salime,2020,Total,4.29
+33027,Grandas de Salime,2021,Total,3.16
+33027,Grandas de Salime,2022,Total,2.45
+33027,Grandas de Salime,2023,Total,2.74
+33027,Grandas de Salime,2024,Total,4.86
+33027,Grandas de Salime,2025,Total,6.39
+33027,Grandas de Salime,2026,Total,7.56
+33028,Ibias,2023,Hombres,1.24
+33028,Ibias,2024,Hombres,1.92
+33028,Ibias,2025,Hombres,3.23
+33028,Ibias,2026,Hombres,2.81
+33028,Ibias,2023,Mujeres,5.3
+33028,Ibias,2024,Mujeres,4.63
+33028,Ibias,2025,Mujeres,4.96
+33028,Ibias,2026,Mujeres,5.87
+33028,Ibias,2002,Total,0.24
+33028,Ibias,2003,Total,0.59
+33028,Ibias,2004,Total,1.52
+33028,Ibias,2005,Total,1.21
+33028,Ibias,2006,Total,1.95
+33028,Ibias,2007,Total,1.84
+33028,Ibias,2008,Total,1.61
+33028,Ibias,2009,Total,2.16
+33028,Ibias,2010,Total,2.77
+33028,Ibias,2011,Total,2.89
+33028,Ibias,2012,Total,3.67
+33028,Ibias,2013,Total,3.48
+33028,Ibias,2014,Total,3.03
+33028,Ibias,2015,Total,3.19
+33028,Ibias,2016,Total,3.05
+33028,Ibias,2017,Total,2.13
+33028,Ibias,2018,Total,2.23
+33028,Ibias,2019,Total,2.32
+33028,Ibias,2020,Total,1.99
+33028,Ibias,2021,Total,2.71
+33028,Ibias,2022,Total,3.04
+33028,Ibias,2023,Total,2.95
+33028,Ibias,2024,Total,3.09
+33028,Ibias,2025,Total,3.97
+33028,Ibias,2026,Total,4.13
+33029,Illano,2023,Hombres,4.03
+33029,Illano,2024,Hombres,4.0
+33029,Illano,2025,Hombres,4.9
+33029,Illano,2026,Hombres,6.9
+33029,Illano,2023,Mujeres,2.16
+33029,Illano,2024,Mujeres,2.88
+33029,Illano,2025,Mujeres,3.7
+33029,Illano,2026,Mujeres,4.55
+33029,Illano,2002,Total,0.0
+33029,Illano,2003,Total,0.0
+33029,Illano,2004,Total,0.17
+33029,Illano,2005,Total,0.54
+33029,Illano,2006,Total,0.38
+33029,Illano,2007,Total,0.39
+33029,Illano,2008,Total,0.4
+33029,Illano,2009,Total,0.62
+33029,Illano,2010,Total,0.65
+33029,Illano,2011,Total,0.68
+33029,Illano,2012,Total,0.91
+33029,Illano,2013,Total,0.96
+33029,Illano,2014,Total,0.98
+33029,Illano,2015,Total,0.51
+33029,Illano,2016,Total,0.27
+33029,Illano,2017,Total,0.56
+33029,Illano,2018,Total,0.85
+33029,Illano,2019,Total,1.73
+33029,Illano,2020,Total,3.9
+33029,Illano,2021,Total,4.06
+33029,Illano,2022,Total,4.59
+33029,Illano,2023,Total,3.12
+33029,Illano,2024,Total,3.46
+33029,Illano,2025,Total,4.32
+33029,Illano,2026,Total,5.78
+33030,Illas,2023,Hombres,1.3
+33030,Illas,2024,Hombres,2.08
+33030,Illas,2025,Hombres,2.6
+33030,Illas,2026,Hombres,2.79
+33030,Illas,2023,Mujeres,1.53
+33030,Illas,2024,Mujeres,1.19
+33030,Illas,2025,Mujeres,1.57
+33030,Illas,2026,Mujeres,1.94
+33030,Illas,2002,Total,0.36
+33030,Illas,2003,Total,0.18
+33030,Illas,2004,Total,0.19
+33030,Illas,2005,Total,0.48
+33030,Illas,2006,Total,0.59
+33030,Illas,2007,Total,0.79
+33030,Illas,2008,Total,0.88
+33030,Illas,2009,Total,0.99
+33030,Illas,2010,Total,0.9
+33030,Illas,2011,Total,0.88
+33030,Illas,2012,Total,1.45
+33030,Illas,2013,Total,1.62
+33030,Illas,2014,Total,1.44
+33030,Illas,2015,Total,1.17
+33030,Illas,2016,Total,1.56
+33030,Illas,2017,Total,1.08
+33030,Illas,2018,Total,1.08
+33030,Illas,2019,Total,1.18
+33030,Illas,2020,Total,1.27
+33030,Illas,2021,Total,1.24
+33030,Illas,2022,Total,1.51
+33030,Illas,2023,Total,1.41
+33030,Illas,2024,Total,1.64
+33030,Illas,2025,Total,2.1
+33030,Illas,2026,Total,2.37
+33031,Langreo,2023,Hombres,3.36
+33031,Langreo,2024,Hombres,4.38
+33031,Langreo,2025,Hombres,5.79
+33031,Langreo,2026,Hombres,7.63
+33031,Langreo,2023,Mujeres,3.36
+33031,Langreo,2024,Mujeres,4.54
+33031,Langreo,2025,Mujeres,5.86
+33031,Langreo,2026,Mujeres,7.65
+33031,Langreo,2002,Total,1.0
+33031,Langreo,2003,Total,1.24
+33031,Langreo,2004,Total,1.38
+33031,Langreo,2005,Total,1.6
+33031,Langreo,2006,Total,1.77
+33031,Langreo,2007,Total,1.74
+33031,Langreo,2008,Total,2.13
+33031,Langreo,2009,Total,2.76
+33031,Langreo,2010,Total,2.95
+33031,Langreo,2011,Total,3.03
+33031,Langreo,2012,Total,3.04
+33031,Langreo,2013,Total,3.01
+33031,Langreo,2014,Total,2.6
+33031,Langreo,2015,Total,2.41
+33031,Langreo,2016,Total,2.37
+33031,Langreo,2017,Total,2.23
+33031,Langreo,2018,Total,2.31
+33031,Langreo,2019,Total,2.39
+33031,Langreo,2020,Total,2.64
+33031,Langreo,2021,Total,2.74
+33031,Langreo,2022,Total,2.8
+33031,Langreo,2023,Total,3.36
+33031,Langreo,2024,Total,4.47
+33031,Langreo,2025,Total,5.82
+33031,Langreo,2026,Total,7.64
+33032,Laviana,2023,Hombres,2.02
+33032,Laviana,2024,Hombres,2.33
+33032,Laviana,2025,Hombres,2.72
+33032,Laviana,2026,Hombres,3.48
+33032,Laviana,2023,Mujeres,2.75
+33032,Laviana,2024,Mujeres,2.75
+33032,Laviana,2025,Mujeres,3.43
+33032,Laviana,2026,Mujeres,4.28
+33032,Laviana,2002,Total,0.51
+33032,Laviana,2003,Total,0.77
+33032,Laviana,2004,Total,1.01
+33032,Laviana,2005,Total,1.43
+33032,Laviana,2006,Total,1.65
+33032,Laviana,2007,Total,1.85
+33032,Laviana,2008,Total,2.01
+33032,Laviana,2009,Total,2.24
+33032,Laviana,2010,Total,2.26
+33032,Laviana,2011,Total,2.28
+33032,Laviana,2012,Total,2.21
+33032,Laviana,2013,Total,1.97
+33032,Laviana,2014,Total,1.81
+33032,Laviana,2015,Total,1.72
+33032,Laviana,2016,Total,1.75
+33032,Laviana,2017,Total,1.69
+33032,Laviana,2018,Total,1.79
+33032,Laviana,2019,Total,1.76
+33032,Laviana,2020,Total,1.96
+33032,Laviana,2021,Total,2.02
+33032,Laviana,2022,Total,1.96
+33032,Laviana,2023,Total,2.4
+33032,Laviana,2024,Total,2.55
+33032,Laviana,2025,Total,3.09
+33032,Laviana,2026,Total,3.9
+33033,Lena,2023,Hombres,3.34
+33033,Lena,2024,Hombres,3.79
+33033,Lena,2025,Hombres,4.5
+33033,Lena,2026,Hombres,5.67
+33033,Lena,2023,Mujeres,2.98
+33033,Lena,2024,Mujeres,3.66
+33033,Lena,2025,Mujeres,4.47
+33033,Lena,2026,Mujeres,5.86
+33033,Lena,2002,Total,1.25
+33033,Lena,2003,Total,1.83
+33033,Lena,2004,Total,2.09
+33033,Lena,2005,Total,2.53
+33033,Lena,2006,Total,2.89
+33033,Lena,2007,Total,3.47
+33033,Lena,2008,Total,4.21
+33033,Lena,2009,Total,4.53
+33033,Lena,2010,Total,4.74
+33033,Lena,2011,Total,4.5
+33033,Lena,2012,Total,4.61
+33033,Lena,2013,Total,4.68
+33033,Lena,2014,Total,3.95
+33033,Lena,2015,Total,3.44
+33033,Lena,2016,Total,3.04
+33033,Lena,2017,Total,3.09
+33033,Lena,2018,Total,3.11
+33033,Lena,2019,Total,2.95
+33033,Lena,2020,Total,2.74
+33033,Lena,2021,Total,2.69
+33033,Lena,2022,Total,2.75
+33033,Lena,2023,Total,3.15
+33033,Lena,2024,Total,3.72
+33033,Lena,2025,Total,4.49
+33033,Lena,2026,Total,5.77
+33034,Valdés,2023,Hombres,2.78
+33034,Valdés,2024,Hombres,3.62
+33034,Valdés,2025,Hombres,3.69
+33034,Valdés,2026,Hombres,4.34
+33034,Valdés,2023,Mujeres,3.2
+33034,Valdés,2024,Mujeres,3.64
+33034,Valdés,2025,Mujeres,4.03
+33034,Valdés,2026,Mujeres,4.81
+33034,Valdés,2002,Total,0.53
+33034,Valdés,2003,Total,0.66
+33034,Valdés,2004,Total,0.74
+33034,Valdés,2005,Total,0.83
+33034,Valdés,2006,Total,1.23
+33034,Valdés,2007,Total,1.32
+33034,Valdés,2008,Total,2.06
+33034,Valdés,2009,Total,2.62
+33034,Valdés,2010,Total,3.01
+33034,Valdés,2011,Total,3.32
+33034,Valdés,2012,Total,3.42
+33034,Valdés,2013,Total,3.57
+33034,Valdés,2014,Total,3.18
+33034,Valdés,2015,Total,2.82
+33034,Valdés,2016,Total,2.77
+33034,Valdés,2017,Total,2.45
+33034,Valdés,2018,Total,2.29
+33034,Valdés,2019,Total,2.47
+33034,Valdés,2020,Total,2.67
+33034,Valdés,2021,Total,2.61
+33034,Valdés,2022,Total,2.6
+33034,Valdés,2023,Total,2.99
+33034,Valdés,2024,Total,3.63
+33034,Valdés,2025,Total,3.87
+33034,Valdés,2026,Total,4.58
+33035,Llanera,2023,Hombres,3.43
+33035,Llanera,2024,Hombres,3.91
+33035,Llanera,2025,Hombres,4.47
+33035,Llanera,2026,Hombres,6.35
+33035,Llanera,2023,Mujeres,3.95
+33035,Llanera,2024,Mujeres,4.32
+33035,Llanera,2025,Mujeres,5.12
+33035,Llanera,2026,Mujeres,5.66
+33035,Llanera,2002,Total,1.62
+33035,Llanera,2003,Total,1.91
+33035,Llanera,2004,Total,2.11
+33035,Llanera,2005,Total,2.57
+33035,Llanera,2006,Total,2.63
+33035,Llanera,2007,Total,2.82
+33035,Llanera,2008,Total,3.31
+33035,Llanera,2009,Total,3.56
+33035,Llanera,2010,Total,3.71
+33035,Llanera,2011,Total,3.95
+33035,Llanera,2012,Total,3.95
+33035,Llanera,2013,Total,3.78
+33035,Llanera,2014,Total,3.1
+33035,Llanera,2015,Total,2.74
+33035,Llanera,2016,Total,2.75
+33035,Llanera,2017,Total,2.51
+33035,Llanera,2018,Total,2.43
+33035,Llanera,2019,Total,2.81
+33035,Llanera,2020,Total,3.02
+33035,Llanera,2021,Total,3.17
+33035,Llanera,2022,Total,3.07
+33035,Llanera,2023,Total,3.69
+33035,Llanera,2024,Total,4.12
+33035,Llanera,2025,Total,4.8
+33035,Llanera,2026,Total,6.0
+33036,Llanes,2023,Hombres,5.18
+33036,Llanes,2024,Hombres,6.21
+33036,Llanes,2025,Hombres,6.72
+33036,Llanes,2026,Hombres,7.25
+33036,Llanes,2023,Mujeres,5.93
+33036,Llanes,2024,Mujeres,6.85
+33036,Llanes,2025,Mujeres,7.31
+33036,Llanes,2026,Mujeres,7.81
+33036,Llanes,2002,Total,1.27
+33036,Llanes,2003,Total,1.68
+33036,Llanes,2004,Total,1.94
+33036,Llanes,2005,Total,2.45
+33036,Llanes,2006,Total,2.63
+33036,Llanes,2007,Total,3.32
+33036,Llanes,2008,Total,4.34
+33036,Llanes,2009,Total,4.67
+33036,Llanes,2010,Total,4.78
+33036,Llanes,2011,Total,5.16
+33036,Llanes,2012,Total,5.34
+33036,Llanes,2013,Total,4.77
+33036,Llanes,2014,Total,4.35
+33036,Llanes,2015,Total,4.02
+33036,Llanes,2016,Total,3.97
+33036,Llanes,2017,Total,3.95
+33036,Llanes,2018,Total,4.02
+33036,Llanes,2019,Total,4.6
+33036,Llanes,2020,Total,4.76
+33036,Llanes,2021,Total,4.69
+33036,Llanes,2022,Total,4.58
+33036,Llanes,2023,Total,5.56
+33036,Llanes,2024,Total,6.54
+33036,Llanes,2025,Total,7.02
+33036,Llanes,2026,Total,7.54
+33037,Mieres,2023,Hombres,2.65
+33037,Mieres,2024,Hombres,3.08
+33037,Mieres,2025,Hombres,4.15
+33037,Mieres,2026,Hombres,5.73
+33037,Mieres,2023,Mujeres,2.89
+33037,Mieres,2024,Mujeres,3.57
+33037,Mieres,2025,Mujeres,4.64
+33037,Mieres,2026,Mujeres,6.22
+33037,Mieres,2002,Total,0.56
+33037,Mieres,2003,Total,0.34
+33037,Mieres,2004,Total,0.19
+33037,Mieres,2005,Total,0.59
+33037,Mieres,2006,Total,1.87
+33037,Mieres,2007,Total,2.18
+33037,Mieres,2008,Total,2.54
+33037,Mieres,2009,Total,2.9
+33037,Mieres,2010,Total,3.19
+33037,Mieres,2011,Total,2.93
+33037,Mieres,2012,Total,2.88
+33037,Mieres,2013,Total,2.81
+33037,Mieres,2014,Total,2.6
+33037,Mieres,2015,Total,2.49
+33037,Mieres,2016,Total,2.39
+33037,Mieres,2017,Total,2.3
+33037,Mieres,2018,Total,2.34
+33037,Mieres,2019,Total,2.29
+33037,Mieres,2020,Total,2.42
+33037,Mieres,2021,Total,2.37
+33037,Mieres,2022,Total,2.39
+33037,Mieres,2023,Total,2.78
+33037,Mieres,2024,Total,3.34
+33037,Mieres,2025,Total,4.4
+33037,Mieres,2026,Total,5.99
+33038,Morcín,2023,Hombres,2.58
+33038,Morcín,2024,Hombres,3.51
+33038,Morcín,2025,Hombres,3.7
+33038,Morcín,2026,Hombres,3.77
+33038,Morcín,2023,Mujeres,3.8
+33038,Morcín,2024,Mujeres,4.7
+33038,Morcín,2025,Mujeres,5.1
+33038,Morcín,2026,Mujeres,5.6
+33038,Morcín,2002,Total,1.16
+33038,Morcín,2003,Total,1.61
+33038,Morcín,2004,Total,1.75
+33038,Morcín,2005,Total,1.72
+33038,Morcín,2006,Total,1.73
+33038,Morcín,2007,Total,1.7
+33038,Morcín,2008,Total,1.65
+33038,Morcín,2009,Total,2.09
+33038,Morcín,2010,Total,2.02
+33038,Morcín,2011,Total,2.23
+33038,Morcín,2012,Total,2.58
+33038,Morcín,2013,Total,2.66
+33038,Morcín,2014,Total,2.67
+33038,Morcín,2015,Total,2.69
+33038,Morcín,2016,Total,2.66
+33038,Morcín,2017,Total,2.66
+33038,Morcín,2018,Total,2.66
+33038,Morcín,2019,Total,2.58
+33038,Morcín,2020,Total,2.74
+33038,Morcín,2021,Total,2.87
+33038,Morcín,2022,Total,3.05
+33038,Morcín,2023,Total,3.19
+33038,Morcín,2024,Total,4.1
+33038,Morcín,2025,Total,4.39
+33038,Morcín,2026,Total,4.67
+33039,Muros de Nalón,2023,Hombres,3.69
+33039,Muros de Nalón,2024,Hombres,3.84
+33039,Muros de Nalón,2025,Hombres,4.12
+33039,Muros de Nalón,2026,Hombres,4.29
+33039,Muros de Nalón,2023,Mujeres,3.48
+33039,Muros de Nalón,2024,Mujeres,3.48
+33039,Muros de Nalón,2025,Mujeres,3.68
+33039,Muros de Nalón,2026,Mujeres,4.89
+33039,Muros de Nalón,2002,Total,0.05
+33039,Muros de Nalón,2003,Total,0.1
+33039,Muros de Nalón,2004,Total,0.43
+33039,Muros de Nalón,2005,Total,0.64
+33039,Muros de Nalón,2006,Total,0.75
+33039,Muros de Nalón,2007,Total,1.31
+33039,Muros de Nalón,2008,Total,1.21
+33039,Muros de Nalón,2009,Total,1.17
+33039,Muros de Nalón,2010,Total,2.25
+33039,Muros de Nalón,2011,Total,2.17
+33039,Muros de Nalón,2012,Total,2.3
+33039,Muros de Nalón,2013,Total,2.38
+33039,Muros de Nalón,2014,Total,1.65
+33039,Muros de Nalón,2015,Total,1.59
+33039,Muros de Nalón,2016,Total,1.77
+33039,Muros de Nalón,2017,Total,1.72
+33039,Muros de Nalón,2018,Total,1.84
+33039,Muros de Nalón,2019,Total,2.14
+33039,Muros de Nalón,2020,Total,2.44
+33039,Muros de Nalón,2021,Total,3.02
+33039,Muros de Nalón,2022,Total,3.21
+33039,Muros de Nalón,2023,Total,3.58
+33039,Muros de Nalón,2024,Total,3.66
+33039,Muros de Nalón,2025,Total,3.89
+33039,Muros de Nalón,2026,Total,4.6
+33040,Nava,2023,Hombres,2.62
+33040,Nava,2024,Hombres,2.93
+33040,Nava,2025,Hombres,3.41
+33040,Nava,2026,Hombres,4.31
+33040,Nava,2023,Mujeres,3.18
+33040,Nava,2024,Mujeres,3.72
+33040,Nava,2025,Mujeres,4.26
+33040,Nava,2026,Mujeres,4.27
+33040,Nava,2002,Total,0.94
+33040,Nava,2003,Total,1.27
+33040,Nava,2004,Total,1.75
+33040,Nava,2005,Total,1.92
+33040,Nava,2006,Total,2.45
+33040,Nava,2007,Total,2.72
+33040,Nava,2008,Total,3.1
+33040,Nava,2009,Total,3.63
+33040,Nava,2010,Total,3.74
+33040,Nava,2011,Total,3.61
+33040,Nava,2012,Total,3.64
+33040,Nava,2013,Total,3.54
+33040,Nava,2014,Total,2.81
+33040,Nava,2015,Total,2.62
+33040,Nava,2016,Total,2.6
+33040,Nava,2017,Total,2.57
+33040,Nava,2018,Total,2.77
+33040,Nava,2019,Total,2.5
+33040,Nava,2020,Total,2.62
+33040,Nava,2021,Total,2.55
+33040,Nava,2022,Total,2.69
+33040,Nava,2023,Total,2.91
+33040,Nava,2024,Total,3.33
+33040,Nava,2025,Total,3.84
+33040,Nava,2026,Total,4.29
+33041,Navia,2023,Hombres,2.89
+33041,Navia,2024,Hombres,3.15
+33041,Navia,2025,Hombres,3.65
+33041,Navia,2026,Hombres,4.38
+33041,Navia,2023,Mujeres,3.65
+33041,Navia,2024,Mujeres,4.49
+33041,Navia,2025,Mujeres,4.53
+33041,Navia,2026,Mujeres,4.5
+33041,Navia,2002,Total,0.49
+33041,Navia,2003,Total,0.98
+33041,Navia,2004,Total,1.16
+33041,Navia,2005,Total,1.67
+33041,Navia,2006,Total,1.92
+33041,Navia,2007,Total,2.15
+33041,Navia,2008,Total,3.07
+33041,Navia,2009,Total,4.65
+33041,Navia,2010,Total,4.7
+33041,Navia,2011,Total,4.55
+33041,Navia,2012,Total,4.8
+33041,Navia,2013,Total,3.67
+33041,Navia,2014,Total,3.29
+33041,Navia,2015,Total,3.22
+33041,Navia,2016,Total,2.77
+33041,Navia,2017,Total,2.78
+33041,Navia,2018,Total,2.96
+33041,Navia,2019,Total,2.89
+33041,Navia,2020,Total,2.88
+33041,Navia,2021,Total,2.78
+33041,Navia,2022,Total,2.92
+33041,Navia,2023,Total,3.28
+33041,Navia,2024,Total,3.85
+33041,Navia,2025,Total,4.1
+33041,Navia,2026,Total,4.44
+33042,Noreña,2023,Hombres,2.68
+33042,Noreña,2024,Hombres,3.07
+33042,Noreña,2025,Hombres,3.67
+33042,Noreña,2026,Hombres,4.71
+33042,Noreña,2023,Mujeres,2.93
+33042,Noreña,2024,Mujeres,3.32
+33042,Noreña,2025,Mujeres,3.81
+33042,Noreña,2026,Mujeres,4.55
+33042,Noreña,2002,Total,1.68
+33042,Noreña,2003,Total,2.2
+33042,Noreña,2004,Total,2.09
+33042,Noreña,2005,Total,2.2
+33042,Noreña,2006,Total,2.67
+33042,Noreña,2007,Total,2.73
+33042,Noreña,2008,Total,2.91
+33042,Noreña,2009,Total,3.21
+33042,Noreña,2010,Total,3.03
+33042,Noreña,2011,Total,2.96
+33042,Noreña,2012,Total,2.91
+33042,Noreña,2013,Total,2.98
+33042,Noreña,2014,Total,2.86
+33042,Noreña,2015,Total,2.57
+33042,Noreña,2016,Total,2.68
+33042,Noreña,2017,Total,2.74
+33042,Noreña,2018,Total,2.84
+33042,Noreña,2019,Total,2.59
+33042,Noreña,2020,Total,2.9
+33042,Noreña,2021,Total,2.95
+33042,Noreña,2022,Total,2.69
+33042,Noreña,2023,Total,2.81
+33042,Noreña,2024,Total,3.2
+33042,Noreña,2025,Total,3.74
+33042,Noreña,2026,Total,4.63
+33043,Onís,2023,Hombres,4.49
+33043,Onís,2024,Hombres,4.18
+33043,Onís,2025,Hombres,4.42
+33043,Onís,2026,Hombres,5.24
+33043,Onís,2023,Mujeres,6.32
+33043,Onís,2024,Mujeres,8.29
+33043,Onís,2025,Mujeres,8.31
+33043,Onís,2026,Mujeres,10.47
+33043,Onís,2002,Total,1.39
+33043,Onís,2003,Total,2.13
+33043,Onís,2004,Total,1.43
+33043,Onís,2005,Total,2.01
+33043,Onís,2006,Total,2.89
+33043,Onís,2007,Total,2.48
+33043,Onís,2008,Total,2.82
+33043,Onís,2009,Total,2.62
+33043,Onís,2010,Total,3.51
+33043,Onís,2011,Total,4.35
+33043,Onís,2012,Total,2.8
+33043,Onís,2013,Total,3.44
+33043,Onís,2014,Total,2.62
+33043,Onís,2015,Total,2.62
+33043,Onís,2016,Total,2.13
+33043,Onís,2017,Total,2.83
+33043,Onís,2018,Total,2.97
+33043,Onís,2019,Total,3.5
+33043,Onís,2020,Total,4.09
+33043,Onís,2021,Total,3.98
+33043,Onís,2022,Total,4.22
+33043,Onís,2023,Total,5.34
+33043,Onís,2024,Total,6.14
+33043,Onís,2025,Total,6.3
+33043,Onís,2026,Total,7.79
+33044,Oviedo,2023,Hombres,7.49
+33044,Oviedo,2024,Hombres,8.44
+33044,Oviedo,2025,Hombres,9.82
+33044,Oviedo,2026,Hombres,10.84
+33044,Oviedo,2023,Mujeres,7.7
+33044,Oviedo,2024,Mujeres,8.6
+33044,Oviedo,2025,Mujeres,9.61
+33044,Oviedo,2026,Mujeres,10.25
+33044,Oviedo,2002,Total,2.41
+33044,Oviedo,2003,Total,3.2
+33044,Oviedo,2004,Total,3.69
+33044,Oviedo,2005,Total,4.29
+33044,Oviedo,2006,Total,5.03
+33044,Oviedo,2007,Total,5.15
+33044,Oviedo,2008,Total,6.26
+33044,Oviedo,2009,Total,6.95
+33044,Oviedo,2010,Total,7.26
+33044,Oviedo,2011,Total,7.25
+33044,Oviedo,2012,Total,7.14
+33044,Oviedo,2013,Total,7.03
+33044,Oviedo,2014,Total,6.35
+33044,Oviedo,2015,Total,5.79
+33044,Oviedo,2016,Total,5.68
+33044,Oviedo,2017,Total,5.55
+33044,Oviedo,2018,Total,5.77
+33044,Oviedo,2019,Total,6.0
+33044,Oviedo,2020,Total,6.59
+33044,Oviedo,2021,Total,6.64
+33044,Oviedo,2022,Total,6.58
+33044,Oviedo,2023,Total,7.61
+33044,Oviedo,2024,Total,8.52
+33044,Oviedo,2025,Total,9.71
+33044,Oviedo,2026,Total,10.53
+33045,Parres,2023,Hombres,5.88
+33045,Parres,2024,Hombres,5.8
+33045,Parres,2025,Hombres,6.39
+33045,Parres,2026,Hombres,7.85
+33045,Parres,2023,Mujeres,6.44
+33045,Parres,2024,Mujeres,6.8
+33045,Parres,2025,Mujeres,7.64
+33045,Parres,2026,Mujeres,8.07
+33045,Parres,2002,Total,1.09
+33045,Parres,2003,Total,1.7
+33045,Parres,2004,Total,2.26
+33045,Parres,2005,Total,2.93
+33045,Parres,2006,Total,4.01
+33045,Parres,2007,Total,4.4
+33045,Parres,2008,Total,5.45
+33045,Parres,2009,Total,6.71
+33045,Parres,2010,Total,6.87
+33045,Parres,2011,Total,6.92
+33045,Parres,2012,Total,6.56
+33045,Parres,2013,Total,6.52
+33045,Parres,2014,Total,6.05
+33045,Parres,2015,Total,5.43
+33045,Parres,2016,Total,5.6
+33045,Parres,2017,Total,5.14
+33045,Parres,2018,Total,5.4
+33045,Parres,2019,Total,5.6
+33045,Parres,2020,Total,6.06
+33045,Parres,2021,Total,6.07
+33045,Parres,2022,Total,5.81
+33045,Parres,2023,Total,6.17
+33045,Parres,2024,Total,6.31
+33045,Parres,2025,Total,7.02
+33045,Parres,2026,Total,7.96
+33046,Peñamellera Alta,2023,Hombres,1.79
+33046,Peñamellera Alta,2024,Hombres,1.85
+33046,Peñamellera Alta,2025,Hombres,1.55
+33046,Peñamellera Alta,2026,Hombres,2.29
+33046,Peñamellera Alta,2023,Mujeres,2.37
+33046,Peñamellera Alta,2024,Mujeres,2.03
+33046,Peñamellera Alta,2025,Mujeres,1.68
+33046,Peñamellera Alta,2026,Mujeres,3.36
+33046,Peñamellera Alta,2002,Total,0.29
+33046,Peñamellera Alta,2003,Total,0.15
+33046,Peñamellera Alta,2004,Total,0.15
+33046,Peñamellera Alta,2005,Total,1.04
+33046,Peñamellera Alta,2006,Total,0.77
+33046,Peñamellera Alta,2007,Total,0.89
+33046,Peñamellera Alta,2008,Total,0.78
+33046,Peñamellera Alta,2009,Total,0.67
+33046,Peñamellera Alta,2010,Total,0.33
+33046,Peñamellera Alta,2011,Total,0.32
+33046,Peñamellera Alta,2012,Total,0.33
+33046,Peñamellera Alta,2013,Total,0.18
+33046,Peñamellera Alta,2014,Total,0.18
+33046,Peñamellera Alta,2015,Total,0.18
+33046,Peñamellera Alta,2016,Total,0.38
+33046,Peñamellera Alta,2017,Total,0.55
+33046,Peñamellera Alta,2018,Total,0.56
+33046,Peñamellera Alta,2019,Total,0.19
+33046,Peñamellera Alta,2020,Total,0.6
+33046,Peñamellera Alta,2021,Total,0.98
+33046,Peñamellera Alta,2022,Total,1.89
+33046,Peñamellera Alta,2023,Total,2.06
+33046,Peñamellera Alta,2024,Total,1.94
+33046,Peñamellera Alta,2025,Total,1.61
+33046,Peñamellera Alta,2026,Total,2.8
+33047,Peñamellera Baja,2023,Hombres,0.83
+33047,Peñamellera Baja,2024,Hombres,1.18
+33047,Peñamellera Baja,2025,Hombres,2.04
+33047,Peñamellera Baja,2026,Hombres,2.7
+33047,Peñamellera Baja,2023,Mujeres,2.43
+33047,Peñamellera Baja,2024,Mujeres,2.18
+33047,Peñamellera Baja,2025,Mujeres,1.97
+33047,Peñamellera Baja,2026,Mujeres,2.64
+33047,Peñamellera Baja,2002,Total,0.39
+33047,Peñamellera Baja,2003,Total,0.4
+33047,Peñamellera Baja,2004,Total,0.79
+33047,Peñamellera Baja,2005,Total,0.95
+33047,Peñamellera Baja,2006,Total,0.97
+33047,Peñamellera Baja,2007,Total,1.34
+33047,Peñamellera Baja,2008,Total,2.27
+33047,Peñamellera Baja,2009,Total,2.73
+33047,Peñamellera Baja,2010,Total,1.89
+33047,Peñamellera Baja,2011,Total,1.82
+33047,Peñamellera Baja,2012,Total,1.9
+33047,Peñamellera Baja,2013,Total,1.5
+33047,Peñamellera Baja,2014,Total,1.38
+33047,Peñamellera Baja,2015,Total,1.32
+33047,Peñamellera Baja,2016,Total,0.96
+33047,Peñamellera Baja,2017,Total,1.43
+33047,Peñamellera Baja,2018,Total,1.44
+33047,Peñamellera Baja,2019,Total,1.47
+33047,Peñamellera Baja,2020,Total,2.04
+33047,Peñamellera Baja,2021,Total,2.01
+33047,Peñamellera Baja,2022,Total,1.63
+33047,Peñamellera Baja,2023,Total,1.64
+33047,Peñamellera Baja,2024,Total,1.68
+33047,Peñamellera Baja,2025,Total,2.01
+33047,Peñamellera Baja,2026,Total,2.67
+33048,Pesoz,2023,Hombres,3.95
+33048,Pesoz,2024,Hombres,4.17
+33048,Pesoz,2025,Hombres,2.78
+33048,Pesoz,2026,Hombres,2.74
+33048,Pesoz,2023,Mujeres,3.17
+33048,Pesoz,2024,Mujeres,6.25
+33048,Pesoz,2025,Mujeres,4.84
+33048,Pesoz,2026,Mujeres,1.64
+33048,Pesoz,2002,Total,1.26
+33048,Pesoz,2003,Total,1.32
+33048,Pesoz,2004,Total,2.71
+33048,Pesoz,2005,Total,4.13
+33048,Pesoz,2006,Total,3.92
+33048,Pesoz,2007,Total,2.54
+33048,Pesoz,2008,Total,3.09
+33048,Pesoz,2009,Total,3.63
+33048,Pesoz,2010,Total,3.26
+33048,Pesoz,2011,Total,3.17
+33048,Pesoz,2012,Total,3.14
+33048,Pesoz,2013,Total,2.73
+33048,Pesoz,2014,Total,2.89
+33048,Pesoz,2015,Total,2.91
+33048,Pesoz,2016,Total,2.94
+33048,Pesoz,2017,Total,2.56
+33048,Pesoz,2018,Total,2.74
+33048,Pesoz,2019,Total,3.4
+33048,Pesoz,2020,Total,2.03
+33048,Pesoz,2021,Total,2.84
+33048,Pesoz,2022,Total,2.17
+33048,Pesoz,2023,Total,3.6
+33048,Pesoz,2024,Total,5.15
+33048,Pesoz,2025,Total,3.73
+33048,Pesoz,2026,Total,2.24
+33049,Piloña,2023,Hombres,4.0
+33049,Piloña,2024,Hombres,4.48
+33049,Piloña,2025,Hombres,4.77
+33049,Piloña,2026,Hombres,5.03
+33049,Piloña,2023,Mujeres,4.75
+33049,Piloña,2024,Mujeres,5.11
+33049,Piloña,2025,Mujeres,5.09
+33049,Piloña,2026,Mujeres,5.74
+33049,Piloña,2002,Total,1.04
+33049,Piloña,2003,Total,1.46
+33049,Piloña,2004,Total,1.55
+33049,Piloña,2005,Total,1.8
+33049,Piloña,2006,Total,1.86
+33049,Piloña,2007,Total,2.17
+33049,Piloña,2008,Total,2.75
+33049,Piloña,2009,Total,2.93
+33049,Piloña,2010,Total,3.13
+33049,Piloña,2011,Total,3.01
+33049,Piloña,2012,Total,3.07
+33049,Piloña,2013,Total,3.16
+33049,Piloña,2014,Total,2.79
+33049,Piloña,2015,Total,2.71
+33049,Piloña,2016,Total,2.75
+33049,Piloña,2017,Total,2.77
+33049,Piloña,2018,Total,2.97
+33049,Piloña,2019,Total,2.98
+33049,Piloña,2020,Total,2.97
+33049,Piloña,2021,Total,3.28
+33049,Piloña,2022,Total,3.57
+33049,Piloña,2023,Total,4.38
+33049,Piloña,2024,Total,4.8
+33049,Piloña,2025,Total,4.93
+33049,Piloña,2026,Total,5.39
+33050,Ponga,2023,Hombres,1.75
+33050,Ponga,2024,Hombres,2.35
+33050,Ponga,2025,Hombres,2.69
+33050,Ponga,2026,Hombres,0.94
+33050,Ponga,2023,Mujeres,4.62
+33050,Ponga,2024,Mujeres,5.51
+33050,Ponga,2025,Mujeres,6.3
+33050,Ponga,2026,Mujeres,4.02
+33050,Ponga,2002,Total,0.14
+33050,Ponga,2003,Total,0.42
+33050,Ponga,2004,Total,0.43
+33050,Ponga,2005,Total,0.57
+33050,Ponga,2006,Total,0.43
+33050,Ponga,2007,Total,0.58
+33050,Ponga,2008,Total,0.44
+33050,Ponga,2009,Total,0.88
+33050,Ponga,2010,Total,1.03
+33050,Ponga,2011,Total,1.02
+33050,Ponga,2012,Total,1.02
+33050,Ponga,2013,Total,0.88
+33050,Ponga,2014,Total,0.9
+33050,Ponga,2015,Total,1.22
+33050,Ponga,2016,Total,1.24
+33050,Ponga,2017,Total,0.96
+33050,Ponga,2018,Total,0.67
+33050,Ponga,2019,Total,0.34
+33050,Ponga,2020,Total,0.17
+33050,Ponga,2021,Total,1.05
+33050,Ponga,2022,Total,1.25
+33050,Ponga,2023,Total,2.93
+33050,Ponga,2024,Total,3.64
+33050,Ponga,2025,Total,4.19
+33050,Ponga,2026,Total,2.21
+33051,Pravia,2023,Hombres,4.83
+33051,Pravia,2024,Hombres,5.11
+33051,Pravia,2025,Hombres,5.74
+33051,Pravia,2026,Hombres,6.24
+33051,Pravia,2023,Mujeres,4.11
+33051,Pravia,2024,Mujeres,4.41
+33051,Pravia,2025,Mujeres,4.96
+33051,Pravia,2026,Mujeres,6.01
+33051,Pravia,2002,Total,0.7
+33051,Pravia,2003,Total,1.01
+33051,Pravia,2004,Total,1.12
+33051,Pravia,2005,Total,1.74
+33051,Pravia,2006,Total,2.1
+33051,Pravia,2007,Total,2.16
+33051,Pravia,2008,Total,2.88
+33051,Pravia,2009,Total,3.44
+33051,Pravia,2010,Total,3.73
+33051,Pravia,2011,Total,4.07
+33051,Pravia,2012,Total,4.46
+33051,Pravia,2013,Total,4.71
+33051,Pravia,2014,Total,4.36
+33051,Pravia,2015,Total,4.23
+33051,Pravia,2016,Total,4.23
+33051,Pravia,2017,Total,3.86
+33051,Pravia,2018,Total,4.25
+33051,Pravia,2019,Total,4.31
+33051,Pravia,2020,Total,4.31
+33051,Pravia,2021,Total,4.39
+33051,Pravia,2022,Total,4.45
+33051,Pravia,2023,Total,4.46
+33051,Pravia,2024,Total,4.75
+33051,Pravia,2025,Total,5.34
+33051,Pravia,2026,Total,6.12
+33052,Proaza,2023,Hombres,1.44
+33052,Proaza,2024,Hombres,1.52
+33052,Proaza,2025,Hombres,1.49
+33052,Proaza,2026,Hombres,2.74
+33052,Proaza,2023,Mujeres,4.05
+33052,Proaza,2024,Mujeres,3.24
+33052,Proaza,2025,Mujeres,3.14
+33052,Proaza,2026,Mujeres,4.81
+33052,Proaza,2002,Total,0.8
+33052,Proaza,2003,Total,1.06
+33052,Proaza,2004,Total,0.74
+33052,Proaza,2005,Total,1.36
+33052,Proaza,2006,Total,1.38
+33052,Proaza,2007,Total,0.88
+33052,Proaza,2008,Total,0.76
+33052,Proaza,2009,Total,1.25
+33052,Proaza,2010,Total,0.98
+33052,Proaza,2011,Total,1.34
+33052,Proaza,2012,Total,0.86
+33052,Proaza,2013,Total,0.88
+33052,Proaza,2014,Total,0.64
+33052,Proaza,2015,Total,0.64
+33052,Proaza,2016,Total,1.03
+33052,Proaza,2017,Total,1.33
+33052,Proaza,2018,Total,1.22
+33052,Proaza,2019,Total,0.81
+33052,Proaza,2020,Total,1.13
+33052,Proaza,2021,Total,1.39
+33052,Proaza,2022,Total,1.26
+33052,Proaza,2023,Total,2.52
+33052,Proaza,2024,Total,2.23
+33052,Proaza,2025,Total,2.17
+33052,Proaza,2026,Total,3.61
+33053,Quirós,2023,Hombres,3.38
+33053,Quirós,2024,Hombres,3.53
+33053,Quirós,2025,Hombres,3.78
+33053,Quirós,2026,Hombres,3.52
+33053,Quirós,2023,Mujeres,6.3
+33053,Quirós,2024,Mujeres,5.61
+33053,Quirós,2025,Mujeres,7.52
+33053,Quirós,2026,Mujeres,6.18
+33053,Quirós,2002,Total,0.57
+33053,Quirós,2003,Total,0.8
+33053,Quirós,2004,Total,1.01
+33053,Quirós,2005,Total,1.43
+33053,Quirós,2006,Total,1.13
+33053,Quirós,2007,Total,0.78
+33053,Quirós,2008,Total,1.89
+33053,Quirós,2009,Total,1.8
+33053,Quirós,2010,Total,1.72
+33053,Quirós,2011,Total,1.6
+33053,Quirós,2012,Total,1.55
+33053,Quirós,2013,Total,1.86
+33053,Quirós,2014,Total,1.41
+33053,Quirós,2015,Total,1.44
+33053,Quirós,2016,Total,1.21
+33053,Quirós,2017,Total,1.49
+33053,Quirós,2018,Total,1.68
+33053,Quirós,2019,Total,2.16
+33053,Quirós,2020,Total,3.12
+33053,Quirós,2021,Total,3.73
+33053,Quirós,2022,Total,4.41
+33053,Quirós,2023,Total,4.61
+33053,Quirós,2024,Total,4.4
+33053,Quirós,2025,Total,5.35
+33053,Quirós,2026,Total,4.63
+33054,"Regueras, Las",2023,Hombres,1.98
+33054,"Regueras, Las",2024,Hombres,2.63
+33054,"Regueras, Las",2025,Hombres,3.25
+33054,"Regueras, Las",2026,Hombres,3.16
+33054,"Regueras, Las",2023,Mujeres,1.72
+33054,"Regueras, Las",2024,Mujeres,2.6
+33054,"Regueras, Las",2025,Mujeres,2.27
+33054,"Regueras, Las",2026,Mujeres,2.5
+33054,"Regueras, Las",2002,Total,0.29
+33054,"Regueras, Las",2003,Total,0.48
+33054,"Regueras, Las",2004,Total,0.33
+33054,"Regueras, Las",2005,Total,0.86
+33054,"Regueras, Las",2006,Total,0.98
+33054,"Regueras, Las",2007,Total,1.09
+33054,"Regueras, Las",2008,Total,1.17
+33054,"Regueras, Las",2009,Total,1.09
+33054,"Regueras, Las",2010,Total,1.05
+33054,"Regueras, Las",2011,Total,0.96
+33054,"Regueras, Las",2012,Total,0.87
+33054,"Regueras, Las",2013,Total,1.14
+33054,"Regueras, Las",2014,Total,1.25
+33054,"Regueras, Las",2015,Total,2.12
+33054,"Regueras, Las",2016,Total,2.15
+33054,"Regueras, Las",2017,Total,2.13
+33054,"Regueras, Las",2018,Total,2.14
+33054,"Regueras, Las",2019,Total,2.14
+33054,"Regueras, Las",2020,Total,2.01
+33054,"Regueras, Las",2021,Total,1.86
+33054,"Regueras, Las",2022,Total,2.01
+33054,"Regueras, Las",2023,Total,1.85
+33054,"Regueras, Las",2024,Total,2.61
+33054,"Regueras, Las",2025,Total,2.76
+33054,"Regueras, Las",2026,Total,2.83
+33055,Ribadedeva,2023,Hombres,2.97
+33055,Ribadedeva,2024,Hombres,2.91
+33055,Ribadedeva,2025,Hombres,4.28
+33055,Ribadedeva,2026,Hombres,3.64
+33055,Ribadedeva,2023,Mujeres,3.82
+33055,Ribadedeva,2024,Mujeres,3.99
+33055,Ribadedeva,2025,Mujeres,3.96
+33055,Ribadedeva,2026,Mujeres,4.67
+33055,Ribadedeva,2002,Total,0.93
+33055,Ribadedeva,2003,Total,1.03
+33055,Ribadedeva,2004,Total,1.8
+33055,Ribadedeva,2005,Total,1.79
+33055,Ribadedeva,2006,Total,1.52
+33055,Ribadedeva,2007,Total,1.38
+33055,Ribadedeva,2008,Total,2.61
+33055,Ribadedeva,2009,Total,2.43
+33055,Ribadedeva,2010,Total,2.47
+33055,Ribadedeva,2011,Total,2.66
+33055,Ribadedeva,2012,Total,3.05
+33055,Ribadedeva,2013,Total,3.44
+33055,Ribadedeva,2014,Total,2.95
+33055,Ribadedeva,2015,Total,2.72
+33055,Ribadedeva,2016,Total,1.95
+33055,Ribadedeva,2017,Total,2.17
+33055,Ribadedeva,2018,Total,2.22
+33055,Ribadedeva,2019,Total,2.33
+33055,Ribadedeva,2020,Total,2.7
+33055,Ribadedeva,2021,Total,2.55
+33055,Ribadedeva,2022,Total,2.78
+33055,Ribadedeva,2023,Total,3.41
+33055,Ribadedeva,2024,Total,3.47
+33055,Ribadedeva,2025,Total,4.12
+33055,Ribadedeva,2026,Total,4.16
+33056,Ribadesella,2023,Hombres,4.87
+33056,Ribadesella,2024,Hombres,5.13
+33056,Ribadesella,2025,Hombres,5.46
+33056,Ribadesella,2026,Hombres,6.07
+33056,Ribadesella,2023,Mujeres,5.43
+33056,Ribadesella,2024,Mujeres,5.87
+33056,Ribadesella,2025,Mujeres,5.69
+33056,Ribadesella,2026,Mujeres,6.82
+33056,Ribadesella,2002,Total,1.9
+33056,Ribadesella,2003,Total,2.14
+33056,Ribadesella,2004,Total,2.48
+33056,Ribadesella,2005,Total,2.77
+33056,Ribadesella,2006,Total,3.08
+33056,Ribadesella,2007,Total,3.75
+33056,Ribadesella,2008,Total,4.11
+33056,Ribadesella,2009,Total,4.59
+33056,Ribadesella,2010,Total,4.67
+33056,Ribadesella,2011,Total,4.85
+33056,Ribadesella,2012,Total,5.02
+33056,Ribadesella,2013,Total,4.77
+33056,Ribadesella,2014,Total,3.47
+33056,Ribadesella,2015,Total,3.4
+33056,Ribadesella,2016,Total,3.3
+33056,Ribadesella,2017,Total,3.81
+33056,Ribadesella,2018,Total,4.07
+33056,Ribadesella,2019,Total,4.91
+33056,Ribadesella,2020,Total,5.13
+33056,Ribadesella,2021,Total,4.5
+33056,Ribadesella,2022,Total,4.5
+33056,Ribadesella,2023,Total,5.16
+33056,Ribadesella,2024,Total,5.52
+33056,Ribadesella,2025,Total,5.58
+33056,Ribadesella,2026,Total,6.46
+33057,Ribera de Arriba,2023,Hombres,4.61
+33057,Ribera de Arriba,2024,Hombres,4.2
+33057,Ribera de Arriba,2025,Hombres,4.18
+33057,Ribera de Arriba,2026,Hombres,5.44
+33057,Ribera de Arriba,2023,Mujeres,5.62
+33057,Ribera de Arriba,2024,Mujeres,4.76
+33057,Ribera de Arriba,2025,Mujeres,5.22
+33057,Ribera de Arriba,2026,Mujeres,5.75
+33057,Ribera de Arriba,2002,Total,4.88
+33057,Ribera de Arriba,2003,Total,4.88
+33057,Ribera de Arriba,2004,Total,4.69
+33057,Ribera de Arriba,2005,Total,4.98
+33057,Ribera de Arriba,2006,Total,5.03
+33057,Ribera de Arriba,2007,Total,4.5
+33057,Ribera de Arriba,2008,Total,4.61
+33057,Ribera de Arriba,2009,Total,5.37
+33057,Ribera de Arriba,2010,Total,5.48
+33057,Ribera de Arriba,2011,Total,5.49
+33057,Ribera de Arriba,2012,Total,5.18
+33057,Ribera de Arriba,2013,Total,4.94
+33057,Ribera de Arriba,2014,Total,4.68
+33057,Ribera de Arriba,2015,Total,3.33
+33057,Ribera de Arriba,2016,Total,3.36
+33057,Ribera de Arriba,2017,Total,2.94
+33057,Ribera de Arriba,2018,Total,3.02
+33057,Ribera de Arriba,2019,Total,3.51
+33057,Ribera de Arriba,2020,Total,4.25
+33057,Ribera de Arriba,2021,Total,4.43
+33057,Ribera de Arriba,2022,Total,4.45
+33057,Ribera de Arriba,2023,Total,5.12
+33057,Ribera de Arriba,2024,Total,4.48
+33057,Ribera de Arriba,2025,Total,4.7
+33057,Ribera de Arriba,2026,Total,5.6
+33058,Riosa,2023,Hombres,2.47
+33058,Riosa,2024,Hombres,3.02
+33058,Riosa,2025,Hombres,3.42
+33058,Riosa,2026,Hombres,4.98
+33058,Riosa,2023,Mujeres,4.39
+33058,Riosa,2024,Mujeres,5.51
+33058,Riosa,2025,Mujeres,5.73
+33058,Riosa,2026,Mujeres,6.68
+33058,Riosa,2002,Total,0.87
+33058,Riosa,2003,Total,1.08
+33058,Riosa,2004,Total,1.29
+33058,Riosa,2005,Total,1.23
+33058,Riosa,2006,Total,0.95
+33058,Riosa,2007,Total,1.14
+33058,Riosa,2008,Total,1.33
+33058,Riosa,2009,Total,2.23
+33058,Riosa,2010,Total,2.74
+33058,Riosa,2011,Total,3.09
+33058,Riosa,2012,Total,3.32
+33058,Riosa,2013,Total,3.42
+33058,Riosa,2014,Total,3.19
+33058,Riosa,2015,Total,2.91
+33058,Riosa,2016,Total,2.7
+33058,Riosa,2017,Total,2.36
+33058,Riosa,2018,Total,2.33
+33058,Riosa,2019,Total,2.48
+33058,Riosa,2020,Total,2.6
+33058,Riosa,2021,Total,3.05
+33058,Riosa,2022,Total,3.38
+33058,Riosa,2023,Total,3.42
+33058,Riosa,2024,Total,4.26
+33058,Riosa,2025,Total,4.57
+33058,Riosa,2026,Total,5.83
+33059,Salas,2023,Hombres,3.11
+33059,Salas,2024,Hombres,3.45
+33059,Salas,2025,Hombres,3.75
+33059,Salas,2026,Hombres,4.65
+33059,Salas,2023,Mujeres,3.96
+33059,Salas,2024,Mujeres,4.6
+33059,Salas,2025,Mujeres,4.97
+33059,Salas,2026,Mujeres,5.87
+33059,Salas,2002,Total,0.39
+33059,Salas,2003,Total,0.78
+33059,Salas,2004,Total,1.12
+33059,Salas,2005,Total,1.2
+33059,Salas,2006,Total,1.37
+33059,Salas,2007,Total,1.51
+33059,Salas,2008,Total,2.0
+33059,Salas,2009,Total,3.0
+33059,Salas,2010,Total,2.92
+33059,Salas,2011,Total,2.75
+33059,Salas,2012,Total,2.92
+33059,Salas,2013,Total,2.94
+33059,Salas,2014,Total,2.85
+33059,Salas,2015,Total,2.42
+33059,Salas,2016,Total,2.24
+33059,Salas,2017,Total,2.18
+33059,Salas,2018,Total,2.5
+33059,Salas,2019,Total,2.48
+33059,Salas,2020,Total,2.94
+33059,Salas,2021,Total,3.05
+33059,Salas,2022,Total,3.07
+33059,Salas,2023,Total,3.54
+33059,Salas,2024,Total,4.03
+33059,Salas,2025,Total,4.36
+33059,Salas,2026,Total,5.26
+33060,San Martín del Rey Aurelio,2023,Hombres,3.38
+33060,San Martín del Rey Aurelio,2024,Hombres,3.95
+33060,San Martín del Rey Aurelio,2025,Hombres,5.27
+33060,San Martín del Rey Aurelio,2026,Hombres,8.35
+33060,San Martín del Rey Aurelio,2023,Mujeres,3.48
+33060,San Martín del Rey Aurelio,2024,Mujeres,4.44
+33060,San Martín del Rey Aurelio,2025,Mujeres,5.54
+33060,San Martín del Rey Aurelio,2026,Mujeres,7.08
+33060,San Martín del Rey Aurelio,2002,Total,0.77
+33060,San Martín del Rey Aurelio,2003,Total,1.11
+33060,San Martín del Rey Aurelio,2004,Total,1.3
+33060,San Martín del Rey Aurelio,2005,Total,1.48
+33060,San Martín del Rey Aurelio,2006,Total,1.71
+33060,San Martín del Rey Aurelio,2007,Total,1.85
+33060,San Martín del Rey Aurelio,2008,Total,2.08
+33060,San Martín del Rey Aurelio,2009,Total,2.42
+33060,San Martín del Rey Aurelio,2010,Total,2.63
+33060,San Martín del Rey Aurelio,2011,Total,2.8
+33060,San Martín del Rey Aurelio,2012,Total,2.9
+33060,San Martín del Rey Aurelio,2013,Total,2.92
+33060,San Martín del Rey Aurelio,2014,Total,2.63
+33060,San Martín del Rey Aurelio,2015,Total,2.62
+33060,San Martín del Rey Aurelio,2016,Total,2.32
+33060,San Martín del Rey Aurelio,2017,Total,2.17
+33060,San Martín del Rey Aurelio,2018,Total,2.12
+33060,San Martín del Rey Aurelio,2019,Total,2.15
+33060,San Martín del Rey Aurelio,2020,Total,2.28
+33060,San Martín del Rey Aurelio,2021,Total,2.52
+33060,San Martín del Rey Aurelio,2022,Total,2.62
+33060,San Martín del Rey Aurelio,2023,Total,3.43
+33060,San Martín del Rey Aurelio,2024,Total,4.2
+33060,San Martín del Rey Aurelio,2025,Total,5.41
+33060,San Martín del Rey Aurelio,2026,Total,7.7
+33061,San Martín de Oscos,2023,Hombres,0.59
+33061,San Martín de Oscos,2024,Hombres,0.61
+33061,San Martín de Oscos,2025,Hombres,1.88
+33061,San Martín de Oscos,2026,Hombres,1.95
+33061,San Martín de Oscos,2023,Mujeres,2.31
+33061,San Martín de Oscos,2024,Mujeres,1.74
+33061,San Martín de Oscos,2025,Mujeres,2.27
+33061,San Martín de Oscos,2026,Mujeres,4.82
+33061,San Martín de Oscos,2002,Total,1.0
+33061,San Martín de Oscos,2003,Total,0.21
+33061,San Martín de Oscos,2004,Total,0.21
+33061,San Martín de Oscos,2005,Total,0.0
+33061,San Martín de Oscos,2006,Total,1.29
+33061,San Martín de Oscos,2007,Total,1.49
+33061,San Martín de Oscos,2008,Total,1.52
+33061,San Martín de Oscos,2009,Total,1.12
+33061,San Martín de Oscos,2010,Total,1.15
+33061,San Martín de Oscos,2011,Total,1.19
+33061,San Martín de Oscos,2012,Total,2.07
+33061,San Martín de Oscos,2013,Total,1.06
+33061,San Martín de Oscos,2014,Total,1.12
+33061,San Martín de Oscos,2015,Total,0.71
+33061,San Martín de Oscos,2016,Total,0.49
+33061,San Martín de Oscos,2017,Total,0.5
+33061,San Martín de Oscos,2018,Total,0.76
+33061,San Martín de Oscos,2019,Total,0.53
+33061,San Martín de Oscos,2020,Total,1.6
+33061,San Martín de Oscos,2021,Total,0.57
+33061,San Martín de Oscos,2022,Total,0.86
+33061,San Martín de Oscos,2023,Total,1.46
+33061,San Martín de Oscos,2024,Total,1.19
+33061,San Martín de Oscos,2025,Total,2.08
+33061,San Martín de Oscos,2026,Total,3.44
+33062,Santa Eulalia de Oscos,2023,Hombres,5.36
+33062,Santa Eulalia de Oscos,2024,Hombres,6.22
+33062,Santa Eulalia de Oscos,2025,Hombres,6.39
+33062,Santa Eulalia de Oscos,2026,Hombres,8.14
+33062,Santa Eulalia de Oscos,2023,Mujeres,6.22
+33062,Santa Eulalia de Oscos,2024,Mujeres,7.92
+33062,Santa Eulalia de Oscos,2025,Mujeres,7.35
+33062,Santa Eulalia de Oscos,2026,Mujeres,8.46
+33062,Santa Eulalia de Oscos,2002,Total,0.9
+33062,Santa Eulalia de Oscos,2003,Total,1.07
+33062,Santa Eulalia de Oscos,2004,Total,1.06
+33062,Santa Eulalia de Oscos,2005,Total,1.27
+33062,Santa Eulalia de Oscos,2006,Total,1.46
+33062,Santa Eulalia de Oscos,2007,Total,2.35
+33062,Santa Eulalia de Oscos,2008,Total,2.27
+33062,Santa Eulalia de Oscos,2009,Total,2.72
+33062,Santa Eulalia de Oscos,2010,Total,2.0
+33062,Santa Eulalia de Oscos,2011,Total,2.75
+33062,Santa Eulalia de Oscos,2012,Total,2.39
+33062,Santa Eulalia de Oscos,2013,Total,2.8
+33062,Santa Eulalia de Oscos,2014,Total,2.25
+33062,Santa Eulalia de Oscos,2015,Total,1.91
+33062,Santa Eulalia de Oscos,2016,Total,1.92
+33062,Santa Eulalia de Oscos,2017,Total,1.74
+33062,Santa Eulalia de Oscos,2018,Total,1.99
+33062,Santa Eulalia de Oscos,2019,Total,3.11
+33062,Santa Eulalia de Oscos,2020,Total,3.34
+33062,Santa Eulalia de Oscos,2021,Total,3.23
+33062,Santa Eulalia de Oscos,2022,Total,6.22
+33062,Santa Eulalia de Oscos,2023,Total,5.77
+33062,Santa Eulalia de Oscos,2024,Total,7.03
+33062,Santa Eulalia de Oscos,2025,Total,6.86
+33062,Santa Eulalia de Oscos,2026,Total,8.29
+33063,San Tirso de Abres,2023,Hombres,3.16
+33063,San Tirso de Abres,2024,Hombres,4.81
+33063,San Tirso de Abres,2025,Hombres,5.79
+33063,San Tirso de Abres,2026,Hombres,6.6
+33063,San Tirso de Abres,2023,Mujeres,5.91
+33063,San Tirso de Abres,2024,Mujeres,5.69
+33063,San Tirso de Abres,2025,Mujeres,4.35
+33063,San Tirso de Abres,2026,Mujeres,4.55
+33063,San Tirso de Abres,2002,Total,0.32
+33063,San Tirso de Abres,2003,Total,0.65
+33063,San Tirso de Abres,2004,Total,0.49
+33063,San Tirso de Abres,2005,Total,0.81
+33063,San Tirso de Abres,2006,Total,0.17
+33063,San Tirso de Abres,2007,Total,0.52
+33063,San Tirso de Abres,2008,Total,1.24
+33063,San Tirso de Abres,2009,Total,1.62
+33063,San Tirso de Abres,2010,Total,1.48
+33063,San Tirso de Abres,2011,Total,0.94
+33063,San Tirso de Abres,2012,Total,1.15
+33063,San Tirso de Abres,2013,Total,1.17
+33063,San Tirso de Abres,2014,Total,1.2
+33063,San Tirso de Abres,2015,Total,0.85
+33063,San Tirso de Abres,2016,Total,1.06
+33063,San Tirso de Abres,2017,Total,1.12
+33063,San Tirso de Abres,2018,Total,1.39
+33063,San Tirso de Abres,2019,Total,0.98
+33063,San Tirso de Abres,2020,Total,1.43
+33063,San Tirso de Abres,2021,Total,1.43
+33063,San Tirso de Abres,2022,Total,2.7
+33063,San Tirso de Abres,2023,Total,4.63
+33063,San Tirso de Abres,2024,Total,5.28
+33063,San Tirso de Abres,2025,Total,5.04
+33063,San Tirso de Abres,2026,Total,5.57
+33064,Santo Adriano,2023,Hombres,5.63
+33064,Santo Adriano,2024,Hombres,5.52
+33064,Santo Adriano,2025,Hombres,6.34
+33064,Santo Adriano,2026,Hombres,6.52
+33064,Santo Adriano,2023,Mujeres,7.59
+33064,Santo Adriano,2024,Mujeres,8.16
+33064,Santo Adriano,2025,Mujeres,6.38
+33064,Santo Adriano,2026,Mujeres,7.86
+33064,Santo Adriano,2002,Total,0.31
+33064,Santo Adriano,2003,Total,0.0
+33064,Santo Adriano,2004,Total,0.0
+33064,Santo Adriano,2005,Total,1.07
+33064,Santo Adriano,2006,Total,1.07
+33064,Santo Adriano,2007,Total,1.43
+33064,Santo Adriano,2008,Total,1.49
+33064,Santo Adriano,2009,Total,2.77
+33064,Santo Adriano,2010,Total,2.02
+33064,Santo Adriano,2011,Total,2.64
+33064,Santo Adriano,2012,Total,3.04
+33064,Santo Adriano,2013,Total,1.92
+33064,Santo Adriano,2014,Total,2.73
+33064,Santo Adriano,2015,Total,5.32
+33064,Santo Adriano,2016,Total,5.19
+33064,Santo Adriano,2017,Total,4.68
+33064,Santo Adriano,2018,Total,5.21
+33064,Santo Adriano,2019,Total,4.51
+33064,Santo Adriano,2020,Total,5.13
+33064,Santo Adriano,2021,Total,6.14
+33064,Santo Adriano,2022,Total,5.88
+33064,Santo Adriano,2023,Total,6.62
+33064,Santo Adriano,2024,Total,6.85
+33064,Santo Adriano,2025,Total,6.36
+33064,Santo Adriano,2026,Total,7.19
+33065,Sariego,2023,Hombres,1.96
+33065,Sariego,2024,Hombres,2.31
+33065,Sariego,2025,Hombres,2.01
+33065,Sariego,2026,Hombres,2.67
+33065,Sariego,2023,Mujeres,1.52
+33065,Sariego,2024,Mujeres,1.52
+33065,Sariego,2025,Mujeres,2.14
+33065,Sariego,2026,Mujeres,3.0
+33065,Sariego,2002,Total,0.44
+33065,Sariego,2003,Total,0.44
+33065,Sariego,2004,Total,0.66
+33065,Sariego,2005,Total,0.73
+33065,Sariego,2006,Total,0.52
+33065,Sariego,2007,Total,0.83
+33065,Sariego,2008,Total,1.28
+33065,Sariego,2009,Total,1.95
+33065,Sariego,2010,Total,1.44
+33065,Sariego,2011,Total,1.29
+33065,Sariego,2012,Total,1.37
+33065,Sariego,2013,Total,1.3
+33065,Sariego,2014,Total,1.7
+33065,Sariego,2015,Total,1.57
+33065,Sariego,2016,Total,1.35
+33065,Sariego,2017,Total,0.96
+33065,Sariego,2018,Total,1.2
+33065,Sariego,2019,Total,1.52
+33065,Sariego,2020,Total,1.59
+33065,Sariego,2021,Total,1.7
+33065,Sariego,2022,Total,1.71
+33065,Sariego,2023,Total,1.73
+33065,Sariego,2024,Total,1.9
+33065,Sariego,2025,Total,2.08
+33065,Sariego,2026,Total,2.84
+33066,Siero,2023,Hombres,3.29
+33066,Siero,2024,Hombres,3.54
+33066,Siero,2025,Hombres,4.1
+33066,Siero,2026,Hombres,4.73
+33066,Siero,2023,Mujeres,3.83
+33066,Siero,2024,Mujeres,4.07
+33066,Siero,2025,Mujeres,4.58
+33066,Siero,2026,Mujeres,5.23
+33066,Siero,2002,Total,1.31
+33066,Siero,2003,Total,1.69
+33066,Siero,2004,Total,2.03
+33066,Siero,2005,Total,2.3
+33066,Siero,2006,Total,2.6
+33066,Siero,2007,Total,2.68
+33066,Siero,2008,Total,3.15
+33066,Siero,2009,Total,3.64
+33066,Siero,2010,Total,3.87
+33066,Siero,2011,Total,3.8
+33066,Siero,2012,Total,3.66
+33066,Siero,2013,Total,3.7
+33066,Siero,2014,Total,3.41
+33066,Siero,2015,Total,3.11
+33066,Siero,2016,Total,2.88
+33066,Siero,2017,Total,2.82
+33066,Siero,2018,Total,2.87
+33066,Siero,2019,Total,2.93
+33066,Siero,2020,Total,3.03
+33066,Siero,2021,Total,3.14
+33066,Siero,2022,Total,3.17
+33066,Siero,2023,Total,3.57
+33066,Siero,2024,Total,3.81
+33066,Siero,2025,Total,4.35
+33066,Siero,2026,Total,4.99
+33067,Sobrescobio,2023,Hombres,1.1
+33067,Sobrescobio,2024,Hombres,2.03
+33067,Sobrescobio,2025,Hombres,2.97
+33067,Sobrescobio,2026,Hombres,2.3
+33067,Sobrescobio,2023,Mujeres,3.31
+33067,Sobrescobio,2024,Mujeres,3.97
+33067,Sobrescobio,2025,Mujeres,3.47
+33067,Sobrescobio,2026,Mujeres,4.52
+33067,Sobrescobio,2002,Total,1.19
+33067,Sobrescobio,2003,Total,2.0
+33067,Sobrescobio,2004,Total,1.72
+33067,Sobrescobio,2005,Total,1.95
+33067,Sobrescobio,2006,Total,1.83
+33067,Sobrescobio,2007,Total,2.29
+33067,Sobrescobio,2008,Total,1.84
+33067,Sobrescobio,2009,Total,1.49
+33067,Sobrescobio,2010,Total,1.89
+33067,Sobrescobio,2011,Total,1.79
+33067,Sobrescobio,2012,Total,2.52
+33067,Sobrescobio,2013,Total,2.51
+33067,Sobrescobio,2014,Total,2.18
+33067,Sobrescobio,2015,Total,2.34
+33067,Sobrescobio,2016,Total,2.33
+33067,Sobrescobio,2017,Total,1.2
+33067,Sobrescobio,2018,Total,1.22
+33067,Sobrescobio,2019,Total,1.23
+33067,Sobrescobio,2020,Total,1.35
+33067,Sobrescobio,2021,Total,1.57
+33067,Sobrescobio,2022,Total,1.69
+33067,Sobrescobio,2023,Total,2.13
+33067,Sobrescobio,2024,Total,2.95
+33067,Sobrescobio,2025,Total,3.21
+33067,Sobrescobio,2026,Total,3.36
+33068,Somiedo,2023,Hombres,4.05
+33068,Somiedo,2024,Hombres,4.3
+33068,Somiedo,2025,Hombres,3.9
+33068,Somiedo,2026,Hombres,4.71
+33068,Somiedo,2023,Mujeres,3.57
+33068,Somiedo,2024,Mujeres,4.47
+33068,Somiedo,2025,Mujeres,4.88
+33068,Somiedo,2026,Mujeres,4.98
+33068,Somiedo,2002,Total,0.37
+33068,Somiedo,2003,Total,0.71
+33068,Somiedo,2004,Total,0.72
+33068,Somiedo,2005,Total,1.85
+33068,Somiedo,2006,Total,2.91
+33068,Somiedo,2007,Total,2.41
+33068,Somiedo,2008,Total,2.93
+33068,Somiedo,2009,Total,3.48
+33068,Somiedo,2010,Total,4.18
+33068,Somiedo,2011,Total,5.46
+33068,Somiedo,2012,Total,5.54
+33068,Somiedo,2013,Total,5.4
+33068,Somiedo,2014,Total,5.23
+33068,Somiedo,2015,Total,4.22
+33068,Somiedo,2016,Total,4.62
+33068,Somiedo,2017,Total,3.06
+33068,Somiedo,2018,Total,2.76
+33068,Somiedo,2019,Total,3.12
+33068,Somiedo,2020,Total,2.74
+33068,Somiedo,2021,Total,2.63
+33068,Somiedo,2022,Total,2.64
+33068,Somiedo,2023,Total,3.85
+33068,Somiedo,2024,Total,4.37
+33068,Somiedo,2025,Total,4.31
+33068,Somiedo,2026,Total,4.82
+33069,Soto del Barco,2023,Hombres,2.08
+33069,Soto del Barco,2024,Hombres,2.3
+33069,Soto del Barco,2025,Hombres,2.53
+33069,Soto del Barco,2026,Hombres,2.94
+33069,Soto del Barco,2023,Mujeres,2.72
+33069,Soto del Barco,2024,Mujeres,3.39
+33069,Soto del Barco,2025,Mujeres,3.93
+33069,Soto del Barco,2026,Mujeres,3.82
+33069,Soto del Barco,2002,Total,1.1
+33069,Soto del Barco,2003,Total,1.31
+33069,Soto del Barco,2004,Total,1.68
+33069,Soto del Barco,2005,Total,2.57
+33069,Soto del Barco,2006,Total,2.46
+33069,Soto del Barco,2007,Total,1.49
+33069,Soto del Barco,2008,Total,1.55
+33069,Soto del Barco,2009,Total,1.65
+33069,Soto del Barco,2010,Total,1.8
+33069,Soto del Barco,2011,Total,2.04
+33069,Soto del Barco,2012,Total,2.17
+33069,Soto del Barco,2013,Total,2.2
+33069,Soto del Barco,2014,Total,1.97
+33069,Soto del Barco,2015,Total,1.89
+33069,Soto del Barco,2016,Total,1.9
+33069,Soto del Barco,2017,Total,1.96
+33069,Soto del Barco,2018,Total,1.85
+33069,Soto del Barco,2019,Total,1.94
+33069,Soto del Barco,2020,Total,2.26
+33069,Soto del Barco,2021,Total,2.16
+33069,Soto del Barco,2022,Total,1.82
+33069,Soto del Barco,2023,Total,2.4
+33069,Soto del Barco,2024,Total,2.86
+33069,Soto del Barco,2025,Total,3.25
+33069,Soto del Barco,2026,Total,3.38
+33070,Tapia de Casariego,2023,Hombres,1.75
+33070,Tapia de Casariego,2024,Hombres,1.8
+33070,Tapia de Casariego,2025,Hombres,1.99
+33070,Tapia de Casariego,2026,Hombres,2.77
+33070,Tapia de Casariego,2023,Mujeres,3.84
+33070,Tapia de Casariego,2024,Mujeres,3.9
+33070,Tapia de Casariego,2025,Mujeres,3.83
+33070,Tapia de Casariego,2026,Mujeres,4.58
+33070,Tapia de Casariego,2002,Total,0.71
+33070,Tapia de Casariego,2003,Total,1.04
+33070,Tapia de Casariego,2004,Total,1.32
+33070,Tapia de Casariego,2005,Total,1.66
+33070,Tapia de Casariego,2006,Total,1.87
+33070,Tapia de Casariego,2007,Total,1.88
+33070,Tapia de Casariego,2008,Total,2.25
+33070,Tapia de Casariego,2009,Total,2.58
+33070,Tapia de Casariego,2010,Total,2.69
+33070,Tapia de Casariego,2011,Total,2.25
+33070,Tapia de Casariego,2012,Total,1.92
+33070,Tapia de Casariego,2013,Total,2.12
+33070,Tapia de Casariego,2014,Total,1.5
+33070,Tapia de Casariego,2015,Total,1.61
+33070,Tapia de Casariego,2016,Total,1.68
+33070,Tapia de Casariego,2017,Total,1.35
+33070,Tapia de Casariego,2018,Total,1.53
+33070,Tapia de Casariego,2019,Total,1.58
+33070,Tapia de Casariego,2020,Total,1.74
+33070,Tapia de Casariego,2021,Total,1.87
+33070,Tapia de Casariego,2022,Total,2.07
+33070,Tapia de Casariego,2023,Total,2.83
+33070,Tapia de Casariego,2024,Total,2.88
+33070,Tapia de Casariego,2025,Total,2.94
+33070,Tapia de Casariego,2026,Total,3.7
+33071,Taramundi,2023,Hombres,2.17
+33071,Taramundi,2024,Hombres,2.19
+33071,Taramundi,2025,Hombres,4.17
+33071,Taramundi,2026,Hombres,4.62
+33071,Taramundi,2023,Mujeres,5.0
+33071,Taramundi,2024,Mujeres,4.9
+33071,Taramundi,2025,Mujeres,7.12
+33071,Taramundi,2026,Mujeres,6.59
+33071,Taramundi,2002,Total,0.11
+33071,Taramundi,2003,Total,0.0
+33071,Taramundi,2004,Total,0.12
+33071,Taramundi,2005,Total,0.72
+33071,Taramundi,2006,Total,0.75
+33071,Taramundi,2007,Total,0.65
+33071,Taramundi,2008,Total,1.43
+33071,Taramundi,2009,Total,1.49
+33071,Taramundi,2010,Total,1.64
+33071,Taramundi,2011,Total,1.78
+33071,Taramundi,2012,Total,1.63
+33071,Taramundi,2013,Total,2.99
+33071,Taramundi,2014,Total,1.84
+33071,Taramundi,2015,Total,2.29
+33071,Taramundi,2016,Total,2.54
+33071,Taramundi,2017,Total,1.69
+33071,Taramundi,2018,Total,1.7
+33071,Taramundi,2019,Total,2.25
+33071,Taramundi,2020,Total,2.33
+33071,Taramundi,2021,Total,2.36
+33071,Taramundi,2022,Total,3.38
+33071,Taramundi,2023,Total,3.65
+33071,Taramundi,2024,Total,3.57
+33071,Taramundi,2025,Total,5.69
+33071,Taramundi,2026,Total,5.63
+33072,Teverga,2023,Hombres,2.43
+33072,Teverga,2024,Hombres,2.74
+33072,Teverga,2025,Hombres,3.32
+33072,Teverga,2026,Hombres,3.53
+33072,Teverga,2023,Mujeres,4.37
+33072,Teverga,2024,Mujeres,5.66
+33072,Teverga,2025,Mujeres,6.66
+33072,Teverga,2026,Mujeres,6.96
+33072,Teverga,2002,Total,1.01
+33072,Teverga,2003,Total,0.87
+33072,Teverga,2004,Total,1.27
+33072,Teverga,2005,Total,2.11
+33072,Teverga,2006,Total,2.18
+33072,Teverga,2007,Total,1.77
+33072,Teverga,2008,Total,2.78
+33072,Teverga,2009,Total,3.41
+33072,Teverga,2010,Total,3.47
+33072,Teverga,2011,Total,3.94
+33072,Teverga,2012,Total,4.27
+33072,Teverga,2013,Total,3.62
+33072,Teverga,2014,Total,3.1
+33072,Teverga,2015,Total,2.66
+33072,Teverga,2016,Total,3.78
+33072,Teverga,2017,Total,3.64
+33072,Teverga,2018,Total,3.62
+33072,Teverga,2019,Total,2.61
+33072,Teverga,2020,Total,2.51
+33072,Teverga,2021,Total,2.46
+33072,Teverga,2022,Total,2.6
+33072,Teverga,2023,Total,3.31
+33072,Teverga,2024,Total,4.08
+33072,Teverga,2025,Total,4.85
+33072,Teverga,2026,Total,5.11
+33073,Tineo,2023,Hombres,3.71
+33073,Tineo,2024,Hombres,4.25
+33073,Tineo,2025,Hombres,5.01
+33073,Tineo,2026,Hombres,6.47
+33073,Tineo,2023,Mujeres,4.58
+33073,Tineo,2024,Mujeres,5.11
+33073,Tineo,2025,Mujeres,6.06
+33073,Tineo,2026,Mujeres,6.79
+33073,Tineo,2002,Total,0.52
+33073,Tineo,2003,Total,0.81
+33073,Tineo,2004,Total,1.02
+33073,Tineo,2005,Total,1.42
+33073,Tineo,2006,Total,1.53
+33073,Tineo,2007,Total,1.81
+33073,Tineo,2008,Total,2.58
+33073,Tineo,2009,Total,3.01
+33073,Tineo,2010,Total,3.41
+33073,Tineo,2011,Total,3.59
+33073,Tineo,2012,Total,3.92
+33073,Tineo,2013,Total,3.2
+33073,Tineo,2014,Total,4.48
+33073,Tineo,2015,Total,3.89
+33073,Tineo,2016,Total,3.77
+33073,Tineo,2017,Total,3.56
+33073,Tineo,2018,Total,3.81
+33073,Tineo,2019,Total,3.72
+33073,Tineo,2020,Total,3.74
+33073,Tineo,2021,Total,3.56
+33073,Tineo,2022,Total,3.6
+33073,Tineo,2023,Total,4.14
+33073,Tineo,2024,Total,4.67
+33073,Tineo,2025,Total,5.53
+33073,Tineo,2026,Total,6.63
+33074,Vegadeo,2023,Hombres,6.03
+33074,Vegadeo,2024,Hombres,7.08
+33074,Vegadeo,2025,Hombres,8.59
+33074,Vegadeo,2026,Hombres,10.4
+33074,Vegadeo,2023,Mujeres,8.88
+33074,Vegadeo,2024,Mujeres,10.52
+33074,Vegadeo,2025,Mujeres,10.91
+33074,Vegadeo,2026,Mujeres,11.21
+33074,Vegadeo,2002,Total,0.61
+33074,Vegadeo,2003,Total,0.69
+33074,Vegadeo,2004,Total,0.67
+33074,Vegadeo,2005,Total,1.15
+33074,Vegadeo,2006,Total,1.28
+33074,Vegadeo,2007,Total,1.59
+33074,Vegadeo,2008,Total,2.12
+33074,Vegadeo,2009,Total,2.19
+33074,Vegadeo,2010,Total,2.37
+33074,Vegadeo,2011,Total,2.36
+33074,Vegadeo,2012,Total,2.61
+33074,Vegadeo,2013,Total,2.92
+33074,Vegadeo,2014,Total,3.03
+33074,Vegadeo,2015,Total,3.31
+33074,Vegadeo,2016,Total,3.43
+33074,Vegadeo,2017,Total,3.31
+33074,Vegadeo,2018,Total,3.72
+33074,Vegadeo,2019,Total,5.04
+33074,Vegadeo,2020,Total,5.71
+33074,Vegadeo,2021,Total,5.75
+33074,Vegadeo,2022,Total,5.93
+33074,Vegadeo,2023,Total,7.51
+33074,Vegadeo,2024,Total,8.88
+33074,Vegadeo,2025,Total,9.8
+33074,Vegadeo,2026,Total,10.83
+33075,Villanueva de Oscos,2023,Hombres,2.27
+33075,Villanueva de Oscos,2024,Hombres,1.59
+33075,Villanueva de Oscos,2025,Hombres,2.4
+33075,Villanueva de Oscos,2026,Hombres,3.25
+33075,Villanueva de Oscos,2023,Mujeres,1.55
+33075,Villanueva de Oscos,2024,Mujeres,1.64
+33075,Villanueva de Oscos,2025,Mujeres,2.52
+33075,Villanueva de Oscos,2026,Mujeres,4.88
+33075,Villanueva de Oscos,2002,Total,0.72
+33075,Villanueva de Oscos,2003,Total,1.42
+33075,Villanueva de Oscos,2004,Total,2.16
+33075,Villanueva de Oscos,2005,Total,2.23
+33075,Villanueva de Oscos,2006,Total,2.46
+33075,Villanueva de Oscos,2007,Total,2.68
+33075,Villanueva de Oscos,2008,Total,2.23
+33075,Villanueva de Oscos,2009,Total,2.36
+33075,Villanueva de Oscos,2010,Total,4.64
+33075,Villanueva de Oscos,2011,Total,2.75
+33075,Villanueva de Oscos,2012,Total,3.19
+33075,Villanueva de Oscos,2013,Total,1.52
+33075,Villanueva de Oscos,2014,Total,0.95
+33075,Villanueva de Oscos,2015,Total,1.61
+33075,Villanueva de Oscos,2016,Total,1.95
+33075,Villanueva de Oscos,2017,Total,1.65
+33075,Villanueva de Oscos,2018,Total,1.68
+33075,Villanueva de Oscos,2019,Total,1.37
+33075,Villanueva de Oscos,2020,Total,0.74
+33075,Villanueva de Oscos,2021,Total,0.36
+33075,Villanueva de Oscos,2022,Total,0.76
+33075,Villanueva de Oscos,2023,Total,1.92
+33075,Villanueva de Oscos,2024,Total,1.61
+33075,Villanueva de Oscos,2025,Total,2.46
+33075,Villanueva de Oscos,2026,Total,4.07
+33076,Villaviciosa,2023,Hombres,4.5
+33076,Villaviciosa,2024,Hombres,5.09
+33076,Villaviciosa,2025,Hombres,5.4
+33076,Villaviciosa,2026,Hombres,6.09
+33076,Villaviciosa,2023,Mujeres,5.66
+33076,Villaviciosa,2024,Mujeres,5.86
+33076,Villaviciosa,2025,Mujeres,6.53
+33076,Villaviciosa,2026,Mujeres,6.8
+33076,Villaviciosa,2002,Total,1.3
+33076,Villaviciosa,2003,Total,1.86
+33076,Villaviciosa,2004,Total,1.88
+33076,Villaviciosa,2005,Total,2.38
+33076,Villaviciosa,2006,Total,2.57
+33076,Villaviciosa,2007,Total,2.73
+33076,Villaviciosa,2008,Total,3.2
+33076,Villaviciosa,2009,Total,3.63
+33076,Villaviciosa,2010,Total,4.01
+33076,Villaviciosa,2011,Total,4.34
+33076,Villaviciosa,2012,Total,4.64
+33076,Villaviciosa,2013,Total,4.74
+33076,Villaviciosa,2014,Total,4.33
+33076,Villaviciosa,2015,Total,4.12
+33076,Villaviciosa,2016,Total,4.14
+33076,Villaviciosa,2017,Total,3.6
+33076,Villaviciosa,2018,Total,3.75
+33076,Villaviciosa,2019,Total,3.98
+33076,Villaviciosa,2020,Total,4.32
+33076,Villaviciosa,2021,Total,4.27
+33076,Villaviciosa,2022,Total,4.3
+33076,Villaviciosa,2023,Total,5.08
+33076,Villaviciosa,2024,Total,5.48
+33076,Villaviciosa,2025,Total,5.97
+33076,Villaviciosa,2026,Total,6.45
+33077,Villayón,2023,Hombres,0.53
+33077,Villayón,2024,Hombres,0.73
+33077,Villayón,2025,Hombres,2.91
+33077,Villayón,2026,Hombres,3.11
+33077,Villayón,2023,Mujeres,2.06
+33077,Villayón,2024,Mujeres,2.53
+33077,Villayón,2025,Mujeres,3.19
+33077,Villayón,2026,Mujeres,3.44
+33077,Villayón,2002,Total,0.26
+33077,Villayón,2003,Total,0.49
+33077,Villayón,2004,Total,0.44
+33077,Villayón,2005,Total,0.62
+33077,Villayón,2006,Total,0.64
+33077,Villayón,2007,Total,0.54
+33077,Villayón,2008,Total,1.17
+33077,Villayón,2009,Total,1.45
+33077,Villayón,2010,Total,1.43
+33077,Villayón,2011,Total,1.32
+33077,Villayón,2012,Total,1.16
+33077,Villayón,2013,Total,0.98
+33077,Villayón,2014,Total,1.08
+33077,Villayón,2015,Total,0.73
+33077,Villayón,2016,Total,0.76
+33077,Villayón,2017,Total,0.7
+33077,Villayón,2018,Total,0.72
+33077,Villayón,2019,Total,0.66
+33077,Villayón,2020,Total,1.36
+33077,Villayón,2021,Total,1.48
+33077,Villayón,2022,Total,1.42
+33077,Villayón,2023,Total,1.27
+33077,Villayón,2024,Total,1.6
+33077,Villayón,2025,Total,3.04
+33077,Villayón,2026,Total,3.27
+33078,Yernes y Tameza,2023,Hombres,0.0
+33078,Yernes y Tameza,2024,Hombres,0.0
+33078,Yernes y Tameza,2025,Hombres,0.0
+33078,Yernes y Tameza,2026,Hombres,1.28
+33078,Yernes y Tameza,2023,Mujeres,0.0
+33078,Yernes y Tameza,2024,Mujeres,0.0
+33078,Yernes y Tameza,2025,Mujeres,1.59
+33078,Yernes y Tameza,2026,Mujeres,0.0
+33078,Yernes y Tameza,2002,Total,0.0
+33078,Yernes y Tameza,2003,Total,0.48
+33078,Yernes y Tameza,2004,Total,0.0
+33078,Yernes y Tameza,2005,Total,0.0
+33078,Yernes y Tameza,2006,Total,0.0
+33078,Yernes y Tameza,2007,Total,0.0
+33078,Yernes y Tameza,2008,Total,0.0
+33078,Yernes y Tameza,2009,Total,0.0
+33078,Yernes y Tameza,2010,Total,0.0
+33078,Yernes y Tameza,2011,Total,0.0
+33078,Yernes y Tameza,2012,Total,0.0
+33078,Yernes y Tameza,2013,Total,0.0
+33078,Yernes y Tameza,2014,Total,0.0
+33078,Yernes y Tameza,2015,Total,1.26
+33078,Yernes y Tameza,2016,Total,1.29
+33078,Yernes y Tameza,2017,Total,0.0
+33078,Yernes y Tameza,2018,Total,0.0
+33078,Yernes y Tameza,2019,Total,0.0
+33078,Yernes y Tameza,2020,Total,0.0
+33078,Yernes y Tameza,2021,Total,0.0
+33078,Yernes y Tameza,2022,Total,0.0
+33078,Yernes y Tameza,2023,Total,0.0
+33078,Yernes y Tameza,2024,Total,0.0
+33078,Yernes y Tameza,2025,Total,0.75
+33078,Yernes y Tameza,2026,Total,0.72

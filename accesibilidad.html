@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Tiempos y costes estimados de combustible en coche hasta servicios sanitarios, educativos, financieros, transporte, cine, restauración y alimentación en Asturias.">
+  <title>Accesibilidad a servicios · Observatorio de Asturias</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.6">
+  <link rel="stylesheet" href="assets/css/accesibilidad-lectura.css?v=30-previa-1">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+  <header class="v6-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row">
+        <span class="v6-section-identity">Accesibilidad</span>
+        <nav aria-label="Navegación principal"><a href="index.html">Portada</a></nav>
+      </div>
+    </div>
+  </header>
+  <main class="dashboard access-dashboard" data-own-query>
+    <section class="page-intro">
+      <p class="eyebrow">Herramienta territorial</p>
+      <h1>Accesibilidad a servicios</h1>
+      <p>Mapas de tiempos y costes estimados en vehículo propio desde los núcleos de población a los servicios más próximos incluidos en cada inventario.</p>
+    </section>
+    <nav id="access-tabs" class="section-tabs" aria-label="Apartados de accesibilidad"></nav>
+    <section class="filters" aria-label="Filtro territorial">
+      <details class="filter wide" id="access-town">
+        <summary><span>Concejos</span><strong id="access-town-summary" aria-live="polite">Asturias</strong></summary>
+        <div class="filter-popover">
+          <fieldset id="access-town-picker" aria-label="Selecciona uno o varios concejos" disabled>
+            <input id="access-town-search" class="filter-search" type="search" aria-label="Buscar concejo" placeholder="Buscar concejo">
+            <div class="filter-actions"><button type="button" id="access-town-clear">Ver Asturias</button><button type="button" id="access-town-done">Cerrar lista</button></div>
+            <div class="check-list municipalities" id="access-town-list"></div>
+            <p class="filter-help" id="access-town-empty" hidden>No hay concejos con ese nombre.</p>
+          </fieldset>
+        </div>
+      </details>
+      <label class="primary-select" id="access-parish-filter" hidden><span>Parroquia</span><select id="access-parish" disabled></select></label>
+      <p class="map-note">Pulsa sobre un concejo en el mapa para añadirlo o quitarlo de la selección.</p>
+    </section>
+    <section class="labor-heading panel-heading">
+      <div><p class="eyebrow">Subapartado</p><h2 id="access-title">Sanidad</h2></div>
+      <div class="labor-heading-actions"><span class="scope-badge" id="access-scope" aria-live="polite"></span><button type="button" class="method-button" id="access-method-button" disabled>Fuente y metodología</button></div>
+    </section>
+    <div class="access-measure-controls" id="access-measure-controls">
+      <div class="access-measure-buttons" role="group" aria-labelledby="access-measure-label">
+        <span id="access-measure-label">Resultado en:</span>
+        <button type="button" data-access-measure="tiempo" aria-pressed="true">Tiempo</button>
+        <button type="button" data-access-measure="coste" aria-pressed="false">Coste de combustible</button>
+      </div>
+      <label class="primary-select" id="access-fuel-filter" hidden><span>Carburante</span><select id="access-fuel"></select></label>
+    </div>
+    <div class="metric-select-wrap"><label for="access-indicator">Indicador</label><select id="access-indicator"></select></div>
+    <p id="access-loading" role="status">Cargando resultados…</p>
+    <div id="access-results" hidden>
+      <p class="access-fuel-note" id="access-fuel-note" hidden></p>
+      <section id="access-kpis" class="primary-kpis" aria-label="Resumen de accesibilidad" aria-live="polite">
+        <div class="primary-kpi"><span>Población de referencia</span><strong id="access-population">—</strong></div>
+        <div class="primary-kpi"><span>Población con ruta</span><strong id="access-known">—</strong></div>
+        <div class="primary-kpi"><span id="access-mean-label">Tiempo medio con ruta</span><strong id="access-mean">—</strong></div>
+        <div class="primary-kpi"><span id="access-covered-label">A 30 min o menos</span><strong id="access-covered">—</strong></div>
+      </section>
+      <section class="access-reading" id="access-reading-panel" data-preview aria-labelledby="access-reading-title" hidden>
+        <p class="eyebrow">Lectura del indicador</p>
+        <h3 id="access-reading-title">¿A cuántos residentes les queda cerca el servicio?</h3>
+        <p id="access-reading-scope" class="access-reading-scope"></p>
+        <div class="access-reading-grid">
+          <figure>
+            <svg class="access-reading-plot" id="access-reading-plot" viewBox="0 0 400 180" role="img"
+                 aria-labelledby="access-reading-chart-title" aria-describedby="access-reading-chart-description"></svg>
+            <figcaption>Porcentaje acumulado que llega en coche en cada límite de tiempo. La línea une tres puntos de referencia.</figcaption>
+          </figure>
+          <div>
+            <span class="access-reading-controls-label" id="access-reading-controls-label">Consultar detalle por tiempo máximo</span>
+            <div class="access-reading-controls" role="group" aria-labelledby="access-reading-controls-label">
+              <button data-threshold="15" type="button" aria-pressed="false">15 min</button>
+              <button data-threshold="30" type="button" aria-pressed="true">30 min</button>
+              <button data-threshold="45" type="button" aria-pressed="false">45 min</button>
+            </div>
+            <div class="access-reading-stack" id="access-reading-stack" aria-hidden="true">
+              <span class="access-within"></span><span class="access-above"></span><span class="access-unrouted"></span>
+            </div>
+            <dl id="access-reading-breakdown" aria-live="polite">
+              <div class="access-reading-line"><dt><span class="access-within" aria-hidden="true"></span><b id="access-reading-within-label">Hasta 30 min (inclusive)</b></dt><dd></dd></div>
+              <div class="access-reading-line"><dt><span class="access-above" aria-hidden="true"></span><b id="access-reading-above-label">Con ruta, más de 30 min</b></dt><dd></dd></div>
+              <div class="access-reading-line"><dt><span class="access-unrouted" aria-hidden="true"></span><b>Sin ruta calculada</b></dt><dd></dd></div>
+            </dl>
+          </div>
+        </div>
+        <p class="access-reading-note">La base es toda la población de referencia del ámbito, también la que no tiene una ruta calculada. El tiempo es una estimación en coche al destino más próximo del inventario, no al centro asignado ni en transporte público.
+          <button type="button" id="access-reading-source">Fuente y metodología</button></p>
+      </section>
+      <article class="map-card access-map-card">
+        <div class="card-title"><h3 id="access-map-title">Mapa de isocronas</h3><div class="access-map-actions"><button class="text-button" type="button" id="access-map-overview" hidden>Ver mapa completo</button><button class="text-button" type="button" id="access-reset" hidden>Ver ámbito completo</button></div></div>
+        <div class="map-host" id="access-map"></div>
+        <div class="access-legend" id="access-legend" aria-label="Bandas de tiempo"></div>
+        <div class="obs-source-links" data-obs-manual-source="true" id="access-map-sources"></div>
+      </article>
+      <article class="table-card access-data-card">
+        <div class="card-title"><h3 id="access-table-title">Resultados por concejo</h3></div>
+        <p class="map-note" id="access-note"></p>
+        <p class="map-note" id="access-coverage" hidden></p>
+        <ul id="access-bands" class="access-bands" aria-labelledby="access-table-title" hidden></ul>
+        <h4 class="access-regional-title" id="access-regional-title">Resultados por concejo</h4>
+        <div class="table-scroll" id="access-summary-scroll"><table aria-labelledby="access-regional-title"><thead id="access-headers"></thead><tbody id="access-rows"></tbody><tfoot id="access-total"></tfoot></table></div>
+        <div class="obs-source-links" data-obs-manual-source="true" id="access-table-sources"></div>
+      </article>
+      <details class="definitions access-extra-card" id="access-origins" hidden>
+        <summary id="access-origin-title">Ver tiempos y destinos por unidad de población</summary>
+        <div class="table-scroll"><table aria-label="Tiempos y destinos por unidad de población">
+          <thead id="access-origin-header"></thead>
+          <tbody id="access-origin-rows"></tbody>
+        </table></div>
+      </details>
+      <div id="access-inventory"></div>
+      <section class="definitions access-extra-card" aria-labelledby="access-download-title">
+        <div class="card-title"><h3 id="access-download-title">Descargas del estudio</h3></div>
+        <div id="access-downloads" class="access-downloads"></div>
+      </section>
+    </div>
+    <noscript>Activa JavaScript para consultar los mapas y resultados.</noscript>
+  </main>
+  <dialog class="method-dialog" id="access-method">
+    <form method="dialog">
+      <button class="dialog-close" aria-label="Cerrar">×</button>
+      <h2>Metodología y fuentes</h2>
+      <div id="access-method-content"></div>
+      <button class="dialog-ok">Cerrar</button>
+    </form>
+  </dialog>
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Accesibilidad · Tiempo y coste de combustible en coche</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/data/accesibilidad/indice.js?v=30.2"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+  <script src="assets/data/accesibilidad/costes/modelo.js?v=30.3"></script>
+  <script src="assets/js/accesibilidad-lectura.js?v=30-previa-1"></script>
+  <script src="assets/js/accesibilidad-previa.js?v=30-previa-1"></script>
+</body>
+</html>

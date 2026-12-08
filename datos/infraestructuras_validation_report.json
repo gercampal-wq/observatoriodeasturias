@@ -1,0 +1,112 @@
+{
+  "status": "ok",
+  "phase": 2025,
+  "municipalities": 78,
+  "covered": 74,
+  "excluded": [
+    "33004",
+    "33024",
+    "33044",
+    "33066"
+  ],
+  "series": 23,
+  "rows": 1794,
+  "checks": {
+    "expectedScope": true,
+    "allSeriesAvailableFor74": true
+  },
+  "ranges": {
+    "INF-01": {
+      "minimum": 95.1577,
+      "maximum": 100.0
+    },
+    "INF-02": {
+      "minimum": 5.714,
+      "maximum": 347.616
+    },
+    "INF-03": {
+      "minimum": 203,
+      "maximum": 41967
+    },
+    "INF-04": {
+      "minimum": 84.556,
+      "maximum": 100.0
+    },
+    "INF-05": {
+      "minimum": 1.516,
+      "maximum": 85.545
+    },
+    "INF-06": {
+      "minimum": 14.8355,
+      "maximum": 100.0
+    },
+    "INF-07": {
+      "minimum": 0,
+      "maximum": 6735
+    },
+    "INF-08": {
+      "minimum": 12.506,
+      "maximum": 659.319
+    },
+    "INF-09:CA": {
+      "minimum": 10.604,
+      "maximum": 442.375
+    },
+    "INF-09:OT": {
+      "minimum": 1.902,
+      "maximum": 151.294
+    },
+    "INF-09:TR": {
+      "minimum": 0,
+      "maximum": 106.572
+    },
+    "INF-10:B": {
+      "minimum": 9.684,
+      "maximum": 420.576
+    },
+    "INF-10:R": {
+      "minimum": 0,
+      "maximum": 84.969
+    },
+    "INF-10:M": {
+      "minimum": 0,
+      "maximum": 35.854
+    },
+    "INF-10:NP": {
+      "minimum": 1.355,
+      "maximum": 182.876
+    },
+    "INF-11": {
+      "minimum": 175,
+      "maximum": 9202
+    },
+    "INF-12": {
+      "minimum": 211.3301,
+      "maximum": 1873.9496
+    },
+    "INF-13:deportivos": {
+      "minimum": 1,
+      "maximum": 56
+    },
+    "INF-13:culturales": {
+      "minimum": 0,
+      "maximum": 35
+    },
+    "INF-13:parques": {
+      "minimum": 3,
+      "maximum": 58
+    },
+    "INF-13:municipales": {
+      "minimum": 2,
+      "maximum": 35
+    },
+    "INF-14": {
+      "minimum": 4.1667,
+      "maximum": 85.7143
+    },
+    "INF-15": {
+      "minimum": 0,
+      "maximum": 46
+    }
+  }
+}

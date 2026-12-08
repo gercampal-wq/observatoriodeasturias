@@ -1,0 +1,11 @@
+{
+  "status": "ok",
+  "checks": {
+    "municipalities78": true,
+    "allAsturiasCodes": true,
+    "sixIndicators": true,
+    "completeSeries": true,
+    "validPercentages": true
+  },
+  "rows": 468
+}

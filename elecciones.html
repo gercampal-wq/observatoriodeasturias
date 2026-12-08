@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Resultados de elecciones municipales, autonómicas y generales por municipio de Asturias.">
+  <title>Elecciones · Observatorio de Asturias</title>
+  <link rel="icon" href="assets/logo-observatorio.svg?v=18.2" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <link rel="stylesheet" href="assets/css/lectura-territorial.css?v=1">
+<link rel="stylesheet" href="assets/css/lectura-indicadores.css?v=30-lectura-1">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+  <header class="v6-section-header elections-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row"><span class="v6-section-identity">Elecciones</span><nav aria-label="Navegación principal"><a href="index.html">Portada</a><a href="demografia.html">Demografía</a><a href="territorio.html">Territorio</a><a href="infraestructuras.html">Infraestructuras</a><a href="sector_primario.html">Sector primario y agroalimentario</a><a href="mercado_laboral.html">Mercado laboral</a><a href="economia.html">Economía</a><a href="turismo.html">Turismo</a><a class="current" href="elecciones.html">Elecciones</a></nav></div>
+    </div>
+  </header>
+
+  <main class="dashboard elections-dashboard primary-v11">
+    <section class="page-intro">
+      <p class="eyebrow">Área 12</p>
+      <h1>Elecciones</h1>
+      <p>Participación, resultados y representación en elecciones municipales, autonómicas y generales, con detalle por municipio y evolución histórica.</p>
+    </section>
+
+    <nav class="section-tabs elections-tabs" id="elections-tabs" aria-label="Tipos de elecciones"></nav>
+
+    <section class="filters contextual-filters elections-controls" aria-label="Filtros electorales">
+      <div class="filter-heading"><div><strong>Filtros</strong><span id="elections-filter-summary">Convocatoria, territorio y candidatura</span></div><button id="elections-reset" class="text-button" type="button">Restablecer</button></div>
+      <div class="filter-grid elections-filter-grid">
+        <label class="primary-select"><span>Convocatoria</span><select id="elections-election"></select></label>
+        <details class="filter wide" id="elections-filter-years" hidden><summary><span>Convocatorias</span><strong id="elections-years-summary">Todas</strong></summary><div class="filter-popover"><div class="filter-actions"><button type="button" data-years-action="all">Todas</button><button type="button" data-years-action="none">Ninguna</button></div><div class="check-list" id="elections-years-list"></div><div class="filter-done"><button type="button" data-years-action="done">Hecho</button></div></div></details>
+        <label class="primary-select" id="elections-comparison-a-wrap" hidden><span>Convocatoria A</span><select id="elections-comparison-a"></select></label>
+        <label class="primary-select" id="elections-comparison-b-wrap" hidden><span>Convocatoria B</span><select id="elections-comparison-b"></select></label>
+        <label class="primary-select" id="elections-circ-wrap" hidden><span>Circunscripción</span><select id="elections-circ"></select></label>
+        <details class="filter wide" id="elections-filter-territories"><summary><span>Municipios</span><strong id="elections-territories-summary">Todos</strong></summary><div class="filter-popover"><input id="elections-territory-search" class="filter-search" type="search" placeholder="Buscar municipio"><div class="filter-actions"><button type="button" data-territory-action="all">Todos</button><button type="button" data-territory-action="none">Ninguno</button></div><div class="check-list municipalities" id="elections-territories-list"></div><div class="filter-done"><button type="button" data-territory-action="done">Hecho</button></div></div></details>
+        <label class="primary-select" id="elections-party-wrap"><span>Candidatura</span><select id="elections-party"></select></label>
+        <label class="primary-select" id="elections-family-wrap" hidden><span>Formación política</span><select id="elections-family"></select></label>
+        <details class="filter wide" id="elections-filter-formations" hidden><summary><span>Formaciones políticas</span><strong id="elections-formations-summary">6 seleccionadas</strong></summary><div class="filter-popover"><div class="filter-actions"><button type="button" data-formations-action="relevant">Relevantes</button><button type="button" data-formations-action="all">Todas</button><button type="button" data-formations-action="none">Ninguna</button></div><div class="check-list" id="elections-formations-list"></div><div class="filter-done"><button type="button" data-formations-action="done">Hecho</button></div></div></details>
+      </div>
+      <p class="map-note" id="elections-filter-note">Haz clic en el mapa para elegir un municipio. Usa Ctrl, Cmd o Mayús para seleccionar varios. Las candidaturas disponibles dependen de la convocatoria.</p>
+    </section>
+
+    <section class="labor-heading panel-heading">
+      <div><p class="eyebrow">Consulta electoral</p><h2 id="elections-view-title">Elecciones municipales</h2><p id="elections-view-description">Resultados por municipio y evolución desde 1979.</p></div>
+      <div class="labor-heading-actions"><span class="scope-badge" id="elections-scope-badge">78 municipios</span><button type="button" id="elections-export" class="method-button">Exportar CSV</button></div>
+    </section>
+    <div class="metric-select-wrap"><label for="elections-metric">Indicador</label><select id="elections-metric"></select></div>
+
+    <section id="elections-kpis" class="primary-kpis" aria-live="polite"></section>
+    <div id="od-election-jump" class="od-territory-jump"><button id="od-to-compare" type="button">Comparar dos convocatorias</button></div>
+    <article id="od-vote-change" class="od-extra" data-preview aria-labelledby="od-vote-heading" hidden>
+      <header><span class="od-tag">Elecciones · Voto a candidaturas</span><h3 id="od-vote-heading">Cómo cambió el voto entre convocatorias</h3><p class="od-lead">Lee de A a B. La diferencia se expresa en puntos porcentuales (pp).</p><p class="od-help od-meta"></p></header>
+      <div class="od-result-spark" aria-live="polite"></div>
+      <p class="od-help od-description"></p>
+      <details><summary>Ver votos y denominadores</summary><div class="od-table-wrap" tabindex="0"><table><thead><tr></tr></thead><tbody></tbody></table></div></details>
+    </article>
+
+
+    <section class="visual-grid elections-overview-grid" id="elections-overview">
+      <article class="map-card" id="elections-map-card"><div class="card-title"><h3 id="elections-map-title">Mapa municipal</h3><span id="elections-map-period">—</span></div><div class="map-layout"><div class="map-host" id="elections-map"></div><div class="legend" id="elections-legend"></div></div></article>
+      <article class="table-card" id="elections-table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="elections-table-unit">—</span></div><div class="table-scroll"><table id="elections-table"></table></div></article>
+    </section>
+
+    <section class="visual-grid elections-donut-grid" id="elections-donuts">
+      <article class="chart-card" id="elections-turnout-card"><div class="card-title"><h3 id="elections-turnout-title">Participación</h3><span id="elections-turnout-note">—</span></div><div id="elections-turnout-donut" class="elections-donut-host"></div></article>
+      <article class="chart-card" id="elections-results-card"><div class="card-title"><h3 id="elections-results-title">Resultados</h3><span id="elections-results-note">Principales candidaturas</span></div><div id="elections-results-donut" class="elections-donut-host"></div></article>
+      <article class="chart-card" id="elections-electorate-card" hidden><div class="card-title"><h3>Resultados sobre el electorado</h3><span id="elections-electorate-note">Incluye abstención</span></div><div id="elections-electorate-donut" class="elections-donut-host"></div></article>
+    </section>
+
+    <section class="elections-comparison-results-grid" id="elections-comparison-results" hidden aria-label="Comparación de resultados electorales">
+      <article class="map-card comparison-map-card"><div class="card-title"><h3 id="elections-compare-map-a-title">Candidatura más votada</h3><span id="elections-compare-map-a-note">—</span></div><div class="map-layout"><div class="map-host" id="elections-compare-map-a"></div><div class="legend" id="elections-compare-legend-a"></div></div></article>
+      <article class="map-card comparison-map-card"><div class="card-title"><h3 id="elections-compare-map-b-title">Candidatura más votada</h3><span id="elections-compare-map-b-note">—</span></div><div class="map-layout"><div class="map-host" id="elections-compare-map-b"></div><div class="legend" id="elections-compare-legend-b"></div></div></article>
+      <article class="chart-card"><div class="card-title"><h3 id="elections-compare-turnout-a-title">Participación</h3><span id="elections-compare-turnout-a-note">—</span></div><div id="elections-compare-turnout-a" class="elections-donut-host"></div></article>
+      <article class="chart-card"><div class="card-title"><h3 id="elections-compare-turnout-b-title">Participación</h3><span id="elections-compare-turnout-b-note">—</span></div><div id="elections-compare-turnout-b" class="elections-donut-host"></div></article>
+      <article class="chart-card"><div class="card-title"><h3 id="elections-compare-votes-a-title">Resultados</h3><span id="elections-compare-votes-a-note">—</span></div><div id="elections-compare-votes-a" class="elections-donut-host"></div></article>
+      <article class="chart-card"><div class="card-title"><h3 id="elections-compare-votes-b-title">Resultados</h3><span id="elections-compare-votes-b-note">—</span></div><div id="elections-compare-votes-b" class="elections-donut-host"></div></article>
+      <article class="chart-card"><div class="card-title"><h3 id="elections-compare-seats-a-title">Representación</h3><span id="elections-compare-seats-a-note">—</span></div><div id="elections-compare-seats-a" class="elections-donut-host"></div></article>
+      <article class="chart-card"><div class="card-title"><h3 id="elections-compare-seats-b-title">Representación</h3><span id="elections-compare-seats-b-note">—</span></div><div id="elections-compare-seats-b" class="elections-donut-host"></div></article>
+    </section>
+
+    <section class="labor-lower-grid" id="elections-lower">
+      <article class="chart-card" id="elections-trend-card"><div class="card-title"><h3 id="elections-trend-title">Evolución histórica</h3><span id="elections-trend-note">—</span></div><div id="elections-trend"></div></article>
+      <article class="chart-card" id="elections-ranking-card"><div class="card-title"><h3 id="elections-ranking-title">Comparación municipal</h3><span id="elections-ranking-note">—</span></div><div id="elections-ranking" class="labor-ranking-scroll"></div></article>
+      <article class="chart-card" id="elections-representation-trend-card" hidden><div class="card-title"><h3 id="elections-representation-trend-title">Evolución de la representación</h3><span id="elections-representation-trend-note">—</span></div><div id="elections-representation-trend"></div></article>
+    </section>
+
+    <section class="definitions labor-methodology"><div class="card-title"><h3>Lectura del indicador</h3><button type="button" class="method-button" id="elections-method-button">Fuente y metodología</button></div><div id="elections-method-summary"></div></section>
+  </main>
+
+  <dialog id="elections-method-dialog" class="method-dialog"><form method="dialog"><button class="dialog-close" aria-label="Cerrar">×</button><div id="elections-method-content"></div><button class="dialog-ok">Cerrar</button></form></dialog>
+
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Elecciones · Resultados oficiales</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/js/chart-tooltips.js?v=19"></script>
+  <script src="assets/data/elecciones.js"></script>
+  <script src="assets/data/mapa.js"></script>
+  <script src="assets/js/map-breaks-mapas.js?v=30-mapas-20261205"></script>
+  <script src="assets/js/elecciones-cambios.js?v=1"></script>
+  <script src="assets/js/elecciones-areas.js?v=1"></script>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+<script defer src="assets/js/fichas-indicadores.js?v=30-lectura-1"></script>
+</body>
+</html>

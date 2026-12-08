@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Comparador de Municipios del Observatorio de Asturias.">
+  <title>Comparador de Municipios · Observatorio de Asturias</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <link rel="stylesheet" href="assets/css/observatorio-lectura-areas.css?v=30-previa-areas-20261205">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+<header class="v6-section-header"><div class="v6-wrap"><div class="v6-brand-kicker">Información territorial</div><a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a><p>Demografía, economía y sociedad de los municipios asturianos</p><div class="v6-section-row"><span class="v6-section-identity">Comparador de Municipios</span><nav aria-label="Navegación principal"><a href="index.html">Portada</a><a href="territorio.html">Territorio</a><a href="demografia.html">Demografía</a><a href="infraestructuras.html">Infraestructuras</a><a href="mercado_laboral.html">Mercado laboral</a><a href="sector_primario.html">Sector primario</a><a href="economia.html">Economía</a><a href="turismo.html">Turismo</a></nav></div></div></header>
+  <main class="dashboard profile-dashboard">
+    <section class="page-intro"><p class="eyebrow">Lectura transversal</p><h1>Comparador de Municipios</h1><p>Selecciona varios concejos para consultar conjuntamente una selección de indicadores principales de todas las áreas del Observatorio.</p></section>
+    <section class="filters profile-controls" aria-label="Selección de concejos">
+      <div class="filter-heading"><div><strong>Concejos comparados</strong><span id="profile-summary">Ningún concejo seleccionado</span></div><div class="profile-actions"><button id="profile-all" class="text-button" type="button">Seleccionar todos</button><button id="profile-none" class="text-button" type="button">Limpiar</button></div></div>
+      <input id="profile-search" class="filter-search" type="search" placeholder="Buscar concejo…">
+      <div id="profile-municipalities" class="profile-municipalities"></div>
+      <p class="map-note">La selección queda guardada en la dirección de la página para poder compartir la comparación.</p>
+    </section>
+    <section id="profile-empty" class="profile-empty"><strong>Selecciona uno o varios concejos.</strong><span>La tabla se adapta automáticamente a la selección.</span></section>
+    <section id="profile-output" hidden>
+      <div class="profile-heading"><div><p class="eyebrow">Comparación municipal</p><h2 id="profile-area-title">Indicadores principales</h2></div><button id="profile-csv" class="method-button" type="button">Descargar CSV</button></div>
+      <div id="profile-area-tabs" class="profile-area-tabs" role="tablist" aria-label="Filtrar indicadores por área"></div>
+
+      <section id="obs-profile-visual" class="obs-client-visual" data-preview="comparador" aria-labelledby="obs-profile-visual-title">
+        <header class="obs-client-visual-head"><div><span class="obs-chart-visual-kicker">Lectura rápida</span><h3 id="obs-profile-visual-title">Un indicador a la vez</h3><p>Compara los concejos seleccionados en la misma escala.</p></div><label for="obs-profile-indicator">Indicador del gráfico<select id="obs-profile-indicator"></select></label></header>
+        <p id="obs-profile-visual-meta" class="obs-client-visual-meta"></p>
+        <div id="obs-profile-dots"></div>
+        <div id="obs-profile-chart-source"></div>
+      </section>
+      <div class="table-card profile-table-card"><div class="table-scroll"><table id="profile-table"></table></div></div>
+    </section>
+  </main>
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Comparador de Municipios · Versión 19</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/data/perfil_concejos.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/observatorio-comparacion-areas.js?v=30-previa-areas-20261205"></script>
+  <script src="assets/js/perfil_concejos-lectura-areas.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+</body>
+</html>
+
+
+

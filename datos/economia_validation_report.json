@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "generated": "2026-11-14",
+  "indicators": 21,
+  "municipalities": 78,
+  "coverage_latest": {
+    "empresas_activas": 76,
+    "empresas_por_1000": 76,
+    "vab_total": 78,
+    "vab_por_habitante": 78,
+    "vab_primario_pct": 78,
+    "vab_industria_pct": 78,
+    "vab_construccion_pct": 78,
+    "vab_servicios_pct": 78,
+    "numero_poligonos": 50,
+    "superficie_poligonos": 50,
+    "superficie_industrial_poligonos": 50,
+    "numero_centros_empresas": 20,
+    "superficie_centros_empresas": 20,
+    "oficinas_bancarias": 78,
+    "oficinas_bancarias_por_10000": 78,
+    "municipio_sin_oficina": 78,
+    "gasto_total_por_habitante": 74,
+    "inversion_real_por_habitante": 74,
+    "gasto_actuaciones_economicas_por_habitante": 74,
+    "gasto_comercio_turismo_pymes_por_habitante": 74,
+    "gasto_desarrollo_empresarial_por_habitante": 74
+  },
+  "checks": {
+    "bank_all_municipalities": true,
+    "hacienda_reporting_municipalities": true,
+    "business_spaces_available": true
+  }
+}

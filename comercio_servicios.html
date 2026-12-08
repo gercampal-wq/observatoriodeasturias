@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Comercio y servicios privados en los 78 concejos de Asturias.">
+  <title>Comercio y servicios · Observatorio de Asturias</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <link rel="stylesheet" href="assets/css/areas-productivas.css?v=30-areas-20261205">
+<link rel="stylesheet" href="assets/css/lectura-indicadores.css?v=30-lectura-1">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+  <header class="v6-section-header commerce-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row"><span class="v6-section-identity">Comercio y servicios</span><nav aria-label="Navegación principal"><a href="index.html">Portada</a><a href="economia.html">Economía</a><a href="industria.html">Industria</a><a class="current" href="comercio_servicios.html">Comercio y servicios</a><a href="turismo.html">Turismo</a></nav></div>
+    </div>
+  </header>
+
+  <main class="dashboard commerce-dashboard primary-v11">
+    <section class="page-intro">
+      <p class="eyebrow">Área 07</p>
+      <h1>Comercio y servicios</h1>
+      <p>Actividad comercial, empleo, producción y tejido empresarial de los servicios privados en los municipios asturianos.</p>
+    </section>
+
+    <nav class="section-tabs commerce-tabs" id="commerce-tabs" aria-label="Subapartados de Comercio y servicios"></nav>
+
+    <section class="filters contextual-filters commerce-controls" aria-label="Filtros">
+      <div class="filter-heading"><div><strong>Filtros</strong><span>Selección municipal y periodo</span></div><button id="commerce-reset" class="text-button" type="button">Restablecer</button></div>
+      <div class="filter-grid labor-filter-grid">
+        <details class="filter wide" id="commerce-filter-territories"><summary><span>Territorio</span><strong id="commerce-territories-summary">Todos</strong></summary><div class="filter-popover"><input id="commerce-territory-search" class="filter-search" type="search" placeholder="Buscar concejo"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list municipalities" id="commerce-territories-list"></div><div class="filter-done"><button type="button" data-action="done">Hecho</button></div></div></details>
+        <label class="primary-select"><span>Periodo</span><select id="commerce-period"></select></label>
+      </div>
+      <p class="map-note">Clic en el mapa selecciona un concejo; Ctrl/Cmd/Mayús permite selección múltiple. “Sin dato” no se interpreta como cero.</p>
+    </section>
+
+    <section class="labor-heading panel-heading">
+      <div><p class="eyebrow">Subapartado</p><h2 id="commerce-view-title">Actividad comercial</h2><p id="commerce-view-description"></p></div>
+      <div class="labor-heading-actions"><button type="button" id="commerce-export" class="method-button">Exportar datos</button></div>
+    </section>
+    <div class="commerce-metric-row">
+      <div class="metric-select-wrap"><label for="commerce-indicator">Indicador</label><select id="commerce-indicator"></select></div>
+      <div class="metric-select-wrap" id="commerce-category-wrap"><label for="commerce-category">Tipo de actividad</label><select id="commerce-category"></select></div>
+    </div>
+
+    <section id="commerce-kpis" class="primary-kpis" aria-live="polite"></section>
+
+    <section class="visual-grid labor-map-grid">
+      <article class="map-card"><div class="card-title"><h3 id="commerce-map-title">Mapa municipal</h3><span id="commerce-map-period">—</span></div><div class="map-layout"><div class="map-host" id="commerce-map"></div><div class="legend" id="commerce-legend"></div></div></article>
+      <article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="commerce-table-unit">—</span></div><div class="table-scroll"><table id="commerce-table"></table></div></article>
+    </section>
+
+    <section class="labor-lower-grid comparison-trend-grid">
+      <article class="chart-card"><div class="card-title"><h3>Selección frente a Asturias</h3><span id="commerce-comparison-note">Último periodo seleccionado</span></div><div id="commerce-comparison"></div></article>
+      <article class="chart-card" id="commerce-trend-card"><div class="card-title"><h3 id="commerce-trend-title">Evolución</h3><span id="commerce-trend-note">Periodos publicados</span></div><div id="commerce-trend"></div></article>
+    </section>
+
+    <section class="definitions labor-methodology"><div class="card-title"><h3>Fuente y metodología</h3></div><div id="commerce-method-summary"></div></section>
+  </main>
+
+  <dialog id="commerce-method-dialog" class="method-dialog"><form method="dialog"><button class="dialog-close" aria-label="Cerrar">×</button><div id="commerce-method-content"></div><button class="dialog-ok">Cerrar</button></form></dialog>
+
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Comercio y servicios · Datos oficiales</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/js/chart-tooltips.js?v=27.0"></script>
+  <script src="assets/js/map-selection.js?v=27.0"></script>
+  <script src="assets/data/comercio_servicios.js?v=30-revision-20261204"></script>
+  <script src="assets/data/mapa.js"></script>
+  <script src="assets/js/map-breaks-mapas.js?v=30-mapas-20261205"></script>
+  <script src="assets/js/areas-productivas.js?v=30-areas-20261205"></script><script src="assets/js/comercio_servicios-areas-productivas.js?v=30-areas-20261205"></script>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+<script defer src="assets/js/fichas-indicadores.js?v=30-lectura-1"></script>
+</body>
+</html>

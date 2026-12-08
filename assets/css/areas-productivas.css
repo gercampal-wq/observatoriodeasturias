@@ -1,0 +1,40 @@
+.obs-productiva{--productiva:#166965;--productiva-alt:#3d6c9a;--productiva-paper:#f6faf9;color:#162e35;margin:1rem 0 1.15rem;border:1px solid #cadaDB;border-top:4px solid var(--productiva);border-radius:1rem;padding:clamp(.85rem,2.4vw,1.65rem);background:var(--productiva-paper);min-width:0;}
+.obs-productiva[hidden]{display:none}
+.obs-productiva h3{margin:.16rem 0 .45rem;font-size:clamp(1.35rem,3vw,1.9rem);line-height:1.15;color:#18323a}
+.obs-productiva p{margin:.45rem 0 .75rem;line-height:1.45}
+.obs-productiva-kicker{display:flex;gap:.45rem;align-items:center;flex-wrap:wrap;font-size:.74rem;letter-spacing:.065em;text-transform:uppercase;font-weight:800;color:#135b58}
+.obs-productiva-kicker span:last-child{padding:.15rem .5rem;background:#e6f0ef;border-radius:1rem;letter-spacing:.02em}
+.obs-productiva-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr));gap:.6rem;margin:.75rem 0}
+.obs-productiva-metric{border:1px solid #d5e4e6;background:white;padding:.75rem .85rem;border-radius:.65rem;display:grid;gap:.1rem}
+.obs-productiva-metric span,.obs-productiva-metric small{color:#354e58}
+.obs-productiva-metric strong{display:block;color:#154b50;font-size:clamp(1.15rem,4vw,1.55rem);overflow-wrap:anywhere}
+.obs-productiva table{width:100%;margin:.5rem 0;border-collapse:collapse;line-height:1.35;font-size:.91rem;table-layout:fixed}
+.obs-productiva th,.obs-productiva td{border-bottom:1px solid #d7e5e6;text-align:right;padding:.45rem .35rem;overflow-wrap:anywhere;white-space:normal;}
+.obs-productiva thead th{color:#334f54;font-size:.81rem;background:#e9f1f0}
+.obs-productiva th:first-child{text-align:left}
+.obs-productiva details{margin:.75rem 0 0}
+.obs-productiva summary{font-weight:750;color:#165751;cursor:pointer}
+.obs-productiva-note{font-size:.83rem;color:#374f59}
+.obs-productiva-note a{color:#12615d}
+.obs-productiva-legend{display:flex;flex-wrap:wrap;gap:.3rem .85rem;margin:.5rem 0;font-size:.83rem;font-weight:600;list-style:none;padding:0}
+.obs-productiva-legend li{display:flex;align-items:center;gap:.35rem}
+.obs-productiva-legend i{width:.9rem;height:.76rem;flex:none;border-radius:.15rem;background:var(--swatch);}
+.obs-productiva-axis{font-size:clamp(.75rem,2vw,.91rem);font-weight:700;color:#354d57;margin:.15rem 0}
+.obs-productiva-svg{display:block;width:100%;max-width:49rem;height:auto;overflow:visible;margin:auto}
+.obs-productiva-stackgroup{display:grid;gap:.7rem;margin:1rem 0;}
+.obs-productiva-stackhead{display:flex;justify-content:space-between;font-size:.92rem;gap:.5rem;line-height:1.3}
+.obs-productiva-stack{display:flex;min-height:1.55rem;overflow:hidden;border-radius:.3rem;border:1px solid #8a9ea2;background:white}
+.obs-productiva-stack span{display:block;min-width:0;}
+.obs-productiva-chartlabel{font-weight:800;color:#1b444a}
+.obs-productiva-bars{display:grid;gap:.5rem;margin:.75rem 0}
+.obs-productiva-barrow{display:grid;align-items:center;grid-template-columns:minmax(5rem,1fr) repeat(2,minmax(0,1.3fr));gap:.6rem;font-size:.85rem}
+.obs-productiva-pair strong{display:block;font-variant-numeric:tabular-nums}
+.obs-productiva-pair i{display:block;position:relative;min-width:0;height:.38rem;background:#e1e9e9;border-radius:.3rem;margin-top:.16rem}
+.obs-productiva-pair b{position:absolute;background:var(--productiva);left:0;top:0;bottom:0;border-radius:.3rem;}
+.obs-productiva-pair:last-child b{background:var(--productiva-alt)}
+.obs-productiva-subnote{margin:.6rem 0;color:#43535c;font-size:.82rem;}
+@media(max-width:520px){.obs-productiva-legend{font-size:.76rem}.obs-productiva-barrow{gap:.35rem;grid-template-columns:minmax(4.5rem,1fr) repeat(2,minmax(0,1.1fr))}.obs-productiva-barrow span{overflow-wrap:anywhere}.obs-productiva th,.obs-productiva td{padding:.4rem .23rem;font-size:.78rem}}
+.obs-productiva-crop-trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(14rem,100%),1fr));gap:.6rem;margin:.75rem 0}
+.obs-productiva-crop-trends>div{border:1px solid #d5e4e6;background:white;padding:.65rem .6rem;border-radius:.65rem;font-size:.85rem}
+.obs-productiva-crop-trends span{color:#405766}
+.obs-productiva-mini-svg{display:block;width:100%;height:auto;max-height:120px}

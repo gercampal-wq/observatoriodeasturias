@@ -1,0 +1,16 @@
+﻿concejo;tipo;nombre;estado;incluido_en_rutas;fuente;directorio_municipal;fuente_coordenadas;objeto_osm;observacion
+Avilés;cine;Sala Cine Fran Gayo · Centro Niemeyer;Programación comprobada;Sí;https://www.centroniemeyer.es/events/event/64-edicin-del-ficx-en-el-centro-niemeyer-copiar/;;https://www.openstreetmap.org/node/1221800360;node/1221800360;Sala cultural
+Carreño;cine;Teatro Prendes;Programación comprobada;Sí;https://teatroprendes.es/;;https://www.openstreetmap.org/way/262489664;way/262489664;Cartelera mensual de Candás
+Corvera de Asturias;cine;Odeón Parque Astur;Programación comprobada;Sí;https://odeonmulticines.com/odeon-parque-astur;;https://www.openstreetmap.org/node/11197716464;node/11197716464;Multicines
+Gijón;cine;Autocine Gijón;Fuera del alcance;No;https://www.cultura.gob.es/dam/jcr:41f9abcf-e542-4e69-a645-308bbdcbedf1/6-9-censo-salas.pdf;;;;Figura en el censo de 2023. Sin programación vigente localizada
+Gijón;cine;Ocine Premium Los Fresnos;Programación comprobada;Sí;https://centrocomerciallosfresnos.com/cartelera-ocine/;;https://www.openstreetmap.org/node/13763204886;node/13763204886;Multicines
+Gijón;cine;Paraninfo de la Laboral;Programación comprobada;Sí;https://www.laboralcinemateca.es/de/laboral-cinemateca-gijon/-/calendarsuite/event/viva/19278414/oDnlecULNCAR;;https://www.turismoasturias.es/es/web/infoasturiasempresas/mice/organiza-tu-evento/sedes/-/asset_publisher/2K4denAqbl0h/content/id/11833965;;Programación de Laboral Cinemateca. Acceso al recinto
+Gijón;cine;Yelmo Ocimax Gijón;Programación comprobada;Sí;https://www.yelmocines.es/cartelera/asturias;;https://www.openstreetmap.org/node/29569586;node/29569586;Multicines
+Mieres;cine;Artesiete Caudalia;Pendiente de contraste;No;https://www.caudalia.es/es/carteleradelcine.asp;;;;Figura en directorios históricos. Su cartelera oficial consultada está vacía
+Navia;cine;Cine Fantasio;Programación comprobada;Sí;https://proyecfilmcines.com/fantasio-navia/;;https://www.openstreetmap.org/way/439944257;way/439944257;Cartelera y venta de entradas
+Oviedo;cine;Cine parroquial San Juan el Real;Pendiente de contraste;No;https://www.cultura.gob.es/dam/jcr:41f9abcf-e542-4e69-a645-308bbdcbedf1/6-9-censo-salas.pdf;;;;Figura en el censo de 2023. Sin programación actual comprobada
+Oviedo;cine;Cines Embajadores Foncalada;Programación comprobada;Sí;https://cinesembajadores.es/oviedo/;;https://www.openstreetmap.org/node/11844972418;node/11844972418;Cartelera de Oviedo
+Oviedo;cine;Teatro Filarmónica · Ciclo RADAR;Programación comprobada;Sí;https://teatrofilarmonica.es/paginas/eventos.html;;https://www.openstreetmap.org/way/300940666;way/300940666;Ciclo municipal de proyecciones
+Oviedo;cine;Yelmo Los Prados;Programación comprobada;Sí;https://www.yelmocines.es/cartelera/asturias;;https://www.openstreetmap.org/node/493379159;node/493379159;Multicines
+San Martín del Rey Aurelio;cine;Artesiete Nalón;Pendiente de contraste;No;https://artesiete.es/;;;;Figura en directorios históricos. Sin sesiones vigentes comprobadas
+Siero;cine;Cinesa Parque Principado;Programación comprobada;Sí;https://www.parqueprincipado.com/establecimientos/cinesa/;;https://www.openstreetmap.org/node/444802438;node/444802438;Multicines

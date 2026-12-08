@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "checks": {
+    "parishes857": true,
+    "uniqueCodes": true,
+    "completeCrosswalk": true,
+    "validSurface": true,
+    "validPopulation": true
+  },
+  "population": 977401,
+  "surface": 10591.737,
+  "unassignedPopulation": 37727,
+  "unassignedSurface": 13.497
+}

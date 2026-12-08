@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Sector primario de los 78 concejos de Asturias.">
+  <title>Sector primario · Observatorio de Asturias</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <link rel="stylesheet" href="assets/css/areas-productivas.css?v=30-areas-20261205">
+<link rel="stylesheet" href="assets/css/lectura-indicadores.css?v=30-lectura-1">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+  <header class="v6-section-header primary-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row"><span class="v6-section-identity">Sector primario</span><nav aria-label="Navegación principal"><a href="index.html">Portada</a><a href="demografia.html">Demografía</a><a href="territorio.html">Territorio</a><a href="infraestructuras.html">Infraestructuras</a><a class="current" href="sector_primario.html">Sector primario</a><a href="mercado_laboral.html">Mercado laboral</a><a href="economia.html">Economía</a><a href="industria.html">Industria</a><a href="turismo.html">Turismo</a></nav></div>
+    </div>
+  </header>
+
+  <main class="dashboard primary-dashboard primary-v11">
+    <section class="page-intro">
+      <p class="eyebrow">Área 05</p>
+      <h1>Sector primario</h1><p class="source-links"><a href="pesca.html">Consulta el área de Pesca ↗</a></p>
+      <p>Actividad agraria, ganadera, forestal, pesquera y agroindustrial con series municipales oficiales, periodos reales y referencia regional.</p>
+    </section>
+
+    <nav class="section-tabs primary-main-tabs" id="primary-tabs" aria-label="Bloques del módulo"></nav>
+
+    <section class="filters contextual-filters primary-controls" aria-label="Filtros">
+      <div class="filter-heading"><div><strong id="primary-view-title">Cultivos</strong><span id="primary-view-summary">Indicadores municipales y referencia Asturias</span></div><button id="primary-reset" class="text-button" type="button">Restablecer</button></div>
+      <div class="filter-grid">
+        <details class="filter wide" id="primary-filter-municipalities"><summary><span>Territorio</span><strong id="primary-municipalities-summary">Todos</strong></summary><div class="filter-popover"><input id="primary-municipality-search" class="filter-search" type="search" placeholder="Buscar concejo"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list municipalities" id="primary-municipalities-list"></div><div class="filter-done"><button type="button" data-action="done">Hecho</button></div></div></details>
+        <label class="primary-select"><span>Categoría</span><select id="primary-category"></select></label>
+        <label class="primary-select agriculture-series-select" hidden><span>Serie y metodología</span><select id="primary-surface-series"><option value="statistical">Estadística agraria municipal · 2006–2016</option><option value="pac">Superficie declarada PAC · 2016–2022</option></select></label>
+        <label class="primary-select"><span>Periodo</span><select id="primary-period"></select></label>
+      </div>
+      <p class="map-note">Clic en el mapa selecciona un concejo. Ctrl/Cmd/Mayús + clic permite una selección múltiple cuando la regla de agregación lo admite.</p>
+    </section>
+
+    <header class="panel-heading primary-default-heading"><div><p class="eyebrow">Subapartado</p><h2 id="primary-content-title">Cultivos</h2><p id="primary-content-description">Indicadores municipales y referencia Asturias.</p></div></header>
+    <label class="metric-select-wrap subsection-indicator-select"><span>Indicador</span><select id="primary-indicator"></select></label>
+
+    <section id="primary-feature" class="primary-feature" aria-live="polite"></section>
+    <section class="visual-grid primary-v11-grid">
+      <article class="map-card"><div class="card-title"><h3 id="primary-map-title">Mapa municipal</h3><span id="primary-map-period">—</span></div><div class="map-layout"><div class="map-host" id="primary-map"></div><div class="legend" id="primary-legend"></div></div></article>
+      <article class="chart-card"><div class="card-title"><h3 id="primary-trend-title">Evolución</h3><span id="primary-trend-note">Periodos reales</span></div><div id="primary-trend" class="chart-scroll"></div></article>
+    </section>
+    <section class="chart-grid primary-v11-detail">
+      <article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="primary-table-unit">—</span></div><div class="table-scroll"><table id="primary-table"></table></div></article>
+      <article class="chart-card primary-method-card"><div class="card-title"><h3>Lectura del indicador</h3><button type="button" class="method-button" id="primary-method-button">Fuente y metodología</button></div><div id="primary-reading"></div></article>
+    </section>
+  </main>
+
+  <dialog id="primary-method-dialog" class="method-dialog"><form method="dialog"><button class="dialog-close" aria-label="Cerrar">×</button><div id="primary-method-content"></div><button class="dialog-ok">Cerrar</button></form></dialog>
+  <div id="primary-tooltip" class="tooltip" role="status"></div>
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Sector primario · Datos oficiales</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+<script src="assets/js/chart-tooltips.js?v=11.tooltips"></script><script src="assets/js/map-selection.js?v=12.selection"></script><script src="assets/data/sector_primario.js"></script><script src="assets/data/mapa.js"></script><script src="assets/js/comparison-components.js?v=11.tooltips"></script><script src="assets/js/renewal.js?v=11.c8"></script><script src="assets/js/agriculture.js?v=24.0"></script><script src="assets/js/primary_pattern.js?v=23.0"></script><script src="assets/js/map-breaks-mapas.js?v=30-mapas-20261205"></script>
+  <script src="assets/js/areas-productivas.js?v=30-areas-20261205"></script><script src="assets/js/sector_primario-areas-productivas.js?v=30-areas-20261205"></script><script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script><script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+<script defer src="assets/js/fichas-indicadores.js?v=30-lectura-1"></script>
+</body>
+</html>
+
+
+

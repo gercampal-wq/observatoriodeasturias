@@ -1,0 +1,80 @@
+﻿ambito;codigo_ine;nombre;unidad_origen;poblacion_2025;con_ruta;sin_ruta;media_min;hab_hasta_5_min;hab_hasta_10_min;hab_hasta_15_min;hab_hasta_20_min;hab_hasta_30_min;hab_hasta_45_min;hab_hasta_60_min;destino_fuera_asturias
+alimentacion;33001;Allande;entidad singular;1507;1495;12;7,5;686;1003;1234;1344;1486;1495;1495;0
+alimentacion;;Asturias;Mixta;1015128;1009602;5526;1,89;910304;984615;1000191;1004740;1008968;1009586;1009602;0
+alimentacion;33002;Aller;entidad singular;10007;9914;93;3,28;7414;8931;9866;9906;9914;9914;9914;0
+alimentacion;33003;Amieva;entidad singular;591;577;14;8,87;117;361;507;576;576;577;577;0
+alimentacion;33004;Avilés;sección censal;75915;75915;0;1,06;75915;75915;75915;75915;75915;75915;75915;0
+alimentacion;33006;Bimenes;entidad singular;1632;1623;9;3,88;1072;1623;1623;1623;1623;1623;1623;0
+alimentacion;33007;Boal;entidad singular;1372;1298;74;3,85;909;1110;1232;1295;1298;1298;1298;0
+alimentacion;33008;Cabrales;entidad singular;1902;1879;23;4,69;1162;1700;1730;1777;1879;1879;1879;0
+alimentacion;33005;Belmonte de Miranda;entidad singular;1366;1359;7;20,21;0;104;308;568;1205;1343;1359;0
+alimentacion;33019;Colunga;entidad singular;3168;3168;0;2,33;2598;3085;3146;3168;3168;3168;3168;0
+alimentacion;33009;Cabranes;entidad singular;1095;1095;0;5,5;440;1029;1095;1095;1095;1095;1095;0
+alimentacion;33010;Candamo;entidad singular;1902;1886;16;5,8;765;1587;1886;1886;1886;1886;1886;0
+alimentacion;33011;Cangas del Narcea;entidad singular;11290;11070;220;7,31;6480;7423;8461;9628;10853;11070;11070;0
+alimentacion;33012;Cangas de Onís;entidad singular;6366;6354;12;2,55;5058;6067;6276;6324;6354;6354;6354;0
+alimentacion;33013;Caravia;entidad singular;487;487;0;2,75;487;487;487;487;487;487;487;0
+alimentacion;33014;Carreño;entidad singular;10296;10250;46;2,68;8238;10110;10250;10250;10250;10250;10250;0
+alimentacion;33015;Caso;entidad singular;1444;1390;54;7,37;458;946;1334;1386;1390;1390;1390;0
+alimentacion;33016;Castrillón;entidad singular;21986;21898;88;2,25;19898;21746;21898;21898;21898;21898;21898;0
+alimentacion;33017;Castropol;entidad singular;3201;3192;9;3,57;2047;3155;3192;3192;3192;3192;3192;0
+alimentacion;33018;Coaña;entidad singular;3314;3296;18;4,14;2494;3212;3296;3296;3296;3296;3296;0
+alimentacion;33020;Corvera de Asturias;entidad singular;15793;15779;14;1,34;15429;15779;15779;15779;15779;15779;15779;0
+alimentacion;33021;Cudillero;entidad singular;4896;4426;470;2,73;3819;4323;4426;4426;4426;4426;4426;0
+alimentacion;33030;Illas;entidad singular;1049;1049;0;8,59;132;607;1048;1049;1049;1049;1049;0
+alimentacion;33022;Degaña;entidad singular;767;767;0;2,73;510;743;767;767;767;767;767;0
+alimentacion;33023;Franco, El;entidad singular;3740;3705;35;2,84;3004;3400;3646;3705;3705;3705;3705;0
+alimentacion;33024;Gijón;sección censal;271259;271259;0;1,09;262912;271259;271259;271259;271259;271259;271259;0
+alimentacion;33025;Gozón;entidad singular;10396;10396;0;2,91;7061;9936;10396;10396;10396;10396;10396;0
+alimentacion;33026;Grado;entidad singular;9656;9542;114;2,77;8153;8813;9138;9291;9513;9542;9542;0
+alimentacion;33027;Grandas de Salime;entidad singular;767;766;1;4,21;503;622;742;758;766;766;766;0
+alimentacion;33028;Ibias;entidad singular;1084;1073;11;15,09;299;414;588;638;1003;1073;1073;0
+alimentacion;33034;Valdés;entidad singular;10763;10696;67;3,19;8897;9752;10293;10581;10676;10696;10696;0
+alimentacion;33029;Illano;entidad singular;278;278;0;20,39;0;0;67;165;227;278;278;0
+alimentacion;33031;Langreo;sección censal;38615;38615;0;1,83;36810;38615;38615;38615;38615;38615;38615;0
+alimentacion;33032;Laviana;entidad singular;12393;12298;95;2,45;11238;12246;12298;12298;12298;12298;12298;0
+alimentacion;33033;Lena;entidad singular;10411;10402;9;1,63;9255;10019;10304;10351;10402;10402;10402;0
+alimentacion;33035;Llanera;entidad singular;14010;14010;0;3,34;9279;13651;14010;14010;14010;14010;14010;0
+alimentacion;33036;Llanes;entidad singular;13529;13529;0;1,74;12435;13331;13529;13529;13529;13529;13529;0
+alimentacion;33037;Mieres;sección censal;36368;36368;0;2,66;28978;36368;36368;36368;36368;36368;36368;0
+alimentacion;33038;Morcín;entidad singular;2459;2453;6;4,59;1426;2279;2453;2453;2453;2453;2453;0
+alimentacion;33039;Muros de Nalón;entidad singular;1953;1953;0;1,41;1953;1953;1953;1953;1953;1953;1953;0
+alimentacion;33064;Santo Adriano;entidad singular;283;282;1;6,35;166;205;282;282;282;282;282;0
+alimentacion;33040;Nava;entidad singular;5257;5033;224;2,45;4077;5033;5033;5033;5033;5033;5033;0
+alimentacion;33041;Navia;entidad singular;8039;7569;470;1,58;7077;7565;7569;7569;7569;7569;7569;0
+alimentacion;33042;Noreña;entidad singular;5127;5127;0;0,57;5047;5127;5127;5127;5127;5127;5127;0
+alimentacion;33043;Onís;entidad singular;746;614;132;2,31;533;597;614;614;614;614;614;0
+alimentacion;33044;Oviedo;sección censal;223576;223576;0;1,12;217446;222686;223576;223576;223576;223576;223576;0
+alimentacion;33045;Parres;entidad singular;5141;4846;295;2,74;3753;4725;4838;4846;4846;4846;4846;0
+alimentacion;33046;Peñamellera Alta;entidad singular;496;496;0;12,27;0;97;393;496;496;496;496;0
+alimentacion;33047;Peñamellera Baja;entidad singular;1195;1195;0;2,99;913;1155;1195;1195;1195;1195;1195;0
+alimentacion;33065;Sariego;entidad singular;1251;1251;0;3,05;1019;1251;1251;1251;1251;1251;1251;0
+alimentacion;33066;Siero;entidad singular;52997;52144;853;1,74;47263;51571;52144;52144;52144;52144;52144;0
+alimentacion;33048;Pesoz;entidad singular;134;133;1;8,79;1;110;123;133;133;133;133;0
+alimentacion;33049;Piloña;entidad singular;6729;6621;108;4,05;4309;6075;6603;6621;6621;6621;6621;0
+alimentacion;33050;Ponga;entidad singular;573;555;18;17,42;0;61;187;315;555;555;555;0
+alimentacion;33051;Pravia;entidad singular;7786;7768;18;2,35;6253;7335;7584;7768;7768;7768;7768;0
+alimentacion;33052;Proaza;entidad singular;690;685;5;5,05;356;613;641;685;685;685;685;0
+alimentacion;33053;Quirós;entidad singular;1141;1141;0;6,28;433;933;1083;1141;1141;1141;1141;0
+alimentacion;33054;Regueras, Las;entidad singular;1881;1881;0;5,68;1090;1559;1818;1881;1881;1881;1881;0
+alimentacion;33055;Ribadedeva;entidad singular;1700;1700;0;1,95;1582;1700;1700;1700;1700;1700;1700;0
+alimentacion;33056;Ribadesella;entidad singular;5629;5629;0;3,53;4455;5560;5627;5629;5629;5629;5629;0
+alimentacion;33057;Ribera de Arriba;entidad singular;1852;1852;0;5,44;601;1758;1852;1852;1852;1852;1852;0
+alimentacion;33058;Riosa;entidad singular;1684;1683;1;9,4;0;1274;1663;1683;1683;1683;1683;0
+alimentacion;33059;Salas;entidad singular;4766;4714;52;3,45;3388;4289;4625;4680;4714;4714;4714;0
+alimentacion;33060;San Martín del Rey Aurelio;entidad singular;15526;15363;163;1,21;14643;15345;15363;15363;15363;15363;15363;0
+alimentacion;33061;San Martín de Oscos;entidad singular;336;331;5;16,57;0;0;156;253;319;331;331;0
+alimentacion;33062;Santa Eulalia de Oscos;entidad singular;423;423;0;3,87;280;415;423;423;423;423;423;0
+alimentacion;33063;San Tirso de Abres;entidad singular;397;394;3;2,69;315;388;394;394;394;394;394;0
+alimentacion;33067;Sobrescobio;entidad singular;842;842;0;2,48;562;842;842;842;842;842;842;0
+alimentacion;33068;Somiedo;entidad singular;1045;1042;3;12,5;235;390;714;843;1042;1042;1042;0
+alimentacion;33069;Soto del Barco;entidad singular;3816;3806;10;1,16;3697;3806;3806;3806;3806;3806;3806;0
+alimentacion;33070;Tapia de Casariego;entidad singular;3535;3524;11;2,59;2991;3320;3508;3524;3524;3524;3524;0
+alimentacion;33071;Taramundi;entidad singular;545;545;0;4,69;348;432;528;545;545;545;545;0
+alimentacion;33072;Teverga;entidad singular;1504;1496;8;4,41;956;1230;1496;1496;1496;1496;1496;0
+alimentacion;33073;Tineo;entidad singular;8705;8630;75;6,7;4938;6065;7219;7983;8559;8630;8630;0
+alimentacion;33074;Vegadeo;entidad singular;3938;3926;12;1,87;3295;3759;3910;3926;3926;3926;3926;0
+alimentacion;33075;Villanueva de Oscos;entidad singular;244;241;3;13,14;0;68;176;240;241;241;241;0
+alimentacion;33076;Villaviciosa;entidad singular;15386;13848;1538;3,36;9463;12777;13783;13848;13848;13848;13848;0
+alimentacion;33077;Villayón;entidad singular;1052;1052;0;7,24;488;795;930;1028;1052;1052;1052;0
+alimentacion;33078;Yernes y Tameza;entidad singular;134;134;0;25,24;0;0;0;0;134;134;134;0

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Turismo en Asturias: oferta municipal, demanda, estacionalidad, empresas y empleo.">
+  <title>Turismo · Observatorio de Asturias</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <link rel="stylesheet" href="assets/css/lectura-social.css?v=30-social-20261205">
+<link rel="stylesheet" href="assets/css/lectura-indicadores.css?v=30-lectura-1">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+  <header class="v6-section-header tourism-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row"><span class="v6-section-identity">Turismo</span><nav aria-label="Navegación principal"><a href="index.html">Portada</a><a href="demografia.html">Demografía</a><a href="territorio.html">Territorio</a><a href="infraestructuras.html">Infraestructuras</a><a href="sector_primario.html">Sector primario y agroalimentario</a><a href="mercado_laboral.html">Mercado laboral</a><a href="economia.html">Economía</a><a class="current" href="turismo.html">Turismo</a></nav></div>
+    </div>
+  </header>
+
+  <main class="dashboard tourism-dashboard primary-v11">
+    <section class="page-intro">
+      <p class="eyebrow">Área 08</p>
+      <h1>Turismo</h1>
+      <p>Oferta, capacidad, empresas, demanda, empleo e impacto económico con datos municipales y series oficiales.</p>
+    </section>
+
+    <nav class="section-tabs tourism-tabs" id="tourism-tabs" aria-label="Subapartados de Turismo"></nav>
+
+    <section class="filters contextual-filters tourism-controls" aria-label="Filtros de Turismo">
+      <div class="filter-heading"><div><strong>Filtros</strong><span id="tourism-filter-summary">Selección territorial, periodo y categorías</span></div><button id="tourism-reset" class="text-button" type="button">Restablecer</button></div>
+      <div class="filter-grid tourism-filter-grid">
+        <details class="filter wide" id="tourism-filter-territories"><summary><span>Territorio</span><strong id="tourism-territories-summary">Todos</strong></summary><div class="filter-popover"><input id="tourism-territory-search" class="filter-search" type="search" placeholder="Buscar concejo"><div class="filter-actions"><button type="button" data-action="all">Todos</button><button type="button" data-action="none">Ninguno</button></div><div class="check-list municipalities" id="tourism-territories-list"></div><div class="filter-done"><button type="button" data-action="done">Hecho</button></div></div></details>
+        <label class="primary-select" id="tourism-context-wrap"><span id="tourism-context-label">Actividad</span><select id="tourism-context"></select></label>
+        <details class="filter wide" id="tourism-filter-categories"><summary><span id="tourism-categories-label">Tipos</span><strong id="tourism-categories-summary">Total</strong></summary><div class="filter-popover"><div class="filter-actions"><button type="button" data-category-action="all">Todos</button><button type="button" data-category-action="none">Ninguno</button></div><div class="check-list" id="tourism-categories-list"></div><div class="filter-done"><button type="button" data-category-action="done">Hecho</button></div></div></details>
+        <details class="filter wide" id="tourism-filter-origins"><summary><span>Procedencia</span><strong id="tourism-origins-summary">Total</strong></summary><div class="filter-popover"><div class="filter-actions"><button type="button" data-origin-action="all">Todas</button><button type="button" data-origin-action="none">Ninguna</button></div><div class="check-list" id="tourism-origins-list"></div><div class="filter-done"><button type="button" data-origin-action="done">Hecho</button></div></div></details>
+        <label class="primary-select"><span id="tourism-period-label">Periodo</span><select id="tourism-period"></select></label>
+      </div>
+      <p class="map-note" id="tourism-filter-note">Los filtros actualizan tarjetas, mapa, tabla y gráficos. Los datos protegidos o no publicados nunca se muestran como cero.</p>
+    </section>
+
+    <section class="labor-heading panel-heading">
+      <div><p class="eyebrow">Subapartado</p><h2 id="tourism-view-title">Oferta y capacidad</h2><p id="tourism-view-description"></p></div>
+      <div class="labor-heading-actions"><span class="scope-badge" id="tourism-scope-badge">78 concejos</span><button type="button" id="tourism-export" class="method-button">Exportar datos</button></div>
+    </section>
+    <div class="metric-select-wrap"><label for="tourism-metric" id="tourism-metric-label">Indicador</label><select id="tourism-metric"></select></div>
+
+    <section id="tourism-kpis" class="primary-kpis" aria-live="polite"></section>
+    <section id="tourism-social-insight" class="obs-social" data-preview hidden></section>
+
+    <section id="tourism-municipal-panel" class="visual-grid labor-map-grid">
+      <article class="map-card"><div class="card-title"><h3 id="tourism-map-title">Mapa municipal</h3><span id="tourism-map-period">—</span></div><div class="map-layout"><div class="map-host" id="tourism-map"></div><div class="legend" id="tourism-legend"></div></div></article>
+      <article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="tourism-table-unit">—</span></div><div class="table-scroll"><table id="tourism-table"></table></div></article>
+    </section>
+
+    <section id="tourism-regional-panel" class="visual-grid tourism-regional-grid" hidden>
+      <article class="chart-card"><div class="card-title"><h3 id="tourism-profile-title">Perfil mensual</h3><span id="tourism-profile-period">—</span></div><div id="tourism-month-profile"></div></article>
+      <article class="table-card"><div class="card-title"><h3 id="tourism-breakdown-title">Detalle</h3><span id="tourism-breakdown-unit">—</span></div><div class="table-scroll"><table id="tourism-breakdown"></table></div></article>
+    </section>
+
+    <section class="labor-lower-grid">
+      <article class="chart-card"><div class="card-title"><h3 id="tourism-trend-title">Evolución</h3><span id="tourism-trend-note">Periodos publicados</span></div><div id="tourism-trend"></div></article>
+      <article class="chart-card" id="tourism-secondary-card"><div class="card-title"><h3 id="tourism-secondary-title">Comparación municipal</h3><span id="tourism-secondary-note">Concejos con dato</span></div><div id="tourism-secondary" class="labor-ranking-scroll"></div></article>
+    </section>
+
+    <section class="definitions labor-methodology"><div class="card-title"><h3>Lectura del indicador</h3><button type="button" class="method-button" id="tourism-method-button">Fuente y metodología</button></div><div id="tourism-method-summary"></div></section>
+  </main>
+
+  <dialog id="tourism-method-dialog" class="method-dialog"><form method="dialog"><button class="dialog-close" aria-label="Cerrar">×</button><div id="tourism-method-content"></div><button class="dialog-ok">Cerrar</button></form></dialog>
+
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Turismo · Datos oficiales</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/js/chart-tooltips.js?v=16.turismo"></script>
+  <script src="assets/data/turismo.js?v=30-revision-20261204"></script>
+  <script src="assets/data/mapa.js"></script>
+  <script src="assets/js/comparison-components.js?v=21.1"></script>
+  <script src="assets/js/map-breaks-mapas.js?v=30-mapas-20261205"></script>
+  <script src="assets/js/turismo-lectura.js?v=30-social-20261205"></script>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+<script defer src="assets/js/fichas-indicadores.js?v=30-lectura-1"></script>
+</body>
+</html>
+

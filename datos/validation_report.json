@@ -1,0 +1,115 @@
+{
+  "status": "ok",
+  "municipalities": 78,
+  "coverage": {
+    "population": [
+      2000,
+      2025
+    ],
+    "age": [
+      2001,
+      2025
+    ],
+    "pyramid": [
+      2001,
+      2025
+    ],
+    "nationality": [
+      2002,
+      2025
+    ],
+    "naturalMovement": [
+      2001,
+      2024
+    ],
+    "migration": [
+      2021,
+      2024
+    ]
+  },
+  "rows": {
+    "population": 5928,
+    "evolution": 5928,
+    "age": 17550,
+    "ageQuinquennial": 122850,
+    "ageIndicators": 5850,
+    "nationality": 4680,
+    "foreignIndicators": 2340
+  },
+  "checks": {
+    "uniqueKeys": true,
+    "completeAgeBySex2001_2025": true,
+    "completeAgeQuinquennialBySex2001_2025": true,
+    "completeNationalityTotal2002_2025": true,
+    "nationalityBySex2023_2025": true,
+    "ageIndicatorsRecalculated": true,
+    "sourceIndicatorDifferences": 0,
+    "foreignIndicatorDifferences": 0,
+    "acceptedCensusVsLegacyTotalDifferences2023_2025": 203
+  },
+  "decisions": [
+    "Para 2023–2025 prevalece el total del Censo anual derivado de los grupos de edad consolidados; las diferencias frente al antiguo poblacion_total.csv quedan registradas."
+  ],
+  "populationVsOriginalSample": [
+    [
+      "33001",
+      2023,
+      1556,
+      1552
+    ],
+    [
+      "33001",
+      2024,
+      1531,
+      1530
+    ],
+    [
+      "33001",
+      2025,
+      1507,
+      1506
+    ],
+    [
+      "33002",
+      2023,
+      10066,
+      10076
+    ],
+    [
+      "33002",
+      2024,
+      9990,
+      10012
+    ],
+    [
+      "33002",
+      2025,
+      10007,
+      10011
+    ],
+    [
+      "33003",
+      2023,
+      601,
+      599
+    ],
+    [
+      "33004",
+      2023,
+      75643,
+      75518
+    ],
+    [
+      "33004",
+      2024,
+      75663,
+      75351
+    ],
+    [
+      "33004",
+      2025,
+      75915,
+      75517
+    ]
+  ]
+}

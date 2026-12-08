@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "checks": {
+    "municipalities": true,
+    "indicators": 31,
+    "officialSources": true,
+    "prtrYears2017_2024": true,
+    "prtrMunicipalMatch": true
+  },
+  "environment": {
+    "registeredComplexes": 122,
+    "unmatchedMunicipalities": [],
+    "airPollutants": 51,
+    "waterPollutants": 45,
+    "years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  }
+}

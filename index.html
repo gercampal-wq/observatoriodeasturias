@@ -1,23 +1,200 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Observatorio de Asturias</title>
+  <meta name="description" content="Información estadística para conocer y comparar la realidad de los municipios asturianos.">
+  <link rel="icon" href="assets/logo-observatorio.svg?v=17.2" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css?v=30.2">
+  <link rel="stylesheet" href="assets/css/observatorio-lectura-areas.css?v=30-previa-areas-20261205">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+<style id="obs-new-badges">.obs-new-pill{display:inline-block;vertical-align:middle;margin-left:.4em;padding:.1em .45em;border-radius:20px;background:#ffe79e;color:#503707;font-size:.73rem;font-weight:800;letter-spacing:0;text-transform:none;white-space:nowrap}</style>
 </head>
+<body class="home-v6 home-v17">
+  <header class="v17-home-header">
+    <div class="v6-wrap v17-home-topbar">
+      <a class="v17-home-logo" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img src="assets/logo-observatorio.svg?v=17.2" alt="Observatorio de Asturias"></a>
+      <nav class="v17-home-nav" aria-label="Navegación principal"><a class="current" href="index.html" aria-current="page">Inicio</a><a href="#areas-title">Áreas</a><a href="#catalogo-indicadores">Indicadores</a><a href="perfil_concejos.html">Comparador de Municipios</a><a href="reportes.html">Informes municipales</a></nav>
+    </div>
+    <div class="v6-wrap v17-hero-copy">
+      <h1>Observatorio de Asturias</h1>
+      <h2>Los municipios asturianos en datos</h2>
+      <p>Información estadística para conocer y comparar<br class="v17-wide-break"> la realidad de los municipios asturianos.</p>
+      <p class="obs-data-updated" style="font-size:.85rem;line-height:1.35;margin:.35rem 0 0"><small>Última actualización de datos: <time datetime="2026-12-05">5 de diciembre de 2026</time></small></p>
+    </div>
+  </header>
 
-<body>
+  <main class="v6-wrap v6-home-main v17-home-main">
 
-  <h1>Observatorio de Asturias</h1>
+    <section class="obs-home-choices" data-preview="portada" aria-labelledby="obs-home-choices-title">
+      <span class="v17-section-kicker">Accesos rápidos</span>
+      <h2 id="obs-home-choices-title">¿Qué quieres consultar?</h2>
+      <div class="obs-home-choices-grid">
+        <article class="obs-home-choice">
+          <div><small>01 · Un territorio</small><h3>Conoce un concejo</h3><p>Consulta sus principales cifras en una sola página.</p></div>
+          <form action="perfil_concejos.html" method="get">
+            <label for="obs-home-council">Elige un concejo</label>
+            <select id="obs-home-council" name="c" required><option value="">Selecciona…</option><option value="33001">Allande</option><option value="33002">Aller</option><option value="33003">Amieva</option><option value="33004">Avilés</option><option value="33005">Belmonte de Miranda</option><option value="33006">Bimenes</option><option value="33007">Boal</option><option value="33008">Cabrales</option><option value="33009">Cabranes</option><option value="33010">Candamo</option><option value="33011">Cangas del Narcea</option><option value="33012">Cangas de Onís</option><option value="33013">Caravia</option><option value="33014">Carreño</option><option value="33015">Caso</option><option value="33016">Castrillón</option><option value="33017">Castropol</option><option value="33018">Coaña</option><option value="33019">Colunga</option><option value="33020">Corvera de Asturias</option><option value="33021">Cudillero</option><option value="33022">Degaña</option><option value="33023">Franco, El</option><option value="33024">Gijón</option><option value="33025">Gozón</option><option value="33026">Grado</option><option value="33027">Grandas de Salime</option><option value="33028">Ibias</option><option value="33029">Illano</option><option value="33030">Illas</option><option value="33031">Langreo</option><option value="33032">Laviana</option><option value="33033">Lena</option><option value="33034">Valdés</option><option value="33035">Llanera</option><option value="33036">Llanes</option><option value="33037">Mieres</option><option value="33038">Morcín</option><option value="33039">Muros de Nalón</option><option value="33040">Nava</option><option value="33041">Navia</option><option value="33042">Noreña</option><option value="33043">Onís</option><option value="33044">Oviedo</option><option value="33045">Parres</option><option value="33046">Peñamellera Alta</option><option value="33047">Peñamellera Baja</option><option value="33048">Pesoz</option><option value="33049">Piloña</option><option value="33050">Ponga</option><option value="33051">Pravia</option><option value="33052">Proaza</option><option value="33053">Quirós</option><option value="33054">Regueras, Las</option><option value="33055">Ribadedeva</option><option value="33056">Ribadesella</option><option value="33057">Ribera de Arriba</option><option value="33058">Riosa</option><option value="33059">Salas</option><option value="33060">San Martín del Rey Aurelio</option><option value="33061">San Martín de Oscos</option><option value="33062">Santa Eulalia de Oscos</option><option value="33063">San Tirso de Abres</option><option value="33064">Santo Adriano</option><option value="33065">Sariego</option><option value="33066">Siero</option><option value="33067">Sobrescobio</option><option value="33068">Somiedo</option><option value="33069">Soto del Barco</option><option value="33070">Tapia de Casariego</option><option value="33071">Taramundi</option><option value="33072">Teverga</option><option value="33073">Tineo</option><option value="33074">Vegadeo</option><option value="33075">Villanueva de Oscos</option><option value="33076">Villaviciosa</option><option value="33077">Villayón</option><option value="33078">Yernes y Tameza</option></select>
+            <button type="submit" class="obs-home-cta">Ver ficha</button>
+          </form>
+        </article>
+        <article class="obs-home-choice">
+          <div><small>02 · Varios territorios</small><h3>Compara concejos</h3><p>Elige varios municipios y contrasta sus indicadores.</p></div>
+          <a href="perfil_concejos.html" class="obs-home-cta">Abrir comparador</a>
+        </article>
+        <article class="obs-home-choice">
+          <div><small>03 · Una pregunta</small><h3>Busca un indicador</h3><p>Encuentra el dato que necesitas por nombre o por área.</p></div>
+          <a href="#catalogo-indicadores" class="obs-home-cta">Abrir catálogo</a>
+        </article>
+      </div>
+    </section>
+    <section class="v6-home-intro" aria-labelledby="intro-title">
+      <div>
+        <div class="v6-brand-kicker accent">Datos para conocer Asturias</div>
+        <h2 id="intro-title">Una lectura municipal del territorio</h2>
+        <p>Información pública organizada para consultar, comparar y comprender la realidad de los concejos asturianos. Los indicadores se presentan con referencias territoriales claras y proceden de fuentes estadísticas oficiales.</p>
+      </div>
+      <aside class="v6-status-box">
+        <strong>Catorce áreas disponibles</strong>
+        <p>Ya se pueden explorar Territorio, Demografía, Mercado laboral, Economía, Sector primario, Pesca, Industria, Comercio y servicios, Mercado inmobiliario, Turismo, Infraestructuras, Educación, Sanidad y Elecciones.</p>
+      </aside>
+    </section>
 
-  <p>Datos estadísticos de Asturias.</p>
-
-  <h2>Demografía</h2>
-
-  <p>
-    Próximamente: población, nacimientos, defunciones,
-    migraciones y evolución demográfica.
-  </p>
-
+    <section class="v6-areas v17-topics" aria-labelledby="areas-title">
+      <div class="v6-areas-heading v17-section-heading">
+        <div><span class="v17-section-kicker">Información territorial y municipal</span><h2 id="areas-title">Explorar por temas</h2></div>
+        <p>Catorce áreas temáticas construidas a partir de fuentes estadísticas oficiales.</p>
+      </div>
+      <div class="v6-area-grid">
+        <article class="v6-area-card active area-territorio">
+          <a class="v6-card-main" href="territorio.html">Territorio</a>
+          <div class="v6-area-number">01 · DISPONIBLE</div>
+          <h3>Territorio</h3>
+          <p>Geografía, relieve, poblamiento, hidrografía y protección territorial de los 78 concejos de Asturias.</p>
+          <ul class="v6-indicator-list">
+            <li><a href="territorio.html#geography">Geografía y relieve</a></li>
+            <li><a href="territorio.html#settlement">Poblamiento y organización territorial</a></li>
+            <li><a href="territorio.html#water">Hidrografía y costa</a></li>
+            <li><a href="territorio.html#cover">Cubierta y protección</a></li>
+          </ul>
+        </article>
+        <article class="v6-area-card active area-demografia">
+          <a class="v6-card-main" href="demografia.html">Demografía</a>
+          <div class="v6-area-number">02 · DISPONIBLE</div>
+          <h3>Demografía</h3>
+          <p>Población, densidad y estructura demográfica de los concejos y parroquias estadísticas.</p>
+          <ul class="v6-indicator-list">
+            <li><a href="demografia.html#poblacion">Población total</a></li>
+            <li><a href="demografia.html#densidad">Densidad de población</a></li>
+            <li><a href="demografia.html#evolucion">Evolución de la población</a></li>
+            <li><a href="demografia.html#edad">Estructura por edad</a></li>
+            <li><a href="demografia.html#nacionalidad">Nacionalidad</a></li>
+            <li><a href="demografia.html#dinamica">Dinámica demográfica</a></li>
+          </ul>
+        </article>
+        <article class="v6-area-card active area-infraestructuras">
+          <a class="v6-card-main" href="infraestructuras.html">Infraestructuras</a>
+          <div class="v6-area-number">11 · DISPONIBLE</div>
+          <h3>Infraestructuras</h3>
+          <p>Infraestructuras y servicios locales del ámbito EIEL.</p>
+          <ul class="v6-indicator-list">
+            <li><a href="infraestructuras.html#abastecimiento">Abastecimiento</a></li>
+            <li><a href="infraestructuras.html#saneamiento">Saneamiento</a></li>
+            <li><a href="infraestructuras.html#red-viaria">Red viaria</a></li>
+            <li><a href="infraestructuras.html#alumbrado">Alumbrado público</a></li>
+            <li><a href="infraestructuras.html#equipamientos">Equipamientos locales</a></li>
+          </ul>
+        </article>
+        <article class="v6-area-card active area-empleo">
+          <a class="v6-card-main" href="mercado_laboral.html">Mercado laboral</a>
+          <div class="v6-area-number">03 · DISPONIBLE</div><h3>Mercado laboral</h3>
+          <p>Situación y evolución del empleo y la actividad laboral.</p><ul class="v6-indicator-list"><li><a href="mercado_laboral.html#employment">Empleo</a></li><li><a href="mercado_laboral.html#affiliation">Afiliación</a></li><li><a href="mercado_laboral.html#unemployment">Paro registrado</a></li><li><a href="mercado_laboral.html#contracts">Contratación</a></li><li><a href="mercado_laboral.html#activity">Actividad y tasas</a></li><li><a href="mercado_laboral.html#occupations">Ocupaciones</a></li></ul>
+        </article>
+        <article class="v6-area-card active area-primario">
+          <a class="v6-card-main" href="sector_primario.html">Sector primario</a>
+          <div class="v6-area-number">05 · DISPONIBLE</div><h3>Sector primario</h3>
+          <p>Recursos, producción y actividad agraria, ganadera, forestal y pesquera.</p><ul class="v6-indicator-list"><li><a href="sector_primario.html#overview/overview">Visión general</a></li><li><a href="sector_primario.html#agriculture/crops">Agricultura</a></li><li><a href="sector_primario.html#livestock/general">Ganadería y leche</a></li><li><a href="sector_primario.html#forestry/forest">Forestal e incendios</a></li><li><a href="pesca.html">Pesca marítima</a></li></ul>
+        </article>
+        <article class="v6-area-card active area-economia">
+          <a class="v6-card-main" href="economia.html">Economía</a>
+          <div class="v6-area-number">04 · DISPONIBLE</div><h3>Economía</h3>
+          <p>Actividad, estructura productiva, servicios financieros y hacienda local.</p><ul class="v6-indicator-list"><li><a href="economia.html#business">Tejido empresarial</a></li><li><a href="economia.html#production">Producción</a></li><li><a href="economia.html#finance">Servicios financieros</a></li><li><a href="economia.html#local-finance">Hacienda local</a></li></ul>
+        </article>
+        <article class="v6-area-card active area-industria">
+          <a class="v6-card-main" href="industria.html">Industria</a>
+          <div class="v6-area-number">07 · DISPONIBLE</div><h3>Industria</h3>
+          <p>Actividad industrial, empleo, espacios productivos, agroindustria y medio ambiente.</p><ul class="v6-indicator-list"><li><a href="industria.html#activity">Actividad y producción</a></li><li><a href="industria.html#employment">Empleo industrial</a></li><li><a href="industria.html#business">Tejido empresarial</a></li><li><a href="industria.html#spaces">Espacios industriales</a></li><li><a href="industria.html#agrofood">Industria agroalimentaria</a></li><li><a href="industria.html#environment">Medio ambiente · PRTR</a></li></ul>
+        </article>
+        <article class="v6-area-card active area-comercio">
+          <a class="v6-card-main" href="comercio_servicios.html">Comercio y servicios</a>
+          <div class="v6-area-number">08 · DISPONIBLE</div><h3>Comercio y servicios</h3>
+          <p>Actividad, empleo, producción y tejido empresarial de los servicios privados.</p><ul class="v6-indicator-list"><li><a href="comercio_servicios.html#activity">Actividad comercial y de servicios</a></li><li><a href="comercio_servicios.html#employment">Empleo y autoempleo</a></li><li><a href="comercio_servicios.html#production">Producción y especialización</a></li><li><a href="comercio_servicios.html#business">Tejido empresarial</a></li></ul>
+        </article>
+        <article class="v6-area-card active area-turismo">
+          <a class="v6-card-main" href="turismo.html">Turismo</a>
+          <div class="v6-area-number">10 · DISPONIBLE</div><h3>Turismo</h3>
+          <p>Oferta, demanda, estacionalidad, empresas y empleo turístico.</p><ul class="v6-indicator-list"><li><a href="turismo.html#offer">Oferta y capacidad</a></li><li><a href="turismo.html#services">Restauración y empresas</a></li><li><a href="turismo.html#mobility">Demanda municipal</a></li><li><a href="turismo.html#seasonality">Ocupación y estacionalidad</a></li><li><a href="turismo.html#context">Rentabilidad hotelera</a></li><li><a href="turismo.html#employment">Empleo e impacto</a></li></ul>
+        </article>
+        <article class="v6-area-card active area-pesca">
+          <a class="v6-card-main" href="pesca.html">Pesca</a>
+          <div class="v6-area-number">06 · DISPONIBLE</div><h3>Pesca <span class="obs-new-pill">¡Nuevo!</span></h3>
+          <p>Subastas en lonja, especies, características de la flota y empleo pesquero.</p>
+          <ul class="v6-indicator-list"><li><a href="pesca.html#lonjas">Lonjas y primera venta</a></li><li><a href="pesca.html#especies">Especies</a></li><li><a href="pesca.html#flota">Flota pesquera</a></li><li><a href="pesca.html#empleo">Empleo</a></li></ul>
+        </article>
+        <article class="v6-area-card active area-vivienda">
+          <a class="v6-card-main" href="mercado_inmobiliario.html">Mercado inmobiliario</a>
+          <div class="v6-area-number">09 · DISPONIBLE</div><h3>Mercado inmobiliario <span class="obs-new-pill">¡Nuevo!</span></h3>
+          <p>Compraventas, precios de venta y alquiler, y acceso a la vivienda por concejo.</p>
+          <ul class="v6-indicator-list"><li><a href="mercado_inmobiliario.html#compraventa">Compraventa</a></li><li><a href="mercado_inmobiliario.html#alquiler">Alquiler habitual</a></li><li><a href="mercado_inmobiliario.html#contexto">Parque y asequibilidad</a></li></ul>
+        </article>
+        <article class="v6-area-card active area-elecciones">
+          <a class="v6-card-main" href="elecciones.html">Elecciones</a>
+          <div class="v6-area-number">14 · DISPONIBLE</div><h3>Elecciones</h3>
+          <p>Participación, resultados y evolución electoral por municipio.</p><ul class="v6-indicator-list"><li><a href="elecciones.html#municipales">Municipales</a></li><li><a href="elecciones.html#autonomicas">Autonómicas</a></li><li><a href="elecciones.html#congreso">Generales · Congreso</a></li></ul>
+        </article>
+        <article class="v6-area-card active area-educacion">
+          <a class="v6-card-main" href="educacion.html">Educación</a>
+          <div class="v6-area-number">12 · DISPONIBLE</div><h3>Educación</h3>
+          <p>Alumnado, centros, unidades y servicios educativos con detalle municipal.</p><ul class="v6-indicator-list"><li><a href="educacion.html#students">Alumnado</a></li><li><a href="educacion.html#centres">Centros y unidades</a></li><li><a href="educacion.html#services">Servicios escolares</a></li><li><a href="educacion.html#directory">Oferta actual</a></li></ul>
+        </article>
+        <article class="v6-area-card active area-health">
+          <a class="v6-card-main" href="sanidad.html">Sanidad</a>
+          <div class="v6-area-number">13 · DISPONIBLE</div><h3>Sanidad</h3>
+          <p>Atención primaria, red asistencial, farmacias, hospitales y mortalidad por causas.</p><ul class="v6-indicator-list"><li><a href="sanidad.html#primary">Atención primaria</a></li><li><a href="sanidad.html#network">Red asistencial</a></li><li><a href="sanidad.html#pharmacy">Farmacias y botiquines</a></li><li><a href="sanidad.html#services">Oferta asistencial</a></li><li><a href="sanidad.html#hospitals">Atención hospitalaria</a></li><li><a href="sanidad.html#mortality">Mortalidad por causas</a></li></ul>
+        </article>
+      </div>
+      <section class="v28-tools-section v28-home-tools" aria-labelledby="v28-tools-title">
+        <div class="v28-tools-heading">
+          <div><span class="v17-section-kicker">Consultas transversales</span><h2 id="v28-tools-title">Herramientas del Observatorio</h2></div>
+          <p>Compara territorios o prepara una selección de datos lista para consultar, compartir o imprimir.</p>
+        </div>
+        <div class="v28-tools-grid">
+          <a class="v28-tool-card v28-tool-access" data-testid="home-tool-card" href="meteorologia.html">
+            <span class="v28-tool-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M12 30a8 8 0 0 1 1-16 11 11 0 0 1 20 4 6 6 0 1 1 4 12zM18 34l-2 5m10-5-2 5m10-5-2 5"/></svg></span>
+            <span class="v28-tool-copy"><small>Previsión y medición</small><strong>¿Acertó la previsión? <span class="obs-new-pill">¡Nuevo!</span></strong><span>Compara el pronóstico meteorológico con lo que realmente pasó en Asturias.</span></span>
+            <b>Abrir herramienta <span aria-hidden="true">→</span></b>
+          </a>
+          <a class="v28-tool-card v28-tool-reports" data-testid="home-tool-card" href="reportes.html">
+            <span class="v28-tool-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M13 6h17l7 7v29H13z"/><path d="M30 6v8h7M19 23h12M19 29h12M19 35h8"/><path d="m7 31 4 4-4 4"/></svg></span>
+            <span class="v28-tool-copy"><small>Seleccionar y documentar</small><strong>Informes municipales a medida</strong><span>Elige municipios e indicadores y genera un documento con datos, gráficos, tablas y fuentes oficiales.</span></span>
+            <b>Crear un informe <span aria-hidden="true">→</span></b>
+          </a>
+          <a class="v28-tool-card v28-tool-access" data-testid="home-tool-card" href="accesibilidad.html">
+            <span class="v28-tool-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M24 42s13-12 13-22a13 13 0 1 0-26 0c0 10 13 22 13 22Z"/><circle cx="24" cy="20" r="4.5"/><path d="M6 42h8m20 0h8"/></svg></span>
+            <span class="v28-tool-copy"><small>Consultar tiempos de viaje</small><strong>Accesibilidad a servicios</strong><span>Explora en el mapa los tiempos estimados en vehículo propio desde concejos y parroquias.</span></span>
+            <b>Abrir el visor <span aria-hidden="true">→</span></b>
+          </a>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Versión 32 · Proyecto basado en fuentes estadísticas oficiales</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
 </body>
 </html>
+
+
+

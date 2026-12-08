@@ -1,0 +1,105 @@
+{
+  "status": "ok",
+  "generated": "2026-11-14",
+  "summary": {
+    "observaciones": 36023,
+    "cubos": 10,
+    "errores": 0,
+    "avisos": 0
+  },
+  "cubes": {
+    "cubierta_urbana": 158,
+    "entidades_por_tamano": 17775,
+    "espacios_protegidos": 790,
+    "hidrografia": 316,
+    "poblamiento": 13825,
+    "relieve": 395,
+    "superficie_municipal": 158,
+    "superficie_por_cuenca": 1738,
+    "superficie_por_intervalo_altitud": 790,
+    "tipo_territorial": 78
+  },
+  "checks": {
+    "codigos_validos": true,
+    "concejos_geometria": 78,
+    "claves_unicas": true,
+    "valores_no_negativos": true,
+    "porcentajes_0_100": true,
+    "periodos_reales_2001_2025": true,
+    "union_proteccion_sin_doble_conteo": true,
+    "concejos_costeros": 21,
+    "comparacion_puntual_sadei": [
+      {
+        "indicador": "porcentaje_entidades_singulares_deshabitadas",
+        "cod_ine": "33000",
+        "periodo": 2025,
+        "oficial": 11.67,
+        "derivado": 11.671201489,
+        "diferencia": 0.001201489
+      },
+      {
+        "indicador": "porcentaje_entidades_singulares_deshabitadas",
+        "cod_ine": "33024",
+        "periodo": 2024,
+        "oficial": 4.81,
+        "derivado": 4.807692308,
+        "diferencia": -0.002307692
+      },
+      {
+        "indicador": "porcentaje_entidades_singulares_deshabitadas",
+        "cod_ine": "33044",
+        "periodo": 2001,
+        "oficial": 4.28,
+        "derivado": 4.280155642,
+        "diferencia": 0.000155642
+      }
+    ],
+    "mdt25": {
+      "originales": 127,
+      "hojas_procesadas_sin_duplicar_huso": 111,
+      "representaciones_duplicadas_entre_husos_excluidas": 16,
+      "hojas_por_huso": {
+        "EPSG:25829": 48,
+        "EPSG:25830": 63
+      },
+      "resolucion_m": 25,
+      "mosaico_epsg": "EPSG:25830",
+      "cobertura_pixeles_asturias_pct": 99.99906364,
+      "pixeles_fuente_negativos_ajustados_a_cero": 351236,
+      "muestras_originales": [
+        {
+          "archivo": "MDT25-ETRS89-H30-0013-2-COB2.tif",
+          "crs": "EPSG:25830",
+          "min_original": 0.0,
+          "max_original": 114.028008
+        },
+        {
+          "archivo": "MDT25-ETRS89-H30-0078-4-COB2.tif",
+          "crs": "EPSG:25830",
+          "min_original": 606.96405,
+          "max_original": 2179.960205
+        },
+        {
+          "archivo": "MDT25-ETRS89-H29-0101-1-COB2.tif",
+          "crs": "EPSG:25829",
+          "min_original": 927.000061,
+          "max_original": 1998.479004
+        }
+      ]
+    },
+    "relieve_territorios": 79,
+    "relieve_orden_altitudinal": true,
+    "relieve_intervalos_100": true,
+    "desviacion_superficie_intervalos_pct": {
+      "min": -0.057949,
+      "max": 0.046833,
+      "media_abs": 0.008981
+    },
+    "clima_aemet_1991_2020_incorporado": false
+  },
+  "errors": [],
+  "warnings": [],
+  "incidencias": [
+    "AEMET documenta las rejillas 1991-2020, pero su descarga pública y su índice cartográfico continúan sirviendo 1981-2010; no se generaron datos climáticos alternativos."
+  ]
+}

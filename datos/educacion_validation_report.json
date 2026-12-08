@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "generated": "2026-11-14",
+  "checks": {
+    "municipalities": true,
+    "periods": true,
+    "latest_complete": true,
+    "directory_rows": true,
+    "core_observations": 191970,
+    "service_observations": 187704
+  }
+}

@@ -1,0 +1,19 @@
+﻿id;nombre;concejo_ine;latitud;longitud;en_red;fuente_inventario;fuente_coordenadas;tipo_centro;nota_localizacion
+way/10973183;Estación de Autobuses de Oviedo · Oviedo;33044;43.369114;-5.851089;Sí;https://www.openstreetmap.org/way/10973183;https://www.openstreetmap.org/way/10973183;;
+way/112587230;Estación ALSA · Gijón;33024;43.538972;-5.667651;Sí;https://www.openstreetmap.org/way/112587230;https://www.openstreetmap.org/way/112587230;;
+way/147493959;Estación de autobuses · Pravia;33051;43.491298;-6.111961;Sí;https://www.openstreetmap.org/way/147493959;https://www.openstreetmap.org/way/147493959;;
+way/177039125;Estación de Autobuses de La Felguera · Langreo;33031;43.304012;-5.691827;Sí;https://www.openstreetmap.org/way/177039125;https://www.openstreetmap.org/way/177039125;;
+way/195861229;Estación de Autobuses Mieres · Mieres;33037;43.244874;-5.777225;Sí;https://www.openstreetmap.org/way/195861229;https://www.openstreetmap.org/way/195861229;;
+way/207759247;Estación de autobuses Tineo · Tineo;33073;43.332608;-6.417907;Sí;https://www.openstreetmap.org/way/207759247;https://www.openstreetmap.org/way/207759247;;
+way/234663285;Estación de autobuses de Ribadesella / Ribeseya · Ribadesella;33056;43.459334;-5.062208;Sí;https://www.openstreetmap.org/way/234663285;https://www.openstreetmap.org/way/234663285;;
+way/252566239;Estación de Autobuses de Luanco · Gozón;33025;43.613038;-5.794150;Sí;https://www.openstreetmap.org/way/252566239;https://www.openstreetmap.org/way/252566239;;
+way/296109867;Estacion de Grado · Grado;33026;43.382905;-6.074339;Sí;https://www.openstreetmap.org/way/296109867;https://www.openstreetmap.org/way/296109867;;
+way/40800645;Estación de Autobuses · Llanes;33036;43.417094;-4.754574;Sí;https://www.openstreetmap.org/way/40800645;https://www.openstreetmap.org/way/40800645;;
+way/554273689;Estación de autobuses de La Pola (Siero) · Siero;33066;43.391686;-5.665313;Sí;https://www.openstreetmap.org/way/554273689;https://www.openstreetmap.org/way/554273689;;
+node/1094103535;Estación de Autobuses de Avilés · Avilés;33004;43.561598;-5.923019;Sí;https://www.openstreetmap.org/node/1094103535;https://www.openstreetmap.org/node/1094103535;;
+node/1110776259;Estación de Autobuses · Lena;33033;43.158471;-5.827358;Sí;https://www.openstreetmap.org/node/1110776259;https://www.openstreetmap.org/node/1110776259;;
+node/449681643;Estación de Autobuses de Villaviciosa · Villaviciosa;33076;43.484309;-5.436021;Sí;https://www.openstreetmap.org/node/449681643;https://www.openstreetmap.org/node/449681643;;
+node/962270420;Estación Autobús Cangas de Narcea · Cangas del Narcea;33011;43.177665;-6.552636;Sí;https://www.openstreetmap.org/node/962270420;https://www.openstreetmap.org/node/962270420;;
+navia-terminal;Estación de autobuses de Navia · Navia;33041;43.536850;-6.723104;Sí;https://www.ctaconecta.com/es/noticias/detalle/Lanzaderas-ALTA-VELOCIDAD-en-autobus-2024-00001/;https://www.openstreetmap.org/node/3021382697;;
+luarca-terminal;Estación de autobuses de Luarca · Valdés;33034;43.543548;-6.534003;Sí;https://www.ctaconecta.com/es/noticias/detalle/Lanzaderas-ALTA-VELOCIDAD-en-autobus-2024-00001/;https://www.openstreetmap.org/node/12335334053;;
+cangas-onis-terminal;Estación de autobuses de Cangas de Onís · Cangas de Onís;33012;43.352464;-5.125494;Sí;https://www.cangasdeonis.es/como-llegar;https://www.infocangasdeonis.com/informacion/aparcamiento.html;;Acceso a la zona de autobuses y aparcamiento.

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pesca · Observatorio de Asturias</title>
+  <meta name="description" content="Subastas en lonja, especies, características de la flota y empleo pesquero en Asturias.">
+  <link rel="icon" href="assets/logo-observatorio.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css?v=32">
+  <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+</head>
+<body>
+  <header class="v6-section-header series-section-header">
+    <div class="v6-wrap">
+      <div class="v6-brand-kicker">Información territorial</div>
+      <a class="v6-site-title" href="index.html" aria-label="Observatorio de Asturias — Inicio"><img class="v17-section-wordmark" src="assets/logo-observatorio-interior.svg?v=17.4" alt=""><span class="v17-section-title">Observatorio de Asturias</span></a>
+      <p>Demografía, economía y sociedad de los municipios asturianos</p>
+      <p class="project-credit">Desarrollado por <a href="https://es.linkedin.com/in/german-campal-fern%C3%A1ndez-43365b53" target="_blank" rel="noopener noreferrer">G. Campal</a> con apoyo de modelos de OpenAI · 2026</p>
+      <div class="v6-section-row"><span class="v6-section-identity">Pesca</span><nav aria-label="Navegación principal"><a href="index.html">Portada</a><a href="territorio.html">Territorio</a><a href="demografia.html">Demografía</a><a href="mercado_laboral.html">Mercado laboral</a><a href="economia.html">Economía</a><a href="industria.html">Industria</a><a href="sector_primario.html">Sector primario</a><a href="turismo.html">Turismo</a><a class="current" aria-current="page" href="pesca.html">Pesca</a></nav></div>
+    </div>
+  </header>
+  <main class="dashboard primary-v11 series-dashboard" data-own-query>
+    <section class="page-intro">
+      <p class="eyebrow">Área temática</p>
+      <h1>Pesca</h1>
+      <p>Subastas en lonja, especies, características de la flota y empleo pesquero en Asturias.</p>
+    </section>
+    <nav class="section-tabs" id="series-tabs" aria-label="Apartados"></nav>
+    <section class="filters contextual-filters" aria-label="Filtros">
+      <div class="filter-heading"><div><strong>Filtros</strong></div><button id="series-reset" class="text-button" type="button">Restablecer</button></div>
+      <div class="filter-grid labor-filter-grid">
+        <details class="filter wide" id="series-territories">
+          <summary><span>Concejos</span><strong id="series-territory-summary">Todos</strong></summary>
+          <div class="filter-popover">
+            <label class="sr-only" for="series-search">Buscar concejo</label>
+            <input id="series-search" class="filter-search" type="search" placeholder="Buscar concejo">
+            <div class="filter-actions"><button type="button" data-scope="all">Todos</button><button type="button" data-scope="none">Ninguno</button></div>
+            <div class="check-list municipalities" id="series-options"></div>
+            <div class="filter-done"><button type="button" data-scope="done">Hecho</button></div>
+          </div>
+        </details>
+        <label id="series-frequency-wrap" class="primary-select"><span>Frecuencia</span><select id="series-frequency"></select></label>
+        <label id="series-period-wrap" class="primary-select"><span>Periodo del mapa y la tabla</span><select id="series-period"></select></label>
+        <label id="series-category-wrap" class="primary-select"><span id="series-category-label">Desglose</span><select id="series-category"></select></label>
+        <label id="series-site-wrap" class="primary-select"><span id="series-site-label">Puerto</span><select id="series-site"></select></label>
+      </div>
+    </section>
+    <section class="labor-heading panel-heading">
+      <div><h2 id="series-heading"></h2></div>
+      <div class="labor-heading-actions"><button type="button" id="series-export" class="method-button">Descargar CSV de la serie</button></div>
+    </section>
+    <div class="series-metric">
+      <div class="metric-select-wrap"><label for="series-indicator">Indicador</label><select id="series-indicator"></select></div>
+    </div>
+    <section id="series-kpis" class="primary-kpis" aria-live="polite"></section>
+    <section class="visual-grid series-visual-grid">
+      <article class="map-card">
+        <div class="card-title"><h3 id="series-map-title">Mapa municipal</h3><span id="series-map-period"></span></div>
+        <div class="map-layout"><div class="map-host" id="series-map"></div><div class="legend" id="series-legend"></div></div>
+      </article>
+      <article class="table-card">
+        <div class="card-title"><h3 id="series-table-title">Detalle municipal</h3><span id="series-table-unit"></span></div>
+        <p id="series-table-note" class="series-table-note"></p>
+        <div class="table-scroll"><table id="series-table"></table></div>
+      </article>
+    </section>
+    <section class="labor-lower-grid comparison-trend-grid series-chart-grid">
+      <article class="chart-card" id="series-comparison-card">
+        <div class="card-title"><h3>Comparación con Asturias</h3><span id="series-comparison-period"></span></div>
+        <div id="series-comparison"></div>
+      </article>
+      <article class="chart-card" id="series-trend-card">
+        <div class="card-title"><h3>Evolución</h3><span id="series-trend-period"></span></div>
+        <div id="series-trend"></div>
+      </article>
+    </section>
+    <section class="definitions labor-methodology">
+      <div class="card-title"><h3>Fuente y metodología</h3></div>
+      <div id="series-method-summary"></div>
+    </section>
+  </main>
+  <footer class="site-footer legal-footer"><div class="legal-footer-inner"><div class="legal-footer-meta"><strong>© 2026 Observatorio de Asturias</strong><span>Pesca · Datos oficiales</span></div><nav aria-label="Información legal"><a href="aviso_legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></nav><span class="legal-footer-credit">Desarrollado por G. Campal con apoyo de modelos de OpenAI · 2026</span></div></footer>
+  <script src="assets/js/chart-tooltips.js?v=32"></script>
+  <script src="assets/js/map-selection.js?v=32"></script>
+  <script src="assets/js/map-breaks-mapas.js?v=32"></script>
+  <script src="assets/data/mapa.js"></script>
+  <script src="assets/data/pesca.js?v=32"></script>
+  <script src="assets/js/area-series.js?v=32-publicacion-20261205"></script>
+  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+</body>
+</html>

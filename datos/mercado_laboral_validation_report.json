@@ -1,0 +1,1076 @@
+{
+  "status": "ok",
+  "generated": "2026-11-14",
+  "scope": "Validación ligera de descarga, transformación y normalización; no auditoría estadística de fuentes oficiales.",
+  "summary": {
+    "observaciones": 616809,
+    "cubos": 22,
+    "estados": {
+      "censurado": 70008,
+      "observado": 546801
+    },
+    "errores": 0,
+    "avisos": 0
+  },
+  "cubes": {
+    "actividad_censal": {
+      "fuente_id": "sadei_0206021004",
+      "periodo_primero": 2021,
+      "periodo_ultimo": 2024,
+      "periodos": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "situacion_actividad"
+      ],
+      "observaciones": 2844,
+      "estados": {
+        "observado": 2844
+      }
+    },
+    "afiliacion_detallada": {
+      "fuente_id": "tgss_afiliacion_detallada_cnae09",
+      "periodo_primero": 2011,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 78,
+      "incluye_asturias_oficial": false,
+      "dimensiones": [
+        "actividad",
+        "colectivo",
+        "regimen",
+        "sexo"
+      ],
+      "observaciones": 120595,
+      "estados": {
+        "censurado": 63460,
+        "observado": 57135
+      }
+    },
+    "afiliacion_extranjeros": {
+      "fuente_id": "trabajastur_extranjeros",
+      "periodo_primero": 2011,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 1,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo"
+      ],
+      "observaciones": 15,
+      "estados": {
+        "observado": 15
+      }
+    },
+    "afiliacion_regimen": {
+      "fuente_id": "tgss_afiliacion_regimen",
+      "periodo_primero": 2003,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "regimen"
+      ],
+      "observaciones": 12719,
+      "estados": {
+        "censurado": 1385,
+        "observado": 11334
+      }
+    },
+    "contratos_extranjeros": {
+      "fuente_id": "trabajastur_extranjeros",
+      "periodo_primero": 2012,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo"
+      ],
+      "observaciones": 1106,
+      "estados": {
+        "observado": 1106
+      }
+    },
+    "contratos_sector": {
+      "fuente_id": "sadei_03100216",
+      "periodo_primero": 2003,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo"
+      ],
+      "observaciones": 9085,
+      "estados": {
+        "observado": 9085
+      }
+    },
+    "contratos_sexo_tipo": {
+      "fuente_id": "sadei_03100214",
+      "periodo_primero": 2003,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "sexo",
+        "tipo_contrato"
+      ],
+      "observaciones": 16353,
+      "estados": {
+        "observado": 16353
+      }
+    },
+    "empleo_cnae2009": {
+      "fuente_id": "sadei_03040402",
+      "periodo_primero": 2009,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo",
+        "condicion_laboral"
+      ],
+      "observaciones": 116841,
+      "estados": {
+        "observado": 116841
+      }
+    },
+    "empleo_cnae93": {
+      "fuente_id": "sadei_03040602",
+      "periodo_primero": 2000,
+      "periodo_ultimo": 2008,
+      "periodos": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo",
+        "condicion_laboral"
+      ],
+      "observaciones": 68256,
+      "estados": {
+        "observado": 68256
+      }
+    },
+    "empleo_r4": {
+      "fuente_id": "sadei_03040204",
+      "periodo_primero": 2000,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo",
+        "condicion_laboral"
+      ],
+      "observaciones": 30810,
+      "estados": {
+        "observado": 30810
+      }
+    },
+    "empresas_dirce": {
+      "fuente_id": "sadei_050210",
+      "periodo_primero": 2012,
+      "periodo_ultimo": 2024,
+      "periodos": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo"
+      ],
+      "observaciones": 11297,
+      "estados": {
+        "censurado": 5130,
+        "observado": 6167
+      }
+    },
+    "ocupados_cno11": {
+      "fuente_id": "sadei_0206021014",
+      "periodo_primero": 2021,
+      "periodo_ultimo": 2023,
+      "periodos": [
+        2021,
+        2022,
+        2023
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "ocupacion"
+      ],
+      "observaciones": 2607,
+      "estados": {
+        "observado": 2607
+      }
+    },
+    "ocupados_rama_residentes": {
+      "fuente_id": "sadei_0206021018",
+      "periodo_primero": 2021,
+      "periodo_ultimo": 2023,
+      "periodos": [
+        2021,
+        2022,
+        2023
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo"
+      ],
+      "observaciones": 1422,
+      "estados": {
+        "observado": 1422
+      }
+    },
+    "paro_extranjeros": {
+      "fuente_id": "trabajastur_extranjeros",
+      "periodo_primero": 2011,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo"
+      ],
+      "observaciones": 1185,
+      "estados": {
+        "observado": 1185
+      }
+    },
+    "paro_larga_duracion": {
+      "fuente_id": "trabajastur_paro_larga_duracion",
+      "periodo_primero": 2020,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo"
+      ],
+      "observaciones": 474,
+      "estados": {
+        "censurado": 33,
+        "observado": 441
+      }
+    },
+    "paro_sexo_edad": {
+      "fuente_id": "sadei_03060404",
+      "periodo_primero": 2005,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "edad",
+        "sexo"
+      ],
+      "observaciones": 54747,
+      "estados": {
+        "observado": 54747
+      }
+    },
+    "paro_sexo_estudios": {
+      "fuente_id": "sadei_03060408",
+      "periodo_primero": 2005,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "estudios",
+        "sexo"
+      ],
+      "observaciones": 69678,
+      "estados": {
+        "observado": 69678
+      }
+    },
+    "paro_sexo_ocupacion": {
+      "fuente_id": "sadei_03060410",
+      "periodo_primero": 2005,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "ocupacion",
+        "sexo"
+      ],
+      "observaciones": 54747,
+      "estados": {
+        "observado": 54747
+      }
+    },
+    "paro_sexo_sector": {
+      "fuente_id": "sadei_03060406",
+      "periodo_primero": 2005,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "actividad",
+        "colectivo",
+        "sexo"
+      ],
+      "observaciones": 29862,
+      "estados": {
+        "observado": 29862
+      }
+    },
+    "paro_total_sexo": {
+      "fuente_id": "sadei_03060212",
+      "periodo_primero": 2000,
+      "periodo_ultimo": 2025,
+      "periodos": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "sexo"
+      ],
+      "observaciones": 6162,
+      "estados": {
+        "observado": 6162
+      }
+    },
+    "tasas_censales": {
+      "fuente_id": "sadei_0206021008",
+      "periodo_primero": 2021,
+      "periodo_ultimo": 2024,
+      "periodos": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "tasa"
+      ],
+      "observaciones": 1264,
+      "estados": {
+        "observado": 1264
+      }
+    },
+    "tasas_censales_sexo_edad": {
+      "fuente_id": "sadei_0206021009",
+      "periodo_primero": 2021,
+      "periodo_ultimo": 2024,
+      "periodos": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "territorios": 79,
+      "incluye_asturias_oficial": true,
+      "dimensiones": [
+        "colectivo",
+        "edad",
+        "sexo",
+        "tasa"
+      ],
+      "observaciones": 4740,
+      "estados": {
+        "observado": 4740
+      }
+    }
+  },
+  "spot_checks": [
+    {
+      "cubo_id": "actividad_censal",
+      "cod_ine": "33000",
+      "periodo": "2021",
+      "valor_original_fuente": "896803",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "actividad_censal",
+      "cod_ine": "33024",
+      "periodo": "2024",
+      "valor_original_fuente": "48572",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "afiliacion_detallada",
+      "cod_ine": "33001",
+      "periodo": "2011",
+      "valor_original_fuente": "10",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "afiliacion_detallada",
+      "cod_ine": "33001",
+      "periodo": "2011",
+      "valor_original_fuente": "5",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "afiliacion_regimen",
+      "cod_ine": "33001",
+      "periodo": "2003",
+      "valor_original_fuente": "153",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "afiliacion_regimen",
+      "cod_ine": "33024",
+      "periodo": "2025",
+      "valor_original_fuente": "87722",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "contratos_extranjeros",
+      "cod_ine": "33000",
+      "periodo": "2012",
+      "valor_original_fuente": "22046.0",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "contratos_extranjeros",
+      "cod_ine": "33001",
+      "periodo": "2025",
+      "valor_original_fuente": "79.0",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "contratos_sector",
+      "cod_ine": "33000",
+      "periodo": "2003",
+      "valor_original_fuente": "284158",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "contratos_sector",
+      "cod_ine": "33024",
+      "periodo": "2025",
+      "valor_original_fuente": "58704",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "contratos_sexo_tipo",
+      "cod_ine": "33000",
+      "periodo": "2003",
+      "valor_original_fuente": "284158",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "contratos_sexo_tipo",
+      "cod_ine": "33024",
+      "periodo": "2025",
+      "valor_original_fuente": "26435",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "empleo_cnae2009",
+      "cod_ine": "33000",
+      "periodo": "2013",
+      "valor_original_fuente": "354543",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "empleo_cnae2009",
+      "cod_ine": "33024",
+      "periodo": "2012",
+      "valor_original_fuente": "0",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "empleo_cnae93",
+      "cod_ine": "33000",
+      "periodo": "2000",
+      "valor_original_fuente": "366189",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "empleo_cnae93",
+      "cod_ine": "33024",
+      "periodo": "2008",
+      "valor_original_fuente": "0",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "empleo_r4",
+      "cod_ine": "33000",
+      "periodo": "2000",
+      "valor_original_fuente": "366189",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "empleo_r4",
+      "cod_ine": "33024",
+      "periodo": "2025",
+      "valor_original_fuente": "13871",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "empresas_dirce",
+      "cod_ine": "33000",
+      "periodo": "2012",
+      "valor_original_fuente": "68967",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "empresas_dirce",
+      "cod_ine": "33024",
+      "periodo": "2024",
+      "valor_original_fuente": "2046",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "ocupados_cno11",
+      "cod_ine": "33000",
+      "periodo": "2021",
+      "valor_original_fuente": "370728",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "ocupados_cno11",
+      "cod_ine": "33024",
+      "periodo": "2023",
+      "valor_original_fuente": "3600",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "ocupados_rama_residentes",
+      "cod_ine": "33000",
+      "periodo": "2021",
+      "valor_original_fuente": "370728",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "ocupados_rama_residentes",
+      "cod_ine": "33024",
+      "periodo": "2023",
+      "valor_original_fuente": "14",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_extranjeros",
+      "cod_ine": "33000",
+      "periodo": "2011",
+      "valor_original_fuente": "6697.0",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_extranjeros",
+      "cod_ine": "33001",
+      "periodo": "2011",
+      "valor_original_fuente": "3.0",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_larga_duracion",
+      "cod_ine": "33001",
+      "periodo": "2020",
+      "valor_original_fuente": "32.083333333333336",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_larga_duracion",
+      "cod_ine": "33000",
+      "periodo": "2025",
+      "valor_original_fuente": "24562.666666666668",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_sexo_edad",
+      "cod_ine": "33000",
+      "periodo": "2005",
+      "valor_original_fuente": "56753",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_sexo_edad",
+      "cod_ine": "33024",
+      "periodo": "2025",
+      "valor_original_fuente": "1672",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_sexo_estudios",
+      "cod_ine": "33000",
+      "periodo": "2005",
+      "valor_original_fuente": "56753",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_sexo_estudios",
+      "cod_ine": "33024",
+      "periodo": "2025",
+      "valor_original_fuente": "345",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_sexo_ocupacion",
+      "cod_ine": "33000",
+      "periodo": "2005",
+      "valor_original_fuente": "56753",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_sexo_ocupacion",
+      "cod_ine": "33024",
+      "periodo": "2025",
+      "valor_original_fuente": "1",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_sexo_sector",
+      "cod_ine": "33000",
+      "periodo": "2005",
+      "valor_original_fuente": "56753",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_sexo_sector",
+      "cod_ine": "33024",
+      "periodo": "2025",
+      "valor_original_fuente": "817",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_total_sexo",
+      "cod_ine": "33000",
+      "periodo": "2000",
+      "valor_original_fuente": "54589",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "paro_total_sexo",
+      "cod_ine": "33024",
+      "periodo": "2025",
+      "valor_original_fuente": "8510",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "tasas_censales",
+      "cod_ine": "33000",
+      "periodo": "2021",
+      "valor_original_fuente": "50.25",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "tasas_censales",
+      "cod_ine": "33024",
+      "periodo": "2024",
+      "valor_original_fuente": "1.81",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "tasas_censales_sexo_edad",
+      "cod_ine": "33000",
+      "periodo": "2021",
+      "valor_original_fuente": "53.28",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    },
+    {
+      "cubo_id": "tasas_censales_sexo_edad",
+      "cod_ine": "33024",
+      "periodo": "2024",
+      "valor_original_fuente": "18.52",
+      "estado_normalizado": "observado",
+      "resultado": "ok"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "excluded_systematic_checks": [
+    "Suma de 78 concejos frente a Asturias",
+    "Suma de sexos o condiciones frente al total",
+    "Outliers y variaciones interanuales",
+    "Comparación exhaustiva entre fuentes oficiales"
+  ]
+}
