@@ -75,6 +75,8 @@ jobs:
               dest.parent.mkdir(parents=True,exist_ok=True)
               with dest.open('wb') as f:
                   read_into(path,f,25_000_000)
+              if path=='robots.txt':
+                  dest.write_bytes(b'User-agent: *\nDisallow:\n')
               if dest.suffix=='.html':
                   h=dest.read_bytes()
                   if path=='meteorologia.html':
