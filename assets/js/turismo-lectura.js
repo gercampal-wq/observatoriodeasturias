@@ -12,6 +12,7 @@
   const MONTHS=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
   const VIEWS={
     offer:{label:'Oferta y capacidad',description:'Establecimientos, plazas e intensidad de la oferta por modalidad de alojamiento.',scope:'municipal'},
+    advertised:{label:'Viviendas anunciadas (INE)',description:'Viviendas turísticas y plazas anunciadas en las plataformas que analiza el INE. Oferta y capacidad observadas, no registrales.',scope:'municipal'},
     services:{label:'Restauración y empresas',description:'Restauración, turismo activo e intermediación turística.',scope:'municipal'},
     mobility:{label:'Demanda municipal',description:'Turistas nacionales y extranjeros estimados mediante telefonía móvil.',scope:'municipal'},
     seasonality:{label:'Ocupación y estacionalidad',description:'Viajeros, pernoctaciones, estancia media y ocupación por tipo de alojamiento. Serie mensual para Asturias.',scope:'regional'},
@@ -23,6 +24,10 @@
   function option(value,label,selected){return `<option value="${esc(value)}" ${value===selected?'selected':''}>${esc(label)}</option>`;}
   function findLabel(items,id){return items.find(item=>item.id===id)?.label||id;}
   function currentConfig(){
+    if(state.view==='advertised'){
+      const d=DATA.municipal.advertised;
+      return {scope:'municipal',aggregation:'sum',data:d,contexts:[],metrics:d.metrics,categories:[],origins:[],periods:d.periods,unit:d.metrics.find(item=>item.id===state.metric)?.unit||'viviendas',source:d.source,url:d.url,note:d.note};
+    }
     if(state.view==='offer'){
       const d=DATA.municipal.offer;
       return {scope:'municipal',aggregation:['beds_1000','beds_km2'].includes(state.metric)?'ratio':'sum',data:d,contexts:[],metrics:[...d.measures,{id:'beds_1000',label:'Plazas por 1.000 habitantes'},{id:'beds_km2',label:'Plazas por km²'}],categories:d.categories,origins:[],categoryTotal:true,periods:d.periods,unit:state.metric==='0'?'establecimientos':state.metric==='1'?'plazas':state.metric==='beds_1000'?'plazas/1.000 hab.':'plazas/km²',source:d.source,url:d.url,note:d.note};
@@ -72,6 +77,7 @@
   }
   function datum(code,period=state.period){
     const config=currentConfig(),categories=selectedCategories(config);
+    if(state.view==='advertised')return config.data.values[state.metric]?.[period]?.[code]??null;
     if(state.view==='offer'){
       const beds=rawOffer(code,period,categories,'1');
       if(state.metric==='beds_1000'){const pop=DATA.bases.population[period]?.[code];return Number.isFinite(beds)&&pop?beds/pop*1000:null;}
@@ -161,7 +167,12 @@
   function renderKpis(){
     const config=currentConfig(),value=config.scope==='municipal'?aggregate():regionalValue(),previous=previousPeriod(config),previousValue=previous?(config.scope==='municipal'?aggregate(previous):regionalValue(previous)):null,change=Number.isFinite(value)&&Number.isFinite(previousValue)&&previousValue!==0?(value/previousValue-1)*100:null;
     const cards=[kpi(currentMetricLabel(config),format(value),config.scope==='municipal'?selectedLabel():'Asturias')];
-    cards.push(kpi('Variación respecto al periodo anterior',Number.isFinite(change)?`${f1.format(change)} %`:'—',previous?`${previous} → ${state.period}`:'Sin periodo anterior comparable'));
+    if(state.view==='advertised'){
+      const d=Number.isFinite(value)&&Number.isFinite(previousValue)?value-previousValue:null;
+      const sign=x=>x>0?'+':'';
+      const reference=Number.isFinite(change)?`${sign(change)}${f1.format(change)} %`:previousValue===0&&Number.isFinite(d)?'Sin porcentaje: base cero':'—';
+      cards.push(kpi('Variación interanual',Number.isFinite(d)?`${sign(d)}${format(d)}`:'—',previous?`${previous} → ${state.period} · ${reference}`:'Sin periodo anterior comparable'));
+    }else cards.push(kpi('Variación respecto al periodo anterior',Number.isFinite(change)?`${f1.format(change)} %`:'—',previous?`${previous} → ${state.period}`:'Sin periodo anterior comparable'));
     if(config.scope==='municipal'){
       const coverage=municipalCodes.filter(code=>Number.isFinite(datum(code))).length;cards.push(kpi('Cobertura municipal',`${coverage} de 78`,coverage===78?'Cobertura completa':'Ausencias o secreto estadístico'));
     }else cards.push(kpi('Cobertura territorial','Asturias','Indicador regional no municipalizable'));
@@ -169,7 +180,7 @@
   }
 
   function niceStep(range,target=6){if(!Number.isFinite(range)||range<=0)return 1;const rough=range/target,power=10**Math.floor(Math.log10(rough)),scaled=rough/power;return (scaled<=1?1:scaled<=2?2:scaled<=5?5:10)*power;}
-  function scaleFor(rows){return window.OBS_MAP_BREAKS.equalScale(rows.map(row=>row.value),COLORS);}
+  function scaleFor(rows){const sample=state.view==='advertised'?currentConfig().periods.flatMap(period=>municipalCodes.map(code=>datum(code,period))):rows.map(row=>row.value);return window.OBS_MAP_BREAKS.equalScale(sample,COLORS);}
   function municipalRows(period=state.period){return municipalCodes.map(code=>({code,value:datum(code,period)})).sort((a,b)=>(b.value??-Infinity)-(a.value??-Infinity));}
   function renderMap(){
     const rows=municipalRows(),scale=scaleFor(rows),partial=state.selected.size<78,config=currentConfig();
@@ -237,13 +248,17 @@
 
   function renderMethod(){
     const config=currentConfig(),coverage=config.scope==='municipal'?'Cobertura municipal; los mapas distinguen dato observado, secreto estadístico y ausencia de dato.':'Dato para el conjunto de Asturias; no se municipaliza mediante estimaciones.';
-    const text=`<p><strong>${esc(config.source)}</strong> · ${esc(currentMetricLabel(config))}</p><p>${esc(coverage)}</p><p>Unidad: ${esc(config.unit)} · Cobertura temporal mostrada: ${esc(config.periods[0]||'—')}–${esc(config.periods.at(-1)||'—')}.</p>${config.note?`<p><strong>Precaución:</strong> ${esc(config.note)}</p>`:''}<p class="source-links">Fuente: <a href="${esc(config.url)}" target="_blank" rel="noopener noreferrer">consultar publicación oficial</a>.</p>`;
+    const text=`<p><strong>${esc(config.source)}</strong> · ${esc(currentMetricLabel(config))}</p><p>${esc(coverage)}</p><p>Unidad: ${esc(config.unit)} · Cobertura temporal mostrada: ${esc(config.periods[0]||'—')}–${esc(config.periods.at(-1)||'—')}.</p>${config.note?`<p><strong>Precaución:</strong> ${esc(config.note)}</p>`:''}<p class="source-links">Fuente: <a href="${esc(config.url)}" target="_blank" rel="noopener noreferrer">consultar publicación oficial</a>${state.view==='advertised'?` · <a href="${esc(config.data.regionalUrl)}" target="_blank" rel="noopener noreferrer">Totales autonómicos oficiales</a> · <a href="${esc(config.data.methodUrl)}" target="_blank" rel="noopener noreferrer">Metodología experimental</a>`:''}.</p>`;
     $('tourism-method-summary').innerHTML=text;$('tourism-method-content').innerHTML=`<p class="eyebrow">Fuente y metodología</p><h2>${esc(currentMetricLabel(config))}</h2>${text}<h3>Criterios comunes</h3><ul><li>Los valores censurados no se estiman ni se convierten en cero.</li><li>Los indicadores relativos se recalculan con los denominadores de la selección siempre que están disponibles.</li><li>La oferta registral representa capacidad potencial, no apertura u ocupación diaria.</li><li>El empleo en hostelería no equivale estrictamente a empleo turístico.</li></ul>`;
   }
   function csvCell(value){const text=String(value??'');return /[;"\n]/.test(text)?`"${text.replaceAll('"','""')}"`:text;}
   function exportData(){
     const config=currentConfig();let rows,header;
-    if(config.scope==='municipal'){header=['codigo_ine','municipio','periodo','indicador','valor','unidad','estado'];rows=municipalRows().map(row=>[row.code,names[row.code],state.period,currentMetricLabel(),Number.isFinite(row.value)?row.value:'',config.unit,Number.isFinite(row.value)?'observado':'sin_dato_o_censurado']);}
+    if(state.view==='advertised'){
+      const [old,now]=config.periods;
+      header=['codigo_ine','territorio','indicador','periodo_base','valor_base','periodo_actual','valor_actual','variacion_absoluta','variacion_pct','unidad','fuente'];
+      rows=['33000',...municipalCodes].map(code=>{const a=datum(code,old),b=datum(code,now);return [code,names[code],currentMetricLabel(),old,a,now,b,b-a,a===0?'':(100*(b-a)/a).toFixed(4),config.unit,config.source];});
+    }else if(config.scope==='municipal'){header=['codigo_ine','municipio','periodo','indicador','valor','unidad','estado'];rows=municipalRows().map(row=>[row.code,names[row.code],state.period,currentMetricLabel(),Number.isFinite(row.value)?row.value:'',config.unit,Number.isFinite(row.value)?'observado':'sin_dato_o_censurado']);}
     else{header=['ambito','periodo','indicador','valor','unidad'];rows=config.periods.map(period=>['Asturias',period,currentMetricLabel(),regionalValue(period)??'',config.unit]);}
     const blob=new Blob(['\ufeff'+[header,...rows].map(row=>row.map(csvCell).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}),link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download=`turismo_${state.view}_${state.metric}_${state.period}.csv`;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
   }

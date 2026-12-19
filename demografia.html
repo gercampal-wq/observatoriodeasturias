@@ -57,6 +57,19 @@
   </style>
 <link rel="stylesheet" href="assets/css/lectura-indicadores.css?v=30-lectura-1">
   <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+  <style id="estilos-avance-natural">
+    #avance-natural{margin:0 0 1rem;background:#fff;border:1px solid var(--line,#d5dadf);border-radius:var(--radius,14px);padding:clamp(.85rem,2.4vw,1.15rem);min-width:0}
+    #avance-natural h3{margin:0 0 .25rem}
+    #avance-natural p{margin:.5rem 0 0}
+    #avance-natural .avance-natural-source{font-size:.8rem;color:var(--muted,#547071)}
+    #avance-natural .avance-natural-source a{color:var(--teal,#14635a)}
+    #avance-natural .resultados-avance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.3rem,1.2vw,1.2rem);margin:.8rem 0 0}
+    #avance-natural .resultados-avance div{border-top:1px solid #d5dadf;padding:.5rem 0 0}
+    #avance-natural .resultados-avance dt{font-size:.875rem;line-height:1.2}
+    #avance-natural .resultados-avance dd{margin:.2rem 0 0;font-size:clamp(1.13rem,4.2vw,1.8rem);font-weight:750;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
+    @media(min-width:341px) and (max-width:570px){#avance-natural .resultados-avance dt{min-height:2.4em}}
+    @media(max-width:340px){#avance-natural .resultados-avance{grid-template-columns:1fr}}
+  </style>
 </head>
 <body>
   <header class="v6-section-header">
@@ -150,7 +163,19 @@
 
       <section class="data-section" data-panel="nationality"><header class="panel-heading"><div><p class="eyebrow">2002–2026</p><h2>Nacionalidad</h2><p>Población española y extranjera y su peso relativo.</p></div></header><div class="metric-select-wrap"><label for="metric-nationality">Indicador</label><select id="metric-nationality"></select></div><div class="visual-grid"><article class="map-card"><div class="map-layout"><div class="map-host" id="map-nationality"></div><div class="legend" id="legend-nationality"></div></div></article><article class="table-card"><div class="card-title"><h3>Detalle municipal</h3><span id="table-nationality-year"></span></div><div class="table-scroll"><table id="table-nationality"></table></div></article></div><div class="chart-grid"><article class="chart-card"><div class="card-title"><h3>Comparación con Asturias</h3><span id="share-nationality-note"></span></div><div id="share-nationality"></div></article><article class="chart-card"><div class="card-title"><h3>Evolución temporal</h3><span id="trend-nationality-note"></span></div><div id="trend-nationality"></div></article></div></section>
 
-      <section class="data-section" data-panel="dynamics"><header class="panel-heading"><div><p class="eyebrow">Movimiento natural y migratorio</p><h2>Dinámica demográfica</h2><p>Nacimientos, defunciones, saldo vegetativo y migraciones según la disponibilidad de cada serie. Nacimientos, defunciones y saldo vegetativo llegan a 2025; las tasas brutas, a 2024.</p></div></header><div class="metric-select-wrap"><label for="metric-dynamics">Indicador</label><select id="metric-dynamics"></select></div>
+      <section class="data-section" data-panel="dynamics"><header class="panel-heading"><div><p class="eyebrow">Movimiento natural y migratorio</p><h2>Dinámica demográfica</h2><p>Nacimientos, defunciones, saldo vegetativo y migraciones según la disponibilidad de cada serie. Nacimientos, defunciones y saldo vegetativo llegan a 2025; las tasas brutas, a 2024.</p></div></header>
+        <section id="avance-natural" aria-labelledby="avance-natural-titulo">
+          <h3 id="avance-natural-titulo">Avance del movimiento natural</h3>
+          <p><strong>Asturias · Enero–octubre de 2026</strong> · Datos provisionales</p>
+          <dl class="resultados-avance">
+            <div><dt>Nacimientos</dt><dd data-valor="4022">4.022</dd></div>
+            <div><dt>Defunciones</dt><dd data-valor="10750">10.750</dd></div>
+            <div><dt>Saldo vegetativo</dt><dd data-valor="-6728">−6.728</dd></div>
+          </dl>
+          <p class="view-context-note">Inscripciones en registros civiles de Asturias. No equivale al total de sucesos de la población residente y se muestra aparte de las series anuales.</p>
+          <p class="avance-natural-source">Fuente: <a href="https://www.sadei.es/movimiento-natural-de-la-poblacion-segun-mes-en-asturias/noticias/movimiento-natural-de-la-poblacion.-datos-mensuales_178_21_206_0_1_in.html">INE / SADEI, datos mensuales</a> (publicados el <time datetime="2026-11-27">27 de noviembre de 2026</time>).</p>
+        </section>
+        <div class="metric-select-wrap"><label for="metric-dynamics">Indicador</label><select id="metric-dynamics"></select></div>
         <div class="balance-pilot" id="balance-pilot" hidden>
           <div class="balance-pilot-main">
             <section class="balance-pilot-card" aria-labelledby="balance-heading">
@@ -182,8 +207,8 @@
   <script src="assets/js/demografia-saldos.js?v=30-piloto-demografia-20261205"></script>
   <script src="assets/js/app-mapas.js?v=30-mapas-20261205"></script>
   <script src="assets/js/parroquias.js?v=15.1"></script>
-  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
-  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+  <script src="assets/data/catalogo.js?v=32-datos-20261214"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-datos-20261214"></script>
 <script defer src="assets/js/demografia-lectura.js?v=30-lectura-1"></script>
 </body>
 </html>

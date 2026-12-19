@@ -36,7 +36,7 @@ function plot(rows,period){
 }
 async function load(id){
  if(!solarCache.has(id)){
-  const request=fetch('assets/data/sol-'+id.toLowerCase()+'.json?v=20261207-1').then(r=>{if(!r.ok)throw Error('sol');return r.json()}).then(b=>{if(b.station!==id||!b.days||!Array.isArray(b.horizons))throw Error('datos');return b}).catch(e=>{solarCache.delete(id);throw e});
+  const request=fetch('assets/data/sol-'+id.toLowerCase()+'.json?v=20261214-1').then(r=>{if(!r.ok)throw Error('sol');return r.json()}).then(b=>{if(b.station!==id||!b.days||!Array.isArray(b.horizons))throw Error('datos');return b}).catch(e=>{solarCache.delete(id);throw e});
   solarCache.set(id,request);
  }
  return solarCache.get(id);

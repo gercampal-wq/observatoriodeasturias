@@ -15,6 +15,7 @@
     business:{label:'Tejido empresarial',description:'Empresas activas, densidad empresarial y centros de empresas.',indicators:['empresas_activas','empresas_por_1000','numero_centros_empresas','superficie_centros_empresas']},
     production:{label:'Producción y estructura',description:'Valor añadido bruto y estructura sectorial municipal.',indicators:['vab_total','vab_por_habitante','vab_primario_pct','vab_industria_pct','vab_construccion_pct','vab_servicios_pct']},
     finance:{label:'Servicios financieros',description:'Presencia municipal de oficinas bancarias abiertas al público.',indicators:['oficinas_bancarias','oficinas_bancarias_por_10000','municipio_sin_oficina']},
+    composition:{label:'Renta de los hogares',description:'¿De dónde vienen los ingresos? Composición de la renta bruta por concejo.',indicators:[...DATA.adrhComposition.components.map(x=>x.id),'adrh_saldo']},
     'local-finance':{label:'Hacienda local',description:'Liquidación presupuestaria de los ayuntamientos y esfuerzo económico local.',indicators:['gasto_total_por_habitante','inversion_real_por_habitante','gasto_actuaciones_economicas_por_habitante','gasto_comercio_turismo_pymes_por_habitante','gasto_desarrollo_empresarial_por_habitante']}
   };
   const state={view:'business',indicator:'empresas_activas',period:null,selected:new Set(municipalCodes)};
@@ -24,7 +25,7 @@
   function display(value,aggregate=false){
     if(!Number.isFinite(value))return '—';
     if(state.indicator==='municipio_sin_oficina')return aggregate?`${fmt0.format(value)} concejos`:value?'Sí':'No';
-    const unit=meta().unit,number=unit==='%'||unit.includes('/hab.')||unit.includes('10.000')||unit.includes('1.000')?fmt1:fmt0;
+    const unit=meta().unit,number=unit==='%'||unit==='p. p.'||unit.includes('/hab.')||unit.includes('10.000')||unit.includes('1.000')?fmt1:fmt0;
     return `${number.format(value)}${unit==='%'?' %':unit?` ${unit}`:''}`;
   }
   function selectedLabel(){const list=[...state.selected];return list.length===78?'Todos los concejos':list.length===0?'Ningún concejo':list.length===1?names[list[0]]:`${list.length} concejos`;}
@@ -32,6 +33,7 @@
     if(state.selected.size===78&&datum('33000',period).status==='observado')return {...datum('33000',period),detail:'Referencia Asturias'};
     const rows=[...state.selected].map(code=>datum(code,period)).filter(row=>row.status==='observado');
     if(!rows.length)return {value:null,status:'sin_dato',detail:'Sin datos para la selección'};
+    if(meta().aggregation==='nonadditive'&&rows.length>1)return {value:null,status:'sin_dato',detail:'Las participaciones no se agregan entre concejos'};
     if(meta().aggregation==='sum'||meta().aggregation==='count')return {value:rows.reduce((sum,row)=>sum+row.value,0),status:'observado',detail:`Suma de ${rows.length} concejos`};
     return {value:rows.reduce((sum,row)=>sum+row.value,0)/rows.length,status:'observado',detail:rows.length===1?'Valor municipal':`Media simple de ${rows.length} concejos`};
   }
@@ -56,12 +58,22 @@
   function kpi(label,value,detail){return `<article class="primary-kpi"><span>${esc(label)}</span><strong>${esc(value)}</strong><small>${esc(detail)}</small></article>`;}
   function renderKpis(){
     const current=selection(),region=datum('33000'),available=municipalCodes.filter(code=>datum(code).status==='observado').length;
-    const parts=[kpi(meta().label,current.status==='observado'?display(current.value,true):'Sin dato',`${selectedLabel()} · ${current.detail}`)];
+    const parts=[kpi(meta().label,current.status==='observado'?display(current.value,true):state.view==='composition'&&state.selected.size>1?'No agregable':'Sin dato',`${selectedLabel()} · ${current.detail}`)];
     if(region.status==='observado')parts.push(kpi('Referencia Asturias',display(region.value,true),state.period));
     parts.push(kpi('Cobertura municipal',`${available} de 78`,available===78?'Cobertura completa':'La fuente no publica todos los concejos'));
     $('economy-kpis').innerHTML=parts.join('')+(meta().note?`<div class="note-strip">${esc(meta().note)}</div>`:'');
   }
-  function scaleFor(rows){return window.OBS_MAP_BREAKS.equalScale(rows.map(row=>row.value),COLORS,{signed:rows.some(row=>row.value<0)});}
+  function scaleFor(rows){
+    if(state.view==='composition'){
+      const id=state.indicator, signed=id==='adrh_saldo', max=signed?40:100;
+      const palette=signed?['#7f361d','#a65a3b','#cc9276','#ead1c1','#c4e3de','#88beb4','#49998e','#11665f']:COLORS;
+      const start=signed?-40:0, width=signed?10:20, n=(max-start)/width;
+      const bands=Array.from({length:n},(_,i)=>({label:`${start+i*width} a ${i===n-1?'≤':'<'} ${start+(i+1)*width}`,color:palette[i]}));
+      if(signed)bands.splice(4,0,{label:'0 · Igual participación',color:'#fcf5dd'});
+      return {bands,color:v=>signed&&v===0?'#fcf5dd':palette[Math.min(n-1,Math.max(0,Math.floor((v-start)/width)))]};
+    }
+    return window.OBS_MAP_BREAKS.equalScale(rows.map(row=>row.value),COLORS,{signed:rows.some(row=>row.value<0)});
+  }
   function renderMap(){
     const rows=municipalCodes.map(code=>({code,...datum(code)})),scale=scaleFor(rows),partial=state.selected.size<78;
     $('economy-map').innerHTML=`<svg viewBox="${MAP.viewBox}" role="img" aria-label="Mapa de ${esc(meta().label)}"><defs><pattern id="economy-missing" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#d9ddda"/><path d="M0 7L7 0" stroke="#a5aaa7"/></pattern></defs>${MAP.paths.map(path=>{const row=datum(path.code),selected=state.selected.has(path.code),fill=row.status==='observado'?scale.color(row.value):'url(#economy-missing)',shown=row.status==='observado'?display(row.value):'Sin dato';return `<path data-code="${path.code}" aria-pressed="${selected}" class="${selected?'selected':''} ${partial&&!selected?'dimmed':''}" data-tooltip="${esc(`${names[path.code]}|${meta().label}|${state.period}|${shown}`)}" d="${path.d}" transform="${path.transform||''}" fill="${fill}"><title>${esc(names[path.code])}: ${esc(shown)}</title></path>`;}).join('')}</svg>`;
@@ -84,6 +96,20 @@
   function arcPath(cx,cy,r,start,end){const point=angle=>{const a=(angle-90)*Math.PI/180;return {x:cx+r*Math.cos(a),y:cy+r*Math.sin(a)}},s=point(end),e=point(start);return `M ${s.x} ${s.y} A ${r} ${r} 0 ${end-start<=180?0:1} 0 ${e.x} ${e.y}`;}
   function renderComparison(){
     const host=$('economy-comparison'),current=selection(),region=datum('33000'),additive=meta().aggregation==='sum'||meta().aggregation==='count';$('economy-comparison-note').textContent=`${state.period} · ${selectedLabel()}`;
+    $('economy-comparison-title').textContent=state.view==='composition'?'De cada 100 € de renta bruta':'Selección frente a Asturias';
+    if(state.view==='composition'){
+      const list=[...state.selected];
+      const selected=list.length<78?list.slice(0,6):[];
+      const items=DATA.adrhComposition.components;
+      const nums=code=>items.map(item=>DATA.indicators[item.id].values[state.period][code]);
+      const rows=['33000',...selected].map(code=>{
+        const values=nums(code),sum=values.reduce((a,b)=>a+b,0);
+        const label=items.map((item,i)=>`${item.label}: ${fmt1.format(values[i])} %`).join(' · ');
+        return `<div style="margin:.75rem 0" data-composition-code="${code}"><strong>${esc(names[code])}</strong><div role="img" aria-label="${esc(label)}" style="display:flex;height:1.05rem;border-radius:.3rem;overflow:hidden;margin:.35rem 0">${items.map((item,i)=>`<i style="width:${values[i]/sum*100}%;background:${item.color}" title="${esc(item.label+': '+fmt1.format(values[i])+' %')}"></i>`).join('')}</div><small>${esc(label)}</small></div>`;
+      }).join('');
+      host.innerHTML=rows+(list.length>6&&list.length<78?'<p class="map-note">Para comparar mejor, se muestran hasta seis concejos seleccionados, sin agregarlos.</p>':'')+'<p class="map-note">Las barras se ajustan a 100 por el redondeo de origen; las cifras conservan el valor publicado.</p>';
+      return;
+    }
     if(current.status!=='observado'||region.status!=='observado'){host.innerHTML='<div class="empty-state">No existe una referencia regional comparable para este periodo.</div>';return;}
     if(!additive){const max=Math.max(Math.abs(current.value),Math.abs(region.value),1),row=(label,value,color)=>`<div class="compare-row"><strong>${label}</strong><div class="compare-track"><div class="compare-fill" style="width:${Math.abs(value)/max*100}%;background:${color}"></div></div><span>${esc(display(value,true))}</span></div>`;host.innerHTML=`<div class="compare-bars">${row('Selección',current.value,'#176f69')}${row('Asturias',region.value,'#7b8f8b')}</div>`;return;}
     const selected=[...state.selected].map((code,index)=>({label:names[code],value:datum(code).value||0,color:SERIES_COLORS[index%SERIES_COLORS.length]})),parts=selected.length<=12?selected:[{label:`${selected.length} municipios seleccionados`,value:current.value,color:SERIES_COLORS[0]}],rest=Math.max(0,region.value-current.value);if(rest)parts.push({label:'Resto de Asturias',value:rest,color:'#dfe6e3'});let angle=0;const paths=parts.map(part=>{const sweep=region.value?part.value/region.value*359.999:0,start=angle;angle+=sweep;return `<path data-tooltip="${esc(`${part.label}|${display(part.value,true)}|${region.value?fmt1.format(part.value/region.value*100):'—'} % de Asturias`)}" d="${arcPath(100,100,66,start,angle)}" fill="none" stroke="${part.color}" stroke-width="28"/>`;}).join('');
@@ -93,15 +119,24 @@
     renderComparison();const periods=meta().periods,additive=meta().aggregation==='sum'||meta().aggregation==='count',region={label:'Asturias',color:'#7b8f8b',values:periods.map(period=>datum('33000',period).value)};let lines;
     if(additive)lines=[{label:`Total selección · ${selectedLabel()}`,color:SERIES_COLORS[0],values:periods.map(period=>selection(period).value)},region];
     else if(state.selected.size<=10)lines=[...[...state.selected].map((code,index)=>({label:names[code],color:SERIES_COLORS[index%SERIES_COLORS.length],values:periods.map(period=>datum(code,period).value)})),region];
+    else if(state.view==='composition')lines=[region];
     else lines=[{label:`Indicador de ${state.selected.size} municipios`,color:SERIES_COLORS[0],values:periods.map(period=>selection(period).value)},region];
     $('economy-trend').innerHTML=lineChart(lines,periods);$('economy-trend-title').textContent=`Evolución · ${meta().label}`;$('economy-trend-note').textContent=`${additive?'Total selección y Asturias':'Municipios seleccionados y Asturias'} · periodos publicados`;
   }
   function renderMethod(){
-    const text=`<p><strong>${esc(meta().source)}</strong> · ${esc(meta().label)}</p><p>${esc(meta().description)}</p><p>Unidad: ${esc(meta().unit)} · Periodos: ${esc(meta().periods[0])}–${esc(meta().periods.at(-1))} · Agregación: ${meta().aggregation==='ratio'?'los valores multiterritoriales se muestran como media simple; Asturias usa la referencia publicada o calculada para el ámbito disponible':meta().aggregation==='count'?'recuento de concejos que cumplen la condición':'suma de valores observados'}.</p>${meta().note?`<p><strong>Precaución:</strong> ${esc(meta().note)}</p>`:''}<p class="source-links">Fuente: <a href="${esc(meta().url)}" target="_blank" rel="noopener noreferrer">consultar publicación oficial</a>.</p>`;
+    const text=`<p><strong>${esc(meta().source)}</strong> · ${esc(meta().label)}</p><p>${esc(meta().description)}</p><p>Unidad: ${esc(meta().unit)} · Periodos: ${esc(meta().periods[0])}–${esc(meta().periods.at(-1))} · Agregación: ${meta().aggregation==='nonadditive'?'no se suman ni se promedian participaciones de varios concejos; la referencia regional es la fila provincial oficial':meta().aggregation==='ratio'?'los valores multiterritoriales se muestran como media simple; Asturias usa la referencia publicada o calculada para el ámbito disponible':meta().aggregation==='count'?'recuento de concejos que cumplen la condición':'suma de valores observados'}.</p>${meta().note?`<p><strong>Precaución:</strong> ${esc(meta().note)}</p>`:''}<p class="source-links">Fuente: <a href="${esc(meta().url)}" target="_blank" rel="noopener noreferrer">consultar publicación oficial</a>${state.view==='composition'?` · <a href="${esc(DATA.adrhComposition.regionalSource)}" target="_blank" rel="noopener noreferrer">Tabla provincial de referencia</a>`:''}.</p>`;
     $('economy-method-summary').innerHTML=text;$('economy-method-content').innerHTML=`<p class="eyebrow">Fuente y metodología</p><h2>${esc(meta().label)}</h2>${text}`;
   }
   function csvCell(value){const text=String(value??'');return /[;"\n]/.test(text)?`"${text.replaceAll('"','""')}"`:text;}
-  function exportData(){const rows=municipalRows().map(row=>[row.code,names[row.code],state.period,row.status==='observado'?row.value:'',meta().unit,row.status,meta().source]);const header=['codigo_ine','municipio','periodo','valor','unidad','estado','fuente'],blob=new Blob(['\ufeff'+[header,...rows].map(row=>row.map(csvCell).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}),link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download=`economia_${state.indicator}_${state.period}.csv`;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);}
+  function exportData(){
+    if(state.view==='composition'){
+      const items=[...DATA.adrhComposition.components.map(o=>o.id),'adrh_saldo'];
+      const head=['codigo_ine','territorio','anio','salarios_pct','pensiones_pct','desempleo_pct','otras_prestaciones_pct','otros_ingresos_pct','pensiones_menos_salarios_pp','fuente'];
+      const tab=['33000',...municipalCodes].map(code=>[code,names[code],state.period,...items.map(id=>DATA.indicators[id].values[state.period][code]),meta().source]);
+      const blob=new Blob(['\ufeff'+[head,...tab].map(row=>row.map(csvCell).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}),link=document.createElement('a');
+      link.href=URL.createObjectURL(blob);link.download=`economia_renta_bruta_${state.period}.csv`;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);return;
+    }
+    const rows=municipalRows().map(row=>[row.code,names[row.code],state.period,row.status==='observado'?row.value:'',meta().unit,row.status,meta().source]);const header=['codigo_ine','municipio','periodo','valor','unidad','estado','fuente'],blob=new Blob(['\ufeff'+[header,...rows].map(row=>row.map(csvCell).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}),link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download=`economia_${state.indicator}_${state.period}.csv`;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);}
   function render(){renderNavigation();renderControls();renderTerritories();renderKpis();renderMap();renderTable();renderCharts();renderMethod();window.OBS_PRODUCTIVE_RENDER?.economy({state,DATA,names,municipalCodes,anchor:$('economy-kpis')});window.OBS_CHART_TOOLTIP?.decorate(document);window.OBS_REFRESH_MUNICIPAL_DETAIL?.();window.OBS_REFRESH_SOURCE_LINKS?.();}
   $('economy-indicator').addEventListener('change',event=>{state.indicator=event.target.value;state.period=null;render();});
   $('economy-period').addEventListener('change',event=>{state.period=event.target.value;render();});
@@ -111,5 +146,6 @@
   qa('#economy-filter-territories [data-action]').forEach(button=>button.addEventListener('click',()=>{if(button.dataset.action==='done'){$('economy-filter-territories').open=false;return;}state.selected=new Set(button.dataset.action==='all'?municipalCodes:[]);render();}));
   $('economy-export').addEventListener('click',exportData);
   document.addEventListener('click',event=>qa('details.filter[open]').forEach(item=>{if(!item.contains(event.target))item.open=false;}));
-  const initial=location.hash.slice(1);if(VIEWS[initial])state.view=initial;state.indicator=VIEWS[state.view].indicators[0];render();
+  function applyAnchor(){const target=location.hash.slice(1);state.view=Object.hasOwn(VIEWS,target)?target:'business';state.indicator=VIEWS[state.view].indicators[0];state.period=null;render();}
+  window.addEventListener('hashchange',applyAnchor);applyAnchor();
 })();

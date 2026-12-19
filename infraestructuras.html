@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Infraestructuras y servicios locales de 74 concejos del ámbito EIEL de Asturias.">
   <title>Infraestructuras · Observatorio de Asturias</title>
@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="assets/css/lectura-territorial.css?v=1">
 <link rel="stylesheet" href="assets/css/lectura-indicadores.css?v=30-lectura-1">
   <link rel="stylesheet" href="assets/css/areas-pesca-vivienda.css?v=32.0">
+  <link rel="stylesheet" href="assets/css/infra-evolucion-20261214.css">
 </head>
 <body>
   <header class="v6-section-header">
@@ -26,7 +27,7 @@
     <section class="page-intro">
       <p class="eyebrow">Área 09</p>
       <h1>Infraestructuras</h1>
-      <p>Abastecimiento, saneamiento, red viaria, alumbrado, equipamientos locales y conectividad digital. La EIEL cubre 74 concejos y la cobertura de banda ancha de SETELECO, los 78 concejos de Asturias.</p>
+      <p>Abastecimiento, saneamiento, red viaria, alumbrado, equipamientos locales y conectividad digital. La EIEL cubre 74 concejos. Los apartados de conectividad digital, motorización y residuos municipales incluyen los 78.</p>
     </section>
 
     <section class="filters" aria-label="Filtros globales">
@@ -46,6 +47,8 @@
       <button data-block="alumbrado" type="button">Alumbrado</button>
       <button data-block="equipamientos" type="button">Equipamientos</button>
       <button data-block="connectivity" type="button">Conectividad digital</button>
+      <button data-infra-extra="motorizacion" aria-controls="infra-motorizacion" type="button">Motorización</button>
+      <button data-infra-extra="residuos" aria-controls="infra-residuos" type="button">Residuos municipales</button>
       <button data-block="methodology" type="button">Metodología</button>
     </nav>
 
@@ -91,8 +94,45 @@
       <div class="chart-grid one-column">
         <article class="chart-card"><div class="card-title"><h3>Selección frente a Asturias</h3><span id="connectivity-comparison-note">Cobertura ponderada por hogares</span></div><div id="connectivity-comparison"></div></article>
       </div>
-      <div class="note-strip"><strong>Referencia:</strong> 30 de junio de 2025. Población base INE 2024 y hogares base Catastro, enero de 2024. Los porcentajes reflejan hogares cubiertos, no superficie territorial ni calidad efectiva contratada.</div>
-      <p class="source-links">Fuente: <a href="https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/banda-ancha/informacion-cobertura/mapas-cobertura-agregada" target="_blank" rel="noopener noreferrer">SETELECO, mapas de cobertura agregada de banda ancha 2025</a>.</p>
+      <div class="note-strip"><strong>Referencia:</strong> 30 de junio de 2025. Hogares georreferenciados del Censo del INE de 2021. Los porcentajes indican cobertura declarada; no miden contratación ni calidad efectiva.</div>
+      <article class="chart-card infra-ftth-history" aria-labelledby="infra-ftth-title">
+        <p class="eyebrow">SETELECO · 30 de junio de cada año</p>
+        <h3 id="infra-ftth-title">Evolución de la fibra hasta el hogar</h3>
+        <p>Compara la cobertura declarada en 2024 y 2025, con Asturias como referencia. No se incorpora 2023 por un cambio en el método.</p>
+        <div class="infra-evol-controls"><label>Concejo <select id="infra-ftth-place"></select></label></div>
+        <div id="infra-ftth-values" aria-live="polite"></div>
+        <p class="infra-evol-links"><a href="datos/ftth-hogares-2024-2025.csv" download>Descargar serie FTTH (CSV)</a> · <a href="https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/banda-ancha/informacion-cobertura">Fuente y metodología SETELECO</a></p>
+      </article>
+      <p class="source-links">Fuente: <a href="https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/banda-ancha/informacion-cobertura/mapas-cobertura-agregada" target="_blank" rel="noopener noreferrer">SETELECO, mapas de cobertura agregada de banda ancha 2025</a>. <a href="https://experience.arcgis.com/experience/275e90e49dc544ef94eaa858ff0ccc79/page/Cableada" target="_blank" rel="noopener noreferrer">Consultar cobertura fija por dirección</a>. Confirma con el operador si puedes contratar el servicio hoy.</p>
+      <p class="infra-evol-links"><a href="https://experience.arcgis.com/experience/275e90e49dc544ef94eaa858ff0ccc79/page/Cableada" target="_blank" rel="noopener noreferrer">Consultar cobertura fija por dirección</a> <span>Visor oficial de referencia 2024. Confirma la disponibilidad actual con el operador.</span></p>
+    </section>
+
+    <section class="data-section infra-evol-panel" id="infra-motorizacion" aria-labelledby="infra-motor-title">
+      <header class="panel-heading"><div><p class="eyebrow">Movilidad · DGT e INE · 2025</p>
+      <h2 id="infra-motor-title">Turismos registrados por 1.000 habitantes</h2>
+      <p>Turismos registrados a 31 de diciembre de 2025 por cada 1.000 residentes del Censo anual del INE a 1 de enero de 2025.</p></div></header>
+      <div class="infra-evol-controls"><label>Concejo <select class="infra-evol-place"></select></label></div>
+      <p class="note-strip infra-evol-summary" aria-live="polite"></p>
+      <div class="visual-grid infra-evol-visual">
+        <article class="map-card"><div class="map-layout"><div class="infra-evol-map"></div><div class="legend infra-evol-legend"></div></div></article>
+        <article class="table-card"><div class="card-title"><h3>Comparar los 78 concejos</h3></div><div class="table-scroll" tabindex="0"><table aria-label="Turismos registrados por cada mil habitantes"></table></div></article>
+      </div>
+      <p class="note-strip">No mide uso del coche ni hogares con vehículo. El total de Asturias incluye 14 turismos que la DGT no asigna a un concejo.</p>
+      <p class="infra-evol-links"><a href="datos/dgt-turismos-2025.csv" download>Descargar datos y denominadores (CSV)</a> · <span class="source-links"><a href="https://datos.gob.es/es/catalogo/e00130502-datos-municipales-informacion-general-2025">DGT: datos municipales</a> · <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=68542">INE: Censo anual</a></span></p>
+    </section>
+    <section class="data-section infra-evol-panel" id="infra-residuos" aria-labelledby="infra-trash-title">
+      <header class="panel-heading"><div><p class="eyebrow">Gestión de residuos · COGERSA</p>
+      <h2 id="infra-trash-title">Recogida separada de residuos municipales</h2>
+      <p>Toneladas recogidas por separado sobre el total de residuos municipales gestionados por COGERSA.</p></div></header>
+      <div class="infra-evol-controls"><label>Año <select class="infra-evol-year"><option value="2025">2025</option><option value="2024">2024</option></select></label>
+        <label>Concejo <select class="infra-evol-place"></select></label></div>
+      <p class="note-strip infra-evol-summary" aria-live="polite"></p>
+      <div class="visual-grid infra-evol-visual">
+        <article class="map-card"><div class="map-layout"><div class="infra-evol-map"></div><div class="legend infra-evol-legend"></div></div></article>
+        <article class="table-card"><div class="card-title"><h3>Comparar los 78 concejos</h3></div><div class="table-scroll" tabindex="0"><table aria-label="Recogida separada y toneladas gestionadas"></table></div></article>
+      </div>
+      <p class="note-strip">No es la tasa de reciclaje. En 2025 COGERSA dejó de admitir cargas de orgánica con más del 40 % de impropios; la comparación no mide por sí sola el cambio en la separación en origen.</p>
+      <p class="infra-evol-links"><a href="datos/recogida-separada-cogersa-2024-2025.csv" download>Descargar los dos años (CSV)</a> · <span class="source-links"><a href="https://cogersa.es/datos_residuos/">Fuente: COGERSA, residuos municipales gestionados</a></span></p>
     </section>
 
     <section class="data-section methodology" id="infra-methodology">
@@ -120,8 +160,10 @@
   <script src="assets/js/infra-brechas.js?v=1"></script>
   <script src="assets/js/infraestructuras-areas.js?v=1"></script>
   <script src="assets/js/conectividad-areas.js?v=1"></script>
-  <script src="assets/data/catalogo.js?v=32-publicacion-20261205"></script>
-  <script src="assets/js/enhancements-mapas.js?v=32-publicacion-20261205"></script>
+  <script src="assets/data/infra-evolucion-20261214.js"></script>
+  <script src="assets/js/infra-evolucion-20261214.js"></script>
+  <script src="assets/data/catalogo.js?v=32-datos-20261214"></script>
+  <script src="assets/js/enhancements-mapas.js?v=32-datos-20261214"></script>
 <script defer src="assets/js/fichas-indicadores.js?v=30-lectura-1"></script>
 </body>
 </html>

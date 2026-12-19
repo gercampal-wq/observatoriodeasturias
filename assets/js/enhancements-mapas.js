@@ -322,7 +322,7 @@
   }
 
   function dataUpdateDate(){
-    const iso='2026-12-05';
+    const iso='2026-12-16';
     const host=document.querySelector('.v17-hero-copy')||document.querySelector('.v6-section-header .v6-wrap');
     if(!host||host.querySelector('.obs-data-updated'))return;
     const note=document.createElement('p');note.className='obs-data-updated';
