@@ -1,0 +1,171 @@
+name: Preparar versión del 16 de diciembre para Pages
+on:
+  push:
+    branches: [preparar-piloto-pages]
+    paths: [.github/workflows/actualizar-piloto-20261219.yml]
+permissions:
+  contents: write
+jobs:
+  preparar:
+    if: github.repository == 'gercampal-wq/observatoriodeasturias' && github.ref == 'refs/heads/preparar-piloto-pages'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: piloto-pages
+      - run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "b9a5ecabcc4093ec3941538aa0049061b7596917"
+          git ls-remote --exit-code origin refs/heads/candidato-pages-20261219 && exit 1 || test "$?" = 2
+          python3 - <<'PYTHON'
+          from urllib.request import build_opener, HTTPRedirectHandler, Request
+          from urllib.parse import quote, urlsplit
+          from concurrent.futures import ThreadPoolExecutor
+          from hashlib import sha256
+          from pathlib import Path
+          import re, subprocess, time
+          
+          class FixedOrigin(HTTPRedirectHandler):
+              def redirect_request(self, *args):
+                  dst = urlsplit(args[-1])
+                  if dst.scheme != 'https' or dst.hostname not in {'www.observatoriodeasturias.es', 'observatoriodeasturias.es'}:
+                      raise ValueError('Destino no autorizado')
+                  return super().redirect_request(*args)
+          
+          rows = [
+              ('assets/css/infra-evolucion-20261214.css', '0607da7826a0516f41e71fab6fca595dd2204d469d5e184693cc3815c4545de5', '345f10ce2609108e6580937c892eb3a14e8f9f1c'),
+              ('assets/data/aemet-observado-asturias.json', 'cf6256c90636431f5109d4a18bcf6b052473ea24faa1c4b33da9f40a0e467a96', '8fce3bb78d7db02bf5474d74ff126e25b1aec642'),
+              ('assets/data/catalogo.js', 'a7d0ba1df0225ccc2a4f092e0805096e4abd887ab454baac664bcdab95858ebc', '43e01da17fcc94dccd93376f6593572bc9d91f22'),
+              ('assets/data/conectividad.js', '7721716f7904fbe7f8a903873d09604d6409ca2b888b85af16f5f16dec1266d0', 'd45c576d3b5c1f92ac17b0746159469c58d2c0ac'),
+              ('assets/data/ecmwf-1-1178r.json', '6d2a128b6d66c2e9b8b035a8b0ee6ed64ef408f3720cda9d1c97180e6b5c9721', '6ee9872a9f0aae923efd5b892472be0bcd92def9'),
+              ('assets/data/ecmwf-1-1183x.json', '57a48b05cec4296a96684d6d399b08c91e1ee04aaab21609fa190abb135b3d81', 'ed57060e4ccf9fb06b65df44e0c4c2d3f4f2a1cb'),
+              ('assets/data/ecmwf-1-1207u.json', 'f13bd853ff137027bf24157b4a31c9c09b011fceb3b46c76e832931e1e40ada5', '8e9bf8d255169d968a0420a44b7d521336043cb8'),
+              ('assets/data/ecmwf-1-1226x.json', 'a7d3aa8eb7cfa89e2a121b03a8f6bcf05e2bb9e0fd5ed0f2f808deb2cbef8b62', '8bdf25e38e33ad96ea138af4dc2c6e2f0b1c7272'),
+              ('assets/data/ecmwf-1-1234p.json', 'bce48fa3a518158a4654019042cf024d698239ab59641141a537e6f74f1cf314', '5c3bc9e569d271427a33f91b33927a87bbc71cd2'),
+              ('assets/data/ecmwf-1-1249x.json', '0e094bab36e5d1567e9a554519faea9e8a66d7d691fed7c8c4616f7f9b3f26f8', '64fbd9dc90b0daca70b6f77e201456ab64698d2c'),
+              ('assets/data/ecmwf-1-1263x.json', '541dad35b6b905c3e2b2726d3f11209b3dd457e12becabcd82a3d1080ff9fee6', '86dbd626f1aee8f0cc486c5abdf007975790ca38'),
+              ('assets/data/ecmwf-1-1276f.json', 'bfeff4bee9cf51e140b9dedb266fb0810715b604798c261f25107bd581815709', '297cc1e0e49daca97fa0fa380d938f132a7aea9e'),
+              ('assets/data/ecmwf-1-1283u.json', 'db0659872873f9d22d48cfc2c5912090ad3b55aa8df7bbc24c5ea7c2e20b47cd', '6f9dd2b17379e6702a31a4c8ff9a8041dc24473a'),
+              ('assets/data/ecmwf-1-1302f.json', 'b23f3c313f173de965681c2f98c2b5d9b7c1d87e44402673df5dff2ddc03db86', '32d1e4f5bbeaef200d470bb413ee4deb679c3b8f'),
+              ('assets/data/ecmwf-1-1309c.json', '11ce3cc1711c6d3520b9893e1ecadef70c5f7afac3942e2b59ab2094e645433a', '67e47ec6603c04fdbbc94fc4571d4c91e3e53016'),
+              ('assets/data/ecmwf-1-1331a.json', '6c550df2725acd720a264e4af1976c9fb6890dbbb42172ae7633a36dcd19e1e8', '4b4b3238ad6dfe50ff8b25d7670240957d444abb'),
+              ('assets/data/ecmwf-1-asturias.json', '9303b56c8bf709c56bdb0739b7c63170e9374263952b829aeeaa2b9a6affd1fa', 'f839c935513e7e4afb72c851e301e9eff2f16a60'),
+              ('assets/data/ecmwf-10-1178r.json', '253a415e2ee3faf38df3068add7f6211b4bcec7d44cd983f1ffc6eeb991329f1', 'ea0a4016495ef9ff2a3235c0c50b8cd4f91af15f'),
+              ('assets/data/ecmwf-10-1183x.json', '5a0258d74aa08aaa61972f5f1cf1e8399eb9be7491eb68f680e3e27b28a414f2', '3fb28218e9b7f856c8128e2d36773d96e20cf039'),
+              ('assets/data/ecmwf-10-1207u.json', 'a0d19153402123a5af08b1070b8c89b7d1f063163acf27e1138d44b4aeefc4ec', '3cfdfe992e1915824895a83da1e250a47d2419b8'),
+              ('assets/data/ecmwf-10-1226x.json', 'a0ad28bcf14752299792477977e54db5d61f99d439dce0069fa0ef092482d36b', 'a58581a3126cd4f6f6866a8586f8df902925a93b'),
+              ('assets/data/ecmwf-10-1234p.json', '6d964aeab8fc52417ac4f80055c8c9e9fcd0a41c575889d06257caaaf6e24144', '19d77dcabc2229c3012f5e793095f1c721f693a4'),
+              ('assets/data/ecmwf-10-1249x.json', '899ba0f3cf0d71cbb1cbbbf5ffe79a12927c33d309550b0ba210a7f16eae75de', '8b437ef745822f9a8f3147893ec2b2a16dbe576c'),
+              ('assets/data/ecmwf-10-1263x.json', '08bd23bd32d562e72224c9ea409a720e3f2cf5dc11333165502a99e50105467f', '6145eed310394bac47f04c32cf00b7efea8fb470'),
+              ('assets/data/ecmwf-10-1276f.json', 'cd5f678d7b1683b337cd9bfab90b84d7e230acb079bb0cfa77ce33f2de296cab', '8788d69e30ba2e803cb7d45e90b91b3314d26629'),
+              ('assets/data/ecmwf-10-1283u.json', '11d0986cc716018b1f9ee0a31cc08bc4b21e8aa5d8cae5c107d62fa8115090a6', '798495728d0a490a4be689b6635195c5404610a9'),
+              ('assets/data/ecmwf-10-1302f.json', '60cda0e5a4a73450f170e06c42dcf4db00d5db55b1de6bd867f97c0747fe966b', '4ae6b3b03c7b9fe2ec0e85b29793a5e5976ffbed'),
+              ('assets/data/ecmwf-10-1309c.json', '5e913d2f0d3802f3f7ea1f4fe73982fc85b48772455c1dbc36eb3966123c8a39', '396b4ca58188ac30e2a502eb6a0e0a1f0fbdeac2'),
+              ('assets/data/ecmwf-10-1331a.json', 'cc420221edb836c7fa1c8f2a00b5da580f3bc679f3b8218b69be9a3b523ba040', 'fe6bacc1c07f047c1716a3df4b10a8c64a31e8a2'),
+              ('assets/data/ecmwf-10-asturias.json', '662cf01b96e0420094d26e17843fdbdf74274ca8c89848054a4f073e9cf83869', 'deb1b561d47f037e7da3e779b04dc2a462490cc2'),
+              ('assets/data/ecmwf-3-1178r.json', '6e27638337f7f7b39b9d22eeabd082c105df0df648a9affefe256d1f2bec4039', '32c4ed53757ca8735a1f9047605e105d2265c64b'),
+              ('assets/data/ecmwf-3-1183x.json', '98efa58e5a48e73af905afe441dec81f0369be19e4f22de460728178035c0ed1', 'b744c982eaf80f4343826e2455e69b149c12b769'),
+              ('assets/data/ecmwf-3-1207u.json', '1f79391ea8a9b0c4e3227d7e401facde90c6c5c5f4f0925736a779b0d3735717', '06e181fe0c9d5187343e81ed8456b328d53f0367'),
+              ('assets/data/ecmwf-3-1226x.json', 'fd6d610d95ec84ff8aa0467292862ebe604dd7d7c995ce6a597009464c86ffcf', '7356e924a7d1165f94471b5e6b1e4f3399da8a6b'),
+              ('assets/data/ecmwf-3-1234p.json', '775008da72b23947bc3e0ae88e5f3e1cf630488abe919af21980d715c7e68091', '34aa38f7d9842d295f4260e4d13112d09d1b68cc'),
+              ('assets/data/ecmwf-3-1249x.json', 'c696b771840ce2c54fe77384b914c4cb24931263d650f8fd0cd39a237d5371ee', '87af87b90c784801367f6cf787e1bfc83719c545'),
+              ('assets/data/ecmwf-3-1263x.json', 'af342a8f79b3121186e1ec1ff6e48ff81c8034d7406436e1de8d25baf8137b85', '68e02b592a50c8129bb96e9b0127f39f7634c2ea'),
+              ('assets/data/ecmwf-3-1276f.json', '8b9bedc679de1541abac4c10d26c5b1eb46d3135b365946e87d8e8690a0668ee', 'fcdb968124b9ec0517b38b04364c0c273c187a9b'),
+              ('assets/data/ecmwf-3-1283u.json', '0390c3ce6401803028ecadf09c386f0052e7d8029129e037632431cf41020d82', '27ad21ca2dccbaaf7441fd26428113a033d85250'),
+              ('assets/data/ecmwf-3-1302f.json', '597ec065d88565f4978acb8c66db932530d3e5cef49b7bc14f341d98fa039c14', '6d4ccb381c3ba8a5991c7a45c367f1e8368256a8'),
+              ('assets/data/ecmwf-3-1309c.json', 'f1be6903cb25d15efc42e14e1cc4bebcd79e55b53a7eaa4cac5418d6dd7f83b7', '00cce0defde1c04c18fe38cc1a0776a669a278d4'),
+              ('assets/data/ecmwf-3-1331a.json', '307e56ebd3ae4f02b772213f22c7204ef41fddd7860c221703f8b71c2de2aef2', 'f0c1a5a9c97d1d3221e77138881c5025f041b895'),
+              ('assets/data/ecmwf-3-asturias.json', 'e53baee5ac545c9554e2ddb60af15defb5b3ca60c1d06324e5a475a3885a06ee', '445ce5a05a0c2255898f257cc62d081ca2c16c89'),
+              ('assets/data/ecmwf-7-1178r.json', 'b8ac860f91e3de72069611cd7d3fb097e4d6b656e26ef8d43a4761395e01a2e7', 'b101f95ecb2d2b7a1acb3b576643314730b6cb80'),
+              ('assets/data/ecmwf-7-1183x.json', 'd38cc25b92b978b252eeedfbfe209e5b62c72884d0dfd9537c1b2fe0502f8bbc', 'e5ff04079d97ace7d4565da9de6baabc6d1035a1'),
+              ('assets/data/ecmwf-7-1207u.json', '0c9f60d2fd7eafec36c924956889336e2a46ae36f07eda05c232226217d1e75b', '2c7972089472df5d89a447895f2b08458d941a25'),
+              ('assets/data/ecmwf-7-1226x.json', 'b98ed8e1bde60cc4abac731284662a447ef63cbedc9be53735bf89929286152d', '354b94537920352616792b2c6ee561829173caaf'),
+              ('assets/data/ecmwf-7-1234p.json', '5a3fc650772bd495f3c3d61ec52471071b87d87283270616b6708e78c954703b', '72c8f8f35e57188168e4b5c15fa53476c35c2d6a'),
+              ('assets/data/ecmwf-7-1249x.json', '3819e27060ade34fbf01a00c2f886af54fdc8df3fc2375c7c5d2a4efff268cce', 'dacb08339755a7e9e33c263014816faf05fe6ba1'),
+              ('assets/data/ecmwf-7-1263x.json', '93c66815b1fb318bf6f22a958bbf0a3a4a1d94384627b6dfb20aa7609e68dd3e', '2ef5048828f3b3856ecfaf29d8ad122317214d91'),
+              ('assets/data/ecmwf-7-1276f.json', '4579b09df4582c8ef1309d8d62b13f4194ef53fbb399a5d30b9b44e8001e6221', '18448f047dd39bb2cf4261f9c4547b60581270b5'),
+              ('assets/data/ecmwf-7-1283u.json', '904ccddcdb8a3265a690a87b62982ac281d8c7bc56e580489b184b2f244cd15c', '9f5459654c84cdcb31167a5f1e606cb5e93413b6'),
+              ('assets/data/ecmwf-7-1302f.json', 'aabf0d09172763a261768c52b13239e40526a2b94617bd25bcc15240e7806654', 'd3d998dca4c623c2bd333572618bd6be7671bd0b'),
+              ('assets/data/ecmwf-7-1309c.json', '650b478d7d79a85ef99614e76f3a7af2531448f981db2ee8e896fbf9d52187e8', '88371e83c4c25a4e353620a30c0c9de4d1f7ae8d'),
+              ('assets/data/ecmwf-7-1331a.json', '0948db16ac513038ae7c79407ee005b755dac89e8e73ed0c6b96e325bc5240d5', '761b847961cb20b05b52da4467e56de9c6a0e62f'),
+              ('assets/data/ecmwf-7-asturias.json', '298e19a89c1b6bdeee6dfe540cfca256f54f6bbb168ae5db8ebc0a1ef3e8aece', '2b04e557c44cc71b55b026f88382eec612ebc7ff'),
+              ('assets/data/economia.js', '3da6486e0105238a0383a675013b177ee87d907015bc6d0af3e0de23b066abaf', 'ff3cbdfe97b265c808e90a5ed4c9c328f107197b'),
+              ('assets/data/infra-evolucion-20261214.js', '87c0a686067c4210c4acae9959a40ac620222d3dcc1c83a5650a6e666efa324b', 'a82d76c778f353f7a573f7e78d89015837b3c3c1'),
+              ('assets/data/meteo-1178r.json', '16d716f64739071072f31a7a793a3c6380a7ca9fde2fe8875dcb74bf23c04a67', '567d7dab27b19eb544afe9cbe3275538d88c90ff'),
+              ('assets/data/meteo-1183x.json', 'fce7f27a312aaefb19e4120444cc83242f9eb303c557d515d19d8a20627be722', 'd51b15dd7e3551d2d50d6e4121e071820e2bfa2c'),
+              ('assets/data/meteo-1207u.json', 'de4de4f850c425763a9798506d7f8b2c47e24205e7474aa2de13507a8626565f', '770bf017ac6e4d3a32197a29396178b0f7dcb20e'),
+              ('assets/data/meteo-1226x.json', '51de6080b53ce94b66a39e721a3ad858edfd3a43e0e3f1315bcebe4d865fd172', '1efdd0e347ea070073affd6c7c18a98411ad3d4f'),
+              ('assets/data/meteo-1234p.json', 'd29e3a3e6dce3d48c0aa582dcb9d7673bdf92a87bf85182f13204713b3192152', '8e86a5d175fa44049bfe526fb17377cec5ea8b43'),
+              ('assets/data/meteo-1249x.json', '0b5737938af9847095b71092c75022b33f527f8f7a3a9808ea942ba83a7b777f', 'e598b917aa5c09ed06e258b584ccd96a10ccbec3'),
+              ('assets/data/meteo-1276f.json', 'd92fa30bd8e6047657f3088b03b8af975b5418d1ca67a4c2816b0eeba02f1fe1', 'cf16b4ef954620d0ec755cdbc5d89b403eccc138'),
+              ('assets/data/meteo-1283u.json', '574abcbfb1a0f5a11b60a2ad19ccd2bc1e0f3d46cb81263823764a37c4ffd6e7', '14623d8ed54f69bbaf425d0b8d499277a79b5b54'),
+              ('assets/data/meteo-1302f.json', '58902b1c94571ffaa33bbfe1e0877d24a5c1652aeb3245ad708ee18161f60cbb', '834697bebe18cf0218b450195088e621341d9377'),
+              ('assets/data/meteo-1309c.json', '5e8ff08bf0ad5f2d0d74f5eaefec0052605963a176ab857e45623904e09f5633', 'c1420efaf50aaca42187c8b36c4c02b0a3700eb4'),
+              ('assets/data/meteo-1331a.json', '9a8bc6f6ea2f64bb5a46f6534bd22be66a2aab55c366a6d12a1e081632cc1cb3', '4b68b527a54be8d9e345270237ca4ac11eeb0f59'),
+              ('assets/data/sol-1183x.json', '8af4edf3096ae51797fcf2b0df13437bd27133b00fe7c6fa6b1f92267827cc24', 'a4f34b4db99ab553098a39311cd7e348e93c1ecf'),
+              ('assets/data/sol-1207u.json', 'a2d6e028c42db90439142ba1facfdca3ca35d5c7012f69fd7e6ad09b956ff715', 'a314aab51825f15f4571e3331ee19e24e48f6b59'),
+              ('assets/data/sol-1249x.json', 'a875d35ac48a3f85ffbe04563daa01f62c9b8dff055cd2b254cf97c9474387f0', 'b96c751121e4c4368b250531a735008622f2fae2'),
+              ('assets/data/sol-1283u.json', 'f79891d3b017514f3e053172b4569fdf5d11f5ad3e514a088bcf599a972eea6d', '74b75ca91001fd0b2af01b7a485905d2c0586add'),
+              ('assets/data/turismo.js', '4385240b99981e54de37f6a59d95b2a6322feca1f12bdaf132ceafed35aa8569', 'bc8ba24b924104b1808b1d4809e9bad29fe0b71e'),
+              ('assets/js/economia-areas-productivas.js', 'f9754141579e22fe03481cc9331daf144d852bcaf2ecc302d904d0693f87f29e', '9fbc119d50999f01d811fc1bbd35efb4b257a74c'),
+              ('assets/js/enhancements-mapas.js', 'f30d1dfbdeb378e1158be79d2b2bd0894bd979fbdfc7c1fc3e4aa59f8f9c3e9c', 'f505bed319560fe3cff3533e2cba08383bd7bfad'),
+              ('assets/js/infra-evolucion-20261214.js', '704dccb65c299aa862c2a6a056dc36b8f51f8838bd32079e77ff971d2ef2adb0', 'd5cdf8e32d97bce42c4c80cdfce4af64d060a400'),
+              ('assets/js/meteorologia-sol.js', '36d7583cd8d935907623a078c3f8ddb9e50d8314fe95f95aa55817be79a23aea', '6f062560d652aec9d2a4e6a8edfd8696018f242b'),
+              ('assets/js/turismo-lectura.js', '5345e150803d989ad41bf9d80596f270d90005a57f1769f0ecddcef825164a94', '07c29eb59bc84d063b214782c6c977ff246989d6'),
+              ('datos/conectividad.json', '6a44d667c357158cb62663f889647c555243a460ab9e4c52bd67819bbb980438', '9a1d9c49484e783592c1c972802a379cb31f798c'),
+              ('datos/dgt-turismos-2025.csv', 'b71f07df4db94ffd44c1eda3e09839c7b01d5e5b4ed62136bc0fcd4c6ecec1c1', 'e2e402e643426dd180e14e721aa5076a5bc0c861'),
+              ('datos/ftth-hogares-2024-2025.csv', '2a101ad8ac8217e718bde24b90cc6f2cc0fdc7f9ac17b443305e8a1e4a9122ca', '5efc4a1f6bd9cb4263d9d1e1692ebac842adca73'),
+              ('datos/recogida-separada-cogersa-2024-2025.csv', '106b33a3e9f7f0c3d6e015878fc1c6c0f82cf4cc90b2736b6c63d2c6bacb246e', '70028edcba6b425cf30c63c43ddda72e29208604'),
+              ('accesibilidad.html', 'e7219da4b0611359bce4cebc8f6024d284d9c5056a67855686fbc95a65bf454b', 'a59d3aec50f46c562c341adfc7b4ed05011a1545'),
+              ('comercio_servicios.html', '8bbe8e1e8cdb36829b74650d60544a46e95a93640556204fca68299e66d01256', '40b320b068665585846b999b02e35311f8625b33'),
+              ('demografia.html', 'b71635d84997a1c490b56aeb65e8342446fd8d7eb4606bd1f1723871a41c11f4', '2c650aa0e6eb9ac94e31e81373ff9dad320b166d'),
+              ('economia.html', '12b5f13467ee7957e226202adc1547a39283a9d5162eb62651ac19b23abe4972', 'f73a9e6a3a623d856c6d68ea1ea964eee2dbc64c'),
+              ('educacion.html', '26a95c43dd49027fb46306ec6f9d560dd746770be710894880c7a31e0b8dae36', 'd51a6237ee52a5b43524efd4fa30315dd6c4c6a9'),
+              ('elecciones.html', '2a140eb53a24981f788d55d66012ab91ae95662ff4ce2f08169f2f93e7c26b8d', '3559d99bbb6ee1a44065b1221d458f5ae7eec007'),
+              ('industria.html', '0ef489ae2763c0cc0a528770c15a3ace952a5093f54cd02b37480cf172bc9e84', '5929ba37aed524a8c93f3b7d85aa2df74754bdd3'),
+              ('infraestructuras.html', '782702e400b8c648f95e68c2bf18017228d3774c4e9c5b82e4be4a2e98c9a6d5', '6a06ec8e4eef1aaf3312a48da9aedbef9a93e43e'),
+              ('mercado_inmobiliario.html', 'f8cbf31ce19449c8c478c2b14abcc48b5a5cebae89e9f73edb217bf4d75f728e', 'aef03065855a62a8ac6585c83227b08c3ae797d5'),
+              ('mercado_laboral.html', '7768819867980c8400c1a7a5bea5e2a92923668f3dae2ffc0a64ac0c4cec4512', '569e66fdeedd3c707e7863310f9e25adc38898ba'),
+              ('meteorologia.html', 'de003960885fd91efeff8ba66d8ec48fc4cb123e0b7a80dae4aa50fdb75510e9', '422e6f6b816214ffee26bfc55cc236e7cf6d4cbd'),
+              ('perfil_concejos.html', 'bc08f7cdab21446ca4bd25fa2c89953ad570138a592e6f2446f6c580baa7a1ec', 'd6062eb2eaa262c08c9296bb00b9b6fd8e7e2e0e'),
+              ('pesca.html', 'ccd50f1ea3762735a0a40374a4d7d00e90758e1c45c8e870dff5129f6ac5f77c', 'daf668859a7aab84a3a1469d487a3e4ea66df631'),
+              ('reportes.html', '9e76bd3d0bfa7fd15103722b349310be42844b4f0d101220b360464fbedd6ceb', '02117a685b0aac42035e2c01d2ed167216b962c7'),
+              ('sanidad.html', '5956fa1ae5490f24dba40efd5c0775f2fe74b1ff440ffa7b92e44d4ffa759d0f', '4bc0c53b41561ad7211c1e4748d962a08d7309ef'),
+              ('sector_primario.html', '41dfd6027d1f927b374ef1bf51491570a9383745cc6109878c98deaab2ed8abc', '290dcdcb6ef1a1d5bad391b6049ebb665c5c038a'),
+              ('territorio.html', '4e151d05645a5378c278d13830d9b44f1a0a6d3ad60d74b62fe6b8c876bea375', '237c9ed788dae7c815d10694fee8b28912737189'),
+              ('turismo.html', '7d4ab7f4416737dda605ca8eb2412897d0d0b87f70a9f419628357002f461f2a', '9afc2a85c7c7490bec9baf191f60d444394022c2'),
+              ('index.html', 'a99e6c461741d70f31d81d4f31d8cd5dacbe3f990bde981e2e36956f7b400594', 'd21b011d583b2e918ef5d6e0d9d9fecea4b655a1'),
+
+          ]
+          marker = b'\r\n<meta name="robots" content="noindex, nofollow">'
+          def fetch(row):
+              name, source, git_sha = row
+              p = Path(name)
+              assert not p.is_absolute() and all(not v.startswith('.') for v in p.parts)
+              for i in range(3):
+                  try:
+                      u='https://observatoriodeasturias.es/'+quote(name)
+                      with build_opener(FixedOrigin()).open(Request(u, headers={'User-Agent':'Observatorio de Asturias - prueba de Pages'}), timeout=18) as res:
+                          data=res.read(2_000_001)
+                      if sha256(data).hexdigest()!=source: raise ValueError('SHA de origen distinto: '+name)
+                      break
+                  except (ValueError,OSError) as exc:
+                      if i==2: raise exc
+                      time.sleep(2)
+              if name.endswith('.html'):
+                  if b'<head>' in data: data=data.replace(b'<head>', b'<head>'+marker, 1)
+                  else:
+                      data,n=re.subn(br'(<html[^>]*>)',lambda m:m.group()+marker,data,count=1,flags=re.I)
+                      assert n==1, name
+              assert subprocess.check_output(['git','hash-object','--stdin'],input=data).decode().strip()==git_sha,name
+              p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_bytes(data)
+          
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              list(pool.map(fetch,rows))
+          print('Verificados los archivos del candidato '+str(len(rows)))
+          PYTHON
+          git add --all
+          git -c user.name='Observatorio de Asturias' -c user.email='observatorio@users.noreply.github.com' commit -m 'Actualizar el piloto a la versión publicada el 16 de diciembre'
+          git push origin HEAD:refs/heads/candidato-pages-20261219
