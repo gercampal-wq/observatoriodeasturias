@@ -33,11 +33,18 @@
     water:{title:'Hidrografía y costa',kicker:'Red hidrográfica',description:'Red fluvial, cuencas, masas de agua y relación de los concejos con la costa.',indicators:[
       ['river_length','Longitud de red fluvial'],['river_density','Densidad de red fluvial'],['basins','Superficie por cuenca'],['reservoirs','Embalses'],['lakes','Lagos y lagunas'],['coast','Costero / interior']
     ]},
+    parcelario:{title:'Parcelario catastral',kicker:'Catastro · Padrón anual',description:'Número, superficie, tamaño medio y densidad de parcelas catastrales rústicas. Ejercicios 2019–2026 (datos a 31 de diciembre del año anterior).',indicators:[
+      ['parcelas_rusticas','Número de parcelas rústicas'],['sup_rustica_ha','Superficie catastral rústica'],['tamano_parcela_rustica','Tamaño medio de parcela rústica'],['densidad_parcelas_rusticas','Parcelas por km² de suelo rústico']
+    ]},
     cover:{title:'Cubierta y protección',kicker:'Usos y conservación',description:'Superficie urbanizada y espacios protegidos, evitando el doble conteo de figuras superpuestas.',indicators:[
       ['urban','Superficie urbanizada'],['urban_pct','% superficie urbanizada'],['protected','Superficie protegida total'],['protected_pct','% superficie protegida total'],['regional','Red Regional'],['natura','Red Natura 2000'],['biosphere','Reservas de la Biosfera'],['ramsar','Ramsar']
     ]}
   };
   const I={
+    parcelas_rusticas:{cube:'parcelario_catastral',indicator:'parcelas_rusticas',unit:'número',additive:true,temporal:true},
+    sup_rustica_ha:{cube:'parcelario_catastral',indicator:'sup_rustica_ha',unit:'ha',additive:true,temporal:true},
+    tamano_parcela_rustica:{cube:'parcelario_catastral',indicator:'tamano_parcela_rustica',unit:'m²/parcela',ratio:'catastro_mean',temporal:true},
+    densidad_parcelas_rusticas:{cube:'parcelario_catastral',indicator:'densidad_parcelas_rusticas',unit:'parcelas/km²',ratio:'catastro_density',temporal:true},
     surface:{cube:'superficie_municipal',indicator:'superficie_km2',unit:'km²',additive:true},
     population_density:{cube:'densidad_poblacion',indicator:'densidad_poblacion',unit:'hab./km²',ratio:'population_density'},
     alt_min:{cube:'relieve',indicator:'altitud_minima_m',unit:'m',aggregate:'min'},
@@ -101,6 +108,10 @@
     if(ctx.categorical)return null;
     const ratio=ctx.ratio;
     const sum=id=>codes.reduce((total,code)=>total+(direct(id,code,period)??0),0);
+    if(ratio==='catastro_mean'||ratio==='catastro_density'){
+      const count=sum('parcelas_rusticas'),area=sum('sup_rustica_ha');
+      return ratio==='catastro_mean'?(count?area*10000/count:null):(area?count*100/area:null);
+    }
     if(ratio==='empty'){const denominator=sum('numero_entidades_singulares');return denominator?sum('numero_entidades_singulares_deshabitadas')/denominator*100:null;}
     if(ratio==='entity_density'){const area=codes.reduce((total,code)=>total+(surface(code)||0),0);return area?sum('numero_entidades_singulares')/area*100:null;}
     if(ratio==='parish_density'){const area=codes.reduce((total,code)=>total+(surface(code)||0),0);return area?sum('numero_parroquias')/area*100:null;}
@@ -194,6 +205,7 @@
     const grid=$('territory-trend-grid');grid.hidden=!ctx.temporal;if(!ctx.temporal)return;const periods=periodsFor(ctx).filter(period=>state.periods.has(period));$('territory-trend').innerHTML=lineChart(ctx);$('territory-trend-title').textContent=`Evolución · ${ctx.label}`;$('territory-trend-note').textContent=`${selectedLabel()} · sin interpolación`;$('territory-detail-unit').textContent=ctx.unit;$('territory-detail-table').innerHTML=`<thead><tr><th>Periodo</th><th>Selección</th><th>Asturias</th></tr></thead><tbody>${periods.map(period=>`<tr><td>${esc(period)}</td><td>${esc(format(selectionValue(ctx,[...state.selected],period),ctx.unit))}</td><td>${esc(format(datum('33000',period,ctx).value,ctx.unit))}</td></tr>`).join('')}</tbody>`;
   }
   function sourceReference(ctx,sample){
+    if(ctx.cube==='parcelario_catastral')return {url:'https://www.catastro.hacienda.gob.es/es-ES/estadisticas_7.html',label:'Dirección General del Catastro · Datos municipios (Rústica)'};
     if(sample.fuente_id==='ign_cnig_mdt25_cob2')return {url:SOURCE_URLS.cnigRelief,label:'MDT25 del IGN/CNIG'};
     if(sample.fuente_id==='sadei'){
       if(ctx.cube==='entidades_por_tamano')return {url:SOURCE_URLS.sadeiSizes,label:'tabla SADEI 021206'};
@@ -211,8 +223,8 @@
     return null;
   }
   function renderMethod(ctx){
-    const sample=indicatorRows(ctx)[0]||{},definition=meta.indicadores?.[ctx.indicator]?.definicion||ctx.label,source=meta.fuentes?.[sample.fuente_id]||sample.fuente_id||'Fuente oficial',period=ctx.temporal?'1 de enero de cada año, 2001–2025':'Referencia cartográfica actual',reference=sourceReference(ctx,sample),sourceLink=reference?`<p class="source-links">Fuente: <a href="${esc(reference.url)}" target="_blank" rel="noopener noreferrer"${reference.general?' data-source-scope="general"':''}>${esc(reference.label)}</a>.</p>`:'',extra=ctx.cube==='espacios_protegidos'?'<p><strong>Superposiciones:</strong> el total se obtiene mediante unión geométrica; cada hectárea se cuenta una sola vez.</p>':ctx.cube==='relieve'||ctx.cube==='superficie_por_intervalo_altitud'?'<p><strong>Relieve:</strong> MDT25 IGN/CNIG, segunda cobertura PNOA 2015–2021, resolución de 25 m. Se excluyen las celdas nodata.</p>':'';
-    const text=`<p><strong>${esc(definition)}</strong> · Unidad: ${esc(ctx.unit)}.</p><p><strong>Fuente:</strong> ${esc(source)}</p><p><strong>Referencia:</strong> ${esc(period)} · CRS de los cálculos espaciales: ${esc(meta.crs||'EPSG:25830')}.</p><p>${esc(sample.nota_metodologica||'Los valores municipales proceden de la fuente indicada o de un cálculo espacial reproducible documentado por el Observatorio.')}</p>${extra}${sourceLink}`;$('territory-method').innerHTML=text;$('territory-method-content').innerHTML=`<p class="eyebrow">Fuente y metodología</p><h2>${esc(ctx.label)}</h2>${text}`;$('territory-data-version').textContent=`Territorio ${meta.version||'V13'}`;
+    const sample=indicatorRows(ctx)[0]||{},definition=meta.indicadores?.[ctx.indicator]?.definicion||ctx.label,source=meta.fuentes?.[sample.fuente_id]||sample.fuente_id||'Fuente oficial',period=ctx.cube==='parcelario_catastral'?'Padrón de cada ejercicio 2019–2026; datos a 31 de diciembre del año anterior':ctx.temporal?'1 de enero de cada año, 2001–2025':'Referencia cartográfica actual',reference=sourceReference(ctx,sample),sourceLink=reference?`<p class="source-links">Fuente: <a href="${esc(reference.url)}" target="_blank" rel="noopener noreferrer"${reference.general?' data-source-scope="general"':''}>${esc(reference.label)}</a>.</p>`:'',extra=ctx.cube==='espacios_protegidos'?'<p><strong>Superposiciones:</strong> el total se obtiene mediante unión geométrica; cada hectárea se cuenta una sola vez.</p>':ctx.cube==='relieve'||ctx.cube==='superficie_por_intervalo_altitud'?'<p><strong>Relieve:</strong> MDT25 IGN/CNIG, segunda cobertura PNOA 2015–2021, resolución de 25 m. Se excluyen las celdas nodata.</p>':'';
+    const text=`<p><strong>${esc(definition)}</strong> · Unidad: ${esc(ctx.unit)}.</p><p><strong>Fuente:</strong> ${esc(source)}</p><p><strong>Referencia:</strong> ${esc(period)} ${ctx.cube==='parcelario_catastral'?'': '· CRS de los cálculos espaciales: '+esc(meta.crs||'EPSG:25830')}.</p><p>${esc(sample.nota_metodologica||'Los valores municipales proceden de la fuente indicada o de un cálculo espacial reproducible documentado por el Observatorio.')}</p>${extra}${sourceLink}`;$('territory-method').innerHTML=text;$('territory-method-content').innerHTML=`<p class="eyebrow">Fuente y metodología</p><h2>${esc(ctx.label)}</h2>${text}`;$('territory-data-version').textContent=`Territorio ${meta.version||'V13'}`;
   }
   function csvCell(value){const text=String(value??'');return /[;"\n]/.test(text)?`"${text.replaceAll('"','""')}"`:text;}
   function exportCsv(ctx){
@@ -233,6 +245,7 @@
     if(key==='parish_surface'){showParishSurface();return;}
     territoryFilters().hidden=false;
     $('territory-parish-panel').classList.remove('active');$('territory-municipal-panel').classList.add('active');
+    if(state.view==='parcelario')history.replaceState(null,'',`#parcelario/${key}`);
     render();
   }
   function activateView(view,updateHash=true){
@@ -258,6 +271,8 @@
   $('parish-back').addEventListener('click',()=>activateView('geography'));
   document.addEventListener('click',event=>qa('details.filter[open]').forEach(item=>{if(!item.contains(event.target))item.open=false;}));document.addEventListener('keydown',event=>{if(event.key==='Escape')qa('details.filter[open]').forEach(item=>item.open=false);});
   const initial=location.hash.slice(1);
-  activateView(VIEWS[initial]?initial:'geography',false);
+  const [initialView,initialMetric]=initial.split('/');
+  activateView(VIEWS[initialView]?initialView:'geography',false);
+  if(initialView==='parcelario'&&VIEWS.parcelario.indicators.some(([key])=>key===initialMetric)){state.indicator=initialMetric;populateIndicator();render();}
   if(initial==='geography-parishes'){state.indicator='parish_surface';populateIndicator();showParishSurface(false);}
 })();
