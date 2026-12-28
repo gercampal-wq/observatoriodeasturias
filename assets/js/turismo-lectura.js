@@ -149,6 +149,7 @@
     if(!config.metrics.some(item=>item.id===state.metric))state.metric=config.metrics[0]?.id||'';
     config=currentConfig();ensureSelection(config.categories,state.categories,config.categoryTotal!==false);ensureSelection(config.origins,state.origins,config.originTotal!==false);
     if(state.view==='seasonality' && state.context==='occupancy' && state.categories.size>1)state.categories=new Set([[...state.categories].at(-1)]);
+    if(state.view==='seasonality')config.periods=config.periods.filter(period=>Number.isFinite(regionalValue(period)));
     if(!state.period||!config.periods.includes(state.period))state.period=config.periods.at(-1)||'';
     const view=VIEWS[state.view];$('tourism-view-title').textContent=view.label;$('tourism-view-description').textContent=view.description;
     $('tourism-context-wrap').hidden=!config.contexts.length;$('tourism-context').innerHTML=config.contexts.map(item=>option(item.id,item.label,state.context)).join('');
@@ -291,7 +292,8 @@
     const matched=pairs.filter(paired),focal=matched.find(point=>point.m===through);
     const currentPeriod=date(year,through),beforePeriod=date(prev,through);
     const prov=new Map([
-      ['2026-10',['https://www.ine.es/dyngs/Prensa/CTH1026.htm','https://www.ine.es/dyngs/Prensa/EOAT1026.htm']]
+      ['2026-10',['https://www.ine.es/dyngs/Prensa/CTH1026.htm','https://www.ine.es/dyngs/Prensa/EOAT1026.htm']],
+      ['2026-11',['https://www.ine.es/dyngs/Prensa/CTH1126.htm',null]]
     ]);
     const provisionalLinks=prov.get(currentPeriod)||prov.get(beforePeriod),provisional=Boolean(provisionalLinks);
     const fmtAxis=new Intl.NumberFormat('es-ES',{notation:'compact',maximumFractionDigits:1});
@@ -310,7 +312,7 @@
     const panels=socialKpis([[`${monthLong[through-1]} · ${year}`,focal?format(focal.a):'—',''],[`${monthLong[through-1]} · ${prev}`,focal?format(focal.b):'—',''],['Variación interanual',config.unit==='%'&&Number.isFinite(pp)?withSign(pp)+' p. p.':Number.isFinite(pct)?withSign(pct)+' %':'—','Mismo mes, sin ajustar']]);
     const table=`<details><summary>Ver valores de los meses comparables</summary>${socialTable(['Mes',String(year),String(prev)],matched.map(point=>[monthLong[point.m-1],format(point.a),format(point.b)]),'Series del mismo mes por año')}</details>`;
     const plain=matched.length?panels+svg+table:'<p class="obs-social__intro">No hay meses con dato en los dos años para estos filtros.</p>';
-    const links=provisional?` Datos provisionales según ${socialSource(provisionalLinks[0],'INE · Hoteles')}${state.view==='context'?'':` y ${socialSource(provisionalLinks[1],'INE · Extrahoteleros')}`}.`:'';
+    const links=provisional?` Datos provisionales según ${socialSource(provisionalLinks[0],'INE · Hoteles')}${state.view==='context'||!provisionalLinks[1]?'':` y ${socialSource(provisionalLinks[1],'INE · Extrahoteleros')}`}.`:'';
     socialCard(id,'El mismo mes, dos años',`Serie de Asturias, no del concejo · ${currentMetricLabel(config)} (${config.unit}). Solo se dibujan meses con dato en ambos años y hasta el mes seleccionado.`,badge+plain,`Los meses no comparables quedan sin trazar y no cuentan como cero. No se compara un año parcial con uno completo. ${socialSource(config.url,'Fuente de la serie')}. ${links}`);
   }
   function render(){renderNavigation();renderControls();renderTerritories();renderKpis();renderPanels();renderMethod();renderSocialInsight();window.OBS_CHART_TOOLTIP?.decorate(document);window.OBS_REFRESH_MUNICIPAL_DETAIL?.();window.OBS_REFRESH_SOURCE_LINKS?.();}
